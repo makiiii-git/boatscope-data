@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T01:16:30Z",
+  "generatedAt": "2026-12-07T15:01:55Z",
   "regions": {
     "tokyo-bay": {
-      "updatedAt": "2026-12-07T01:16:30Z",
+      "updatedAt": "2026-12-07T15:01:55Z",
       "detections": "tokyo-bay/detections.geojson",
       "contours": "tokyo-bay/depth_contours.geojson",
       "nightLights": "tokyo-bay/night_lights.geojson"
