@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T09:53:16Z",
+  "generatedAt": "2026-12-08T22:11:33Z",
   "regions": {
     "tokyo-bay": {
-      "updatedAt": "2026-12-08T09:53:16Z",
+      "updatedAt": "2026-12-08T22:11:32Z",
       "detections": "tokyo-bay/detections.geojson",
       "contours": "tokyo-bay/depth_contours.geojson",
       "nightLights": "tokyo-bay/night_lights.geojson",
@@ -114,8 +114,30 @@
         }
       ],
       "sns": {
-        "updatedAt": "2026-12-08T09:53:16Z",
+        "updatedAt": "2026-12-08T22:11:32Z",
         "features": [
+          {
+            "type": "Feature",
+            "geometry": {
+              "type": "Point",
+              "coordinates": [
+                139.7,
+                35.44
+              ]
+            },
+            "properties": {
+              "date": "2026-12-01",
+              "area": "横浜沖",
+              "reports": 1,
+              "species": [
+                {
+                  "name": "アジ",
+                  "reports": 1
+                }
+              ],
+              "updatedAt": "2026-12-08T04:05:41Z"
+            }
+          },
           {
             "type": "Feature",
             "geometry": {
@@ -803,6 +825,25 @@
         ],
         "bay": [
           {
+            "date": "2026-12-01",
+            "reports": 4,
+            "located": 1,
+            "species": [
+              {
+                "name": "アジ",
+                "reports": 2
+              },
+              {
+                "name": "シロギス",
+                "reports": 1
+              },
+              {
+                "name": "マダコ",
+                "reports": 1
+              }
+            ]
+          },
+          {
             "date": "2026-11-30",
             "reports": 6,
             "located": 3,
@@ -1067,10 +1108,6 @@
         ],
         "teaser": [
           {
-            "date": "2026-12-01",
-            "reports": 4
-          },
-          {
             "date": "2026-12-02",
             "reports": 7
           },
@@ -1175,7 +1212,7 @@
     }
   },
   "access": {
-    "asOf": "2026-12-08",
+    "asOf": "2026-12-09",
     "sns": {
       "free": [
         [
