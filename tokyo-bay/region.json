@@ -1,10 +1,124 @@
 {
   "version": 2,
   "region": "tokyo-bay",
-  "updatedAt": "2026-12-10T13:51:20Z",
+  "updatedAt": "2026-12-10T19:53:01Z",
   "sns": {
-    "updatedAt": "2026-12-10T13:24:35Z",
+    "updatedAt": "2026-12-10T19:53:01Z",
     "features": [
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            139.7442,
+            35.2512
+          ]
+        },
+        "properties": {
+          "date": "2026-12-03",
+          "area": "観音崎沖",
+          "reports": 1,
+          "species": [
+            {
+              "name": "アジ",
+              "reports": 1
+            }
+          ],
+          "updatedAt": "2026-12-08T04:05:00Z"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            139.7675,
+            35.3098
+          ]
+        },
+        "properties": {
+          "date": "2026-12-03",
+          "area": "第二海堡",
+          "reports": 1,
+          "species": [
+            {
+              "name": "フグ",
+              "reports": 1
+            }
+          ],
+          "updatedAt": "2026-12-08T04:05:00Z"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            139.75,
+            35.17
+          ]
+        },
+        "properties": {
+          "date": "2026-12-03",
+          "area": "浦賀水道",
+          "reports": 1,
+          "species": [
+            {
+              "name": "カワハギ",
+              "reports": 1
+            }
+          ],
+          "updatedAt": "2026-12-08T04:05:00Z"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            139.7,
+            35.44
+          ]
+        },
+        "properties": {
+          "date": "2026-12-03",
+          "area": "横浜沖",
+          "reports": 1,
+          "species": [
+            {
+              "name": "アジ",
+              "reports": 1
+            },
+            {
+              "name": "マダコ",
+              "reports": 1
+            }
+          ],
+          "updatedAt": "2026-12-08T04:05:00Z"
+        }
+      },
+      {
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            139.8265,
+            35.4704
+          ]
+        },
+        "properties": {
+          "date": "2026-12-03",
+          "area": "川崎沖",
+          "reports": 1,
+          "species": [
+            {
+              "name": "タチウオ",
+              "reports": 1
+            }
+          ],
+          "updatedAt": "2026-12-08T04:05:00Z"
+        }
+      },
       {
         "type": "Feature",
         "geometry": {
@@ -844,6 +958,37 @@
     ],
     "bay": [
       {
+        "date": "2026-12-03",
+        "reports": 2,
+        "located": 1,
+        "species": [
+          {
+            "name": "アジ",
+            "reports": 1
+          },
+          {
+            "name": "カワハギ",
+            "reports": 1
+          },
+          {
+            "name": "サワラ",
+            "reports": 1
+          },
+          {
+            "name": "タチウオ",
+            "reports": 1
+          },
+          {
+            "name": "フグ",
+            "reports": 1
+          },
+          {
+            "name": "マダコ",
+            "reports": 1
+          }
+        ]
+      },
+      {
         "date": "2026-12-02",
         "reports": 7,
         "located": 4,
@@ -1177,10 +1322,6 @@
       }
     ],
     "teaser": [
-      {
-        "date": "2026-12-03",
-        "reports": 2
-      },
       {
         "date": "2026-12-04",
         "reports": 5

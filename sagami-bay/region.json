@@ -1,7 +1,145 @@
 {
   "version": 2,
   "region": "sagami-bay",
-  "updatedAt": "2026-12-10T13:51:20Z",
+  "updatedAt": "2026-12-10T19:53:01Z",
+  "sns": {
+    "updatedAt": "2026-12-10T19:53:01Z",
+    "features": [],
+    "bay": [
+      {
+        "date": "2026-12-02",
+        "reports": 1,
+        "located": 0,
+        "species": [
+          {
+            "name": "アマダイ",
+            "reports": 1
+          },
+          {
+            "name": "イトヨリ",
+            "reports": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-11-30",
+        "reports": 1,
+        "located": 0,
+        "species": [
+          {
+            "name": "アマダイ",
+            "reports": 1
+          },
+          {
+            "name": "ハナダイ",
+            "reports": 1
+          }
+        ]
+      },
+      {
+        "date": "2026-11-28",
+        "reports": 1,
+        "located": 0,
+        "species": [
+          {
+            "name": "アカムツ",
+            "reports": 1
+          }
+        ]
+      }
+    ],
+    "teaser": [
+      {
+        "date": "2026-12-04",
+        "reports": 2
+      },
+      {
+        "date": "2026-12-05",
+        "reports": 2
+      },
+      {
+        "date": "2026-12-06",
+        "reports": 4
+      },
+      {
+        "date": "2026-12-07",
+        "reports": 3
+      },
+      {
+        "date": "2026-12-09",
+        "reports": 5
+      },
+      {
+        "date": "2026-12-10",
+        "reports": 4
+      }
+    ],
+    "areas": [
+      {
+        "area": "城ヶ島沖",
+        "center": [
+          139.59,
+          35.11
+        ]
+      },
+      {
+        "area": "長井沖",
+        "center": [
+          139.57,
+          35.19
+        ]
+      },
+      {
+        "area": "葉山沖",
+        "center": [
+          139.54,
+          35.26
+        ]
+      },
+      {
+        "area": "江の島沖",
+        "center": [
+          139.48,
+          35.27
+        ]
+      },
+      {
+        "area": "平塚沖",
+        "center": [
+          139.35,
+          35.27
+        ]
+      },
+      {
+        "area": "小田原沖",
+        "center": [
+          139.18,
+          35.22
+        ]
+      },
+      {
+        "area": "真鶴沖",
+        "center": [
+          139.18,
+          35.14
+        ]
+      },
+      {
+        "area": "初島周辺",
+        "center": [
+          139.19,
+          35.04
+        ]
+      },
+      {
+        "area": "伊東沖",
+        "center": [
+          139.15,
+          34.97
+        ]
+      }
+    ]
+  },
   "history": [
     {
       "month": "2025-12",
