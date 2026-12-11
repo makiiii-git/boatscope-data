@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-11T03:43:38Z",
+  "generatedAt": "2026-12-11T04:13:49Z",
   "access": {
     "asOf": "2026-12-11",
     "sns": {
@@ -15,13 +15,13 @@
   "outages": [],
   "regions": {
     "tokyo-bay": {
-      "updatedAt": "2026-12-11T03:39:17Z",
+      "updatedAt": "2026-12-11T04:13:49Z",
       "detections": "tokyo-bay/detections.geojson",
       "contours": "tokyo-bay/depth_contours.geojson",
       "nightLights": "tokyo-bay/night_lights.geojson",
       "detail": {
         "path": "tokyo-bay/region.json",
-        "updatedAt": "2026-12-11T03:43:38Z"
+        "updatedAt": "2026-12-11T04:13:49Z"
       }
     },
     "sagami-bay": {
