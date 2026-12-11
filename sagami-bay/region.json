@@ -1,54 +1,24 @@
 {
   "version": 2,
   "region": "sagami-bay",
-  "updatedAt": "2026-12-11T06:48:41Z",
+  "updatedAt": "2026-12-11T07:20:14Z",
   "sns": {
-    "updatedAt": "2026-12-11T06:41:49Z",
+    "updatedAt": "2026-12-11T07:20:14Z",
     "features": [],
-    "bay": [
+    "bay": [],
+    "teaser": [
       {
-        "date": "2026-12-02",
-        "reports": 1,
-        "located": 0,
-        "species": [
-          {
-            "name": "アマダイ",
-            "reports": 1
-          },
-          {
-            "name": "イトヨリ",
-            "reports": 1
-          }
-        ]
+        "date": "2026-11-28",
+        "reports": 1
       },
       {
         "date": "2026-11-30",
-        "reports": 1,
-        "located": 0,
-        "species": [
-          {
-            "name": "アマダイ",
-            "reports": 1
-          },
-          {
-            "name": "ハナダイ",
-            "reports": 1
-          }
-        ]
+        "reports": 1
       },
       {
-        "date": "2026-11-28",
-        "reports": 1,
-        "located": 0,
-        "species": [
-          {
-            "name": "アカムツ",
-            "reports": 1
-          }
-        ]
-      }
-    ],
-    "teaser": [
+        "date": "2026-12-02",
+        "reports": 1
+      },
       {
         "date": "2026-12-04",
         "reports": 2

@@ -1,37 +1,32 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-11T06:48:41Z",
+  "generatedAt": "2026-12-11T07:20:14Z",
   "access": {
     "asOf": "2026-12-11",
     "sns": {
-      "free": [
-        [
-          8,
-          16
-        ]
-      ]
+      "free": []
     }
   },
   "outages": [],
   "regions": {
     "tokyo-bay": {
-      "updatedAt": "2026-12-11T06:45:31Z",
+      "updatedAt": "2026-12-11T07:20:14Z",
       "detections": "tokyo-bay/detections.geojson",
       "contours": "tokyo-bay/depth_contours.geojson",
       "nightLights": "tokyo-bay/night_lights.geojson",
       "detail": {
         "path": "tokyo-bay/region.json",
-        "updatedAt": "2026-12-11T06:48:41Z"
+        "updatedAt": "2026-12-11T07:20:14Z"
       }
     },
     "sagami-bay": {
       "detections": "sagami-bay/detections.geojson",
       "contours": "sagami-bay/depth_contours.geojson",
       "nightLights": "sagami-bay/night_lights.geojson",
-      "updatedAt": "2026-12-11T06:47:07Z",
+      "updatedAt": "2026-12-11T07:20:14Z",
       "detail": {
         "path": "sagami-bay/region.json",
-        "updatedAt": "2026-12-11T06:48:41Z"
+        "updatedAt": "2026-12-11T07:20:14Z"
       }
     },
     "kashima": {
