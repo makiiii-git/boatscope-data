@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-11T15:30:04Z",
+  "generatedAt": "2026-12-11T15:40:53Z",
   "regions": {
     "tokyo-bay": {
-      "updatedAt": "2026-12-11T15:27:30Z",
+      "updatedAt": "2026-12-11T15:40:53Z",
       "detections": "tokyo-bay/detections.geojson",
       "contours": "tokyo-bay/depth_contours.geojson",
       "nightLights": "tokyo-bay/night_lights.geojson",
@@ -114,69 +114,114 @@
         }
       ],
       "sns": {
-        "updatedAt": "2026-12-11T15:13:38Z",
+        "updatedAt": "2026-12-11T15:40:53Z",
         "features": [],
         "bay": [],
         "teaser": [
           {
             "date": "2026-11-27",
-            "reports": 5
+            "reports": 5,
+            "periods": {
+              "unknown": 5
+            }
           },
           {
             "date": "2026-11-28",
-            "reports": 6
+            "reports": 6,
+            "periods": {
+              "unknown": 6
+            }
           },
           {
             "date": "2026-11-29",
-            "reports": 7
+            "reports": 7,
+            "periods": {
+              "unknown": 7
+            }
           },
           {
             "date": "2026-11-30",
-            "reports": 6
+            "reports": 6,
+            "periods": {
+              "unknown": 6
+            }
           },
           {
             "date": "2026-12-01",
-            "reports": 4
+            "reports": 4,
+            "periods": {
+              "unknown": 4
+            }
           },
           {
             "date": "2026-12-02",
-            "reports": 7
+            "reports": 7,
+            "periods": {
+              "unknown": 7
+            }
           },
           {
             "date": "2026-12-03",
-            "reports": 2
+            "reports": 2,
+            "periods": {
+              "unknown": 2
+            }
           },
           {
             "date": "2026-12-04",
-            "reports": 5
+            "reports": 5,
+            "periods": {
+              "unknown": 5
+            }
           },
           {
             "date": "2026-12-05",
-            "reports": 10
+            "reports": 10,
+            "periods": {
+              "unknown": 10
+            }
           },
           {
             "date": "2026-12-06",
-            "reports": 7
+            "reports": 7,
+            "periods": {
+              "unknown": 7
+            }
           },
           {
             "date": "2026-12-07",
-            "reports": 1
+            "reports": 1,
+            "periods": {
+              "unknown": 1
+            }
           },
           {
             "date": "2026-12-08",
-            "reports": 4
+            "reports": 4,
+            "periods": {
+              "unknown": 4
+            }
           },
           {
             "date": "2026-12-09",
-            "reports": 5
+            "reports": 5,
+            "periods": {
+              "unknown": 5
+            }
           },
           {
             "date": "2026-12-10",
-            "reports": 2
+            "reports": 2,
+            "periods": {
+              "unknown": 2
+            }
           },
           {
             "date": "2026-12-11",
-            "reports": 5
+            "reports": 5,
+            "periods": {
+              "unknown": 5
+            }
           }
         ],
         "areas": [
@@ -261,9 +306,6 @@
       },
       "observations": {
         "day": {
-          "2026-11-22": "ok",
-          "2026-11-26": "cloudy",
-          "2026-11-27": "ok",
           "2026-11-29": "cloudy",
           "2026-12-02": "ok",
           "2026-12-04": "cloudy",
@@ -271,15 +313,6 @@
           "2026-12-09": "cloudy"
         },
         "night": {
-          "2026-11-20": "ok",
-          "2026-11-21": "ok",
-          "2026-11-22": "ok",
-          "2026-11-23": "hazy",
-          "2026-11-24": "hazy",
-          "2026-11-25": "hazy",
-          "2026-11-26": "hazy",
-          "2026-11-27": "hazy",
-          "2026-11-28": "ok",
           "2026-11-29": "ok",
           "2026-11-30": "hazy",
           "2026-12-01": "ok",
@@ -407,22 +440,11 @@
       "nightLights": "sagami-bay/night_lights.geojson",
       "observations": {
         "day": {
-          "2026-11-22": "ok",
-          "2026-11-27": "ok",
           "2026-12-02": "ok",
           "2026-12-07": "cloudy",
           "2026-12-09": "cloudy"
         },
         "night": {
-          "2026-11-20": "ok",
-          "2026-11-21": "ok",
-          "2026-11-22": "ok",
-          "2026-11-23": "hazy",
-          "2026-11-24": "hazy",
-          "2026-11-25": "ok",
-          "2026-11-26": "hazy",
-          "2026-11-27": "hazy",
-          "2026-11-28": "ok",
           "2026-11-29": "ok",
           "2026-11-30": "ok",
           "2026-12-01": "ok",
@@ -437,51 +459,81 @@
           "2026-12-10": "ok"
         }
       },
-      "updatedAt": "2026-12-11T15:29:10Z",
+      "updatedAt": "2026-12-11T15:40:53Z",
       "sns": {
-        "updatedAt": "2026-12-11T15:00:22Z",
+        "updatedAt": "2026-12-11T15:40:53Z",
         "features": [],
         "bay": [],
         "teaser": [
           {
             "date": "2026-11-28",
-            "reports": 1
+            "reports": 1,
+            "periods": {
+              "unknown": 1
+            }
           },
           {
             "date": "2026-11-30",
-            "reports": 1
+            "reports": 1,
+            "periods": {
+              "unknown": 1
+            }
           },
           {
             "date": "2026-12-02",
-            "reports": 1
+            "reports": 1,
+            "periods": {
+              "unknown": 1
+            }
           },
           {
             "date": "2026-12-04",
-            "reports": 2
+            "reports": 2,
+            "periods": {
+              "unknown": 2
+            }
           },
           {
             "date": "2026-12-05",
-            "reports": 3
+            "reports": 3,
+            "periods": {
+              "unknown": 3
+            }
           },
           {
             "date": "2026-12-06",
-            "reports": 5
+            "reports": 5,
+            "periods": {
+              "unknown": 5
+            }
           },
           {
             "date": "2026-12-07",
-            "reports": 3
+            "reports": 3,
+            "periods": {
+              "unknown": 3
+            }
           },
           {
             "date": "2026-12-09",
-            "reports": 5
+            "reports": 5,
+            "periods": {
+              "unknown": 5
+            }
           },
           {
             "date": "2026-12-10",
-            "reports": 4
+            "reports": 4,
+            "periods": {
+              "unknown": 4
+            }
           },
           {
             "date": "2026-12-11",
-            "reports": 7
+            "reports": 7,
+            "periods": {
+              "unknown": 7
+            }
           }
         ],
         "areas": [
@@ -663,10 +715,6 @@
       "nightLights": "kashima/night_lights.geojson",
       "observations": {
         "day": {
-          "2026-11-22": "ok",
-          "2026-11-24": "cloudy",
-          "2026-11-26": "ok",
-          "2026-11-27": "ok",
           "2026-11-29": "ok",
           "2026-12-02": "ok",
           "2026-12-04": "ok",
@@ -674,15 +722,6 @@
           "2026-12-09": "cloudy"
         },
         "night": {
-          "2026-11-20": "hazy",
-          "2026-11-21": "hazy",
-          "2026-11-22": "hazy",
-          "2026-11-23": "hazy",
-          "2026-11-24": "hazy",
-          "2026-11-25": "hazy",
-          "2026-11-26": "hazy",
-          "2026-11-27": "hazy",
-          "2026-11-28": "hazy",
           "2026-11-29": "ok",
           "2026-11-30": "hazy",
           "2026-12-01": "ok",
@@ -697,31 +736,46 @@
           "2026-12-10": "ok"
         }
       },
-      "updatedAt": "2026-12-11T15:29:34Z",
+      "updatedAt": "2026-12-11T15:40:53Z",
       "sns": {
-        "updatedAt": "2026-12-11T15:13:38Z",
+        "updatedAt": "2026-12-11T15:40:53Z",
         "features": [],
         "bay": [],
         "teaser": [
           {
             "date": "2026-12-02",
-            "reports": 1
+            "reports": 1,
+            "periods": {
+              "unknown": 1
+            }
           },
           {
             "date": "2026-12-03",
-            "reports": 1
+            "reports": 1,
+            "periods": {
+              "unknown": 1
+            }
           },
           {
             "date": "2026-12-04",
-            "reports": 1
+            "reports": 1,
+            "periods": {
+              "unknown": 1
+            }
           },
           {
             "date": "2026-12-05",
-            "reports": 1
+            "reports": 1,
+            "periods": {
+              "unknown": 1
+            }
           },
           {
             "date": "2026-12-08",
-            "reports": 1
+            "reports": 1,
+            "periods": {
+              "unknown": 1
+            }
           }
         ],
         "areas": [
@@ -910,10 +964,6 @@
       "nightLights": "izu-islands/night_lights.geojson",
       "observations": {
         "day": {
-          "2026-11-22": "noisy",
-          "2026-11-24": "cloudy",
-          "2026-11-26": "ok",
-          "2026-11-27": "ok",
           "2026-11-29": "noisy",
           "2026-12-02": "ok",
           "2026-12-04": "ok",
@@ -921,15 +971,6 @@
           "2026-12-09": "cloudy"
         },
         "night": {
-          "2026-11-20": "hazy",
-          "2026-11-21": "hazy",
-          "2026-11-22": "hazy",
-          "2026-11-23": "hazy",
-          "2026-11-24": "hazy",
-          "2026-11-25": "hazy",
-          "2026-11-26": "hazy",
-          "2026-11-27": "hazy",
-          "2026-11-28": "hazy",
           "2026-11-29": "hazy",
           "2026-11-30": "hazy",
           "2026-12-01": "ok",
@@ -944,7 +985,7 @@
           "2026-12-10": "ok"
         }
       },
-      "updatedAt": "2026-12-11T15:28:18Z",
+      "updatedAt": "2026-12-11T15:39:29Z",
       "sns": {
         "updatedAt": "2026-12-11T15:13:38Z",
         "features": [],
