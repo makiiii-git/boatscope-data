@@ -1,7 +1,7 @@
 {
   "version": 2,
   "region": "sagami-bay",
-  "updatedAt": "2026-12-12T04:17:52Z",
+  "updatedAt": "2026-12-12T22:42:28Z",
   "sns": {
     "updatedAt": "2026-12-11T22:57:38Z",
     "features": [],
@@ -114,31 +114,31 @@
     {
       "month": "2025-12",
       "path": "sagami-bay/history/2025-12.geojson",
-      "updatedAt": "2026-12-11T22:13:18Z",
-      "days": 5,
-      "count": 644,
-      "fleets": 7
+      "updatedAt": "2026-12-12T22:31:12Z",
+      "days": 2,
+      "count": 234,
+      "fleets": 3
     },
     {
       "month": "2026-01",
       "path": "sagami-bay/history/2026-01.geojson",
-      "updatedAt": "2026-12-11T22:13:18Z",
+      "updatedAt": "2026-12-12T22:31:12Z",
       "days": 6,
-      "count": 621,
+      "count": 622,
       "fleets": 11
     },
     {
       "month": "2026-02",
       "path": "sagami-bay/history/2026-02.geojson",
-      "updatedAt": "2026-12-11T22:13:18Z",
+      "updatedAt": "2026-12-12T22:31:12Z",
       "days": 3,
-      "count": 194,
+      "count": 195,
       "fleets": 4
     },
     {
       "month": "2026-03",
       "path": "sagami-bay/history/2026-03.geojson",
-      "updatedAt": "2026-12-11T22:13:18Z",
+      "updatedAt": "2026-12-12T22:31:12Z",
       "days": 4,
       "count": 217,
       "fleets": 4
@@ -146,15 +146,15 @@
     {
       "month": "2026-04",
       "path": "sagami-bay/history/2026-04.geojson",
-      "updatedAt": "2026-12-11T22:13:18Z",
+      "updatedAt": "2026-12-12T22:31:12Z",
       "days": 4,
-      "count": 293,
+      "count": 295,
       "fleets": 4
     },
     {
       "month": "2026-05",
       "path": "sagami-bay/history/2026-05.geojson",
-      "updatedAt": "2026-12-11T22:13:18Z",
+      "updatedAt": "2026-12-12T22:31:12Z",
       "days": 2,
       "count": 624,
       "fleets": 17
@@ -162,7 +162,7 @@
     {
       "month": "2026-06",
       "path": "sagami-bay/history/2026-06.geojson",
-      "updatedAt": "2026-12-11T22:13:18Z",
+      "updatedAt": "2026-12-12T22:31:12Z",
       "days": 1,
       "count": 577,
       "fleets": 0
@@ -170,7 +170,7 @@
     {
       "month": "2026-07",
       "path": "sagami-bay/history/2026-07.geojson",
-      "updatedAt": "2026-12-11T22:13:18Z",
+      "updatedAt": "2026-12-12T22:31:12Z",
       "days": 6,
       "count": 658,
       "fleets": 3
@@ -178,9 +178,9 @@
     {
       "month": "2026-08",
       "path": "sagami-bay/history/2026-08.geojson",
-      "updatedAt": "2026-12-11T22:13:18Z",
+      "updatedAt": "2026-12-12T22:31:12Z",
       "days": 4,
-      "count": 174,
+      "count": 176,
       "fleets": 4
     },
     {
@@ -194,25 +194,25 @@
     {
       "month": "2026-10",
       "path": "sagami-bay/history/2026-10.geojson",
-      "updatedAt": "2026-12-11T22:13:18Z",
+      "updatedAt": "2026-12-12T22:31:12Z",
       "days": 6,
-      "count": 501,
+      "count": 505,
       "fleets": 11
     },
     {
       "month": "2026-11",
       "path": "sagami-bay/history/2026-11.geojson",
-      "updatedAt": "2026-12-11T22:13:18Z",
+      "updatedAt": "2026-12-12T22:31:12Z",
       "days": 5,
-      "count": 1941,
+      "count": 1943,
       "fleets": 59
     },
     {
       "month": "2026-12",
       "path": "sagami-bay/history/2026-12.geojson",
-      "updatedAt": "2026-12-11T22:13:18Z",
-      "days": 1,
-      "count": 102,
+      "updatedAt": "2026-12-12T22:31:12Z",
+      "days": 2,
+      "count": 115,
       "fleets": 1
     }
   ],
@@ -220,10 +220,10 @@
     "day": {
       "2026-12-02": "ok",
       "2026-12-07": "cloudy",
-      "2026-12-09": "cloudy"
+      "2026-12-09": "cloudy",
+      "2026-12-12": "ok"
     },
     "night": {
-      "2026-11-30": "ok",
       "2026-12-01": "ok",
       "2026-12-02": "ok",
       "2026-12-03": "ok",

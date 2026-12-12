@@ -1,7 +1,7 @@
 {
   "version": 2,
   "region": "tokyo-bay",
-  "updatedAt": "2026-12-12T04:17:52Z",
+  "updatedAt": "2026-12-12T22:42:28Z",
   "sns": {
     "updatedAt": "2026-12-11T16:05:37Z",
     "features": [],
@@ -137,55 +137,55 @@
     {
       "month": "2025-12",
       "path": "tokyo-bay/history/2025-12.geojson",
-      "updatedAt": "2026-12-11T22:10:45Z",
-      "days": 5,
-      "count": 3434,
-      "fleets": 32
+      "updatedAt": "2026-12-12T22:14:48Z",
+      "days": 2,
+      "count": 538,
+      "fleets": 12
     },
     {
       "month": "2026-01",
       "path": "tokyo-bay/history/2026-01.geojson",
-      "updatedAt": "2026-12-11T22:10:45Z",
+      "updatedAt": "2026-12-12T22:14:48Z",
       "days": 5,
-      "count": 1517,
-      "fleets": 38
+      "count": 1545,
+      "fleets": 37
     },
     {
       "month": "2026-02",
       "path": "tokyo-bay/history/2026-02.geojson",
-      "updatedAt": "2026-12-11T22:10:45Z",
+      "updatedAt": "2026-12-12T22:14:48Z",
       "days": 3,
-      "count": 590,
+      "count": 596,
       "fleets": 5
     },
     {
       "month": "2026-03",
       "path": "tokyo-bay/history/2026-03.geojson",
-      "updatedAt": "2026-12-11T22:10:45Z",
+      "updatedAt": "2026-12-12T22:14:48Z",
       "days": 4,
-      "count": 928,
+      "count": 934,
       "fleets": 21
     },
     {
       "month": "2026-04",
       "path": "tokyo-bay/history/2026-04.geojson",
-      "updatedAt": "2026-12-11T22:10:45Z",
+      "updatedAt": "2026-12-12T22:14:48Z",
       "days": 4,
-      "count": 1091,
+      "count": 1096,
       "fleets": 23
     },
     {
       "month": "2026-05",
       "path": "tokyo-bay/history/2026-05.geojson",
-      "updatedAt": "2026-12-11T22:10:45Z",
+      "updatedAt": "2026-12-12T22:14:48Z",
       "days": 3,
-      "count": 625,
+      "count": 628,
       "fleets": 2
     },
     {
       "month": "2026-06",
       "path": "tokyo-bay/history/2026-06.geojson",
-      "updatedAt": "2026-12-11T22:10:45Z",
+      "updatedAt": "2026-12-12T22:14:48Z",
       "days": 1,
       "count": 350,
       "fleets": 0
@@ -193,23 +193,23 @@
     {
       "month": "2026-07",
       "path": "tokyo-bay/history/2026-07.geojson",
-      "updatedAt": "2026-12-11T22:10:45Z",
+      "updatedAt": "2026-12-12T22:14:48Z",
       "days": 6,
-      "count": 1404,
+      "count": 1406,
       "fleets": 23
     },
     {
       "month": "2026-08",
       "path": "tokyo-bay/history/2026-08.geojson",
-      "updatedAt": "2026-12-11T22:10:45Z",
+      "updatedAt": "2026-12-12T22:14:48Z",
       "days": 6,
-      "count": 586,
+      "count": 588,
       "fleets": 7
     },
     {
       "month": "2026-09",
       "path": "tokyo-bay/history/2026-09.geojson",
-      "updatedAt": "2026-12-11T22:10:45Z",
+      "updatedAt": "2026-12-12T22:14:48Z",
       "days": 2,
       "count": 72,
       "fleets": 1
@@ -217,25 +217,25 @@
     {
       "month": "2026-10",
       "path": "tokyo-bay/history/2026-10.geojson",
-      "updatedAt": "2026-12-11T22:10:45Z",
+      "updatedAt": "2026-12-12T22:14:48Z",
       "days": 6,
-      "count": 1665,
+      "count": 1674,
       "fleets": 34
     },
     {
       "month": "2026-11",
       "path": "tokyo-bay/history/2026-11.geojson",
-      "updatedAt": "2026-12-11T22:10:45Z",
+      "updatedAt": "2026-12-12T22:14:48Z",
       "days": 5,
-      "count": 2060,
+      "count": 2077,
       "fleets": 48
     },
     {
       "month": "2026-12",
       "path": "tokyo-bay/history/2026-12.geojson",
-      "updatedAt": "2026-12-11T22:10:45Z",
-      "days": 1,
-      "count": 40,
+      "updatedAt": "2026-12-12T22:14:48Z",
+      "days": 2,
+      "count": 130,
       "fleets": 1
     }
   ],
@@ -244,10 +244,10 @@
       "2026-12-02": "ok",
       "2026-12-04": "cloudy",
       "2026-12-07": "cloudy",
-      "2026-12-09": "cloudy"
+      "2026-12-09": "cloudy",
+      "2026-12-12": "ok"
     },
     "night": {
-      "2026-11-30": "hazy",
       "2026-12-01": "ok",
       "2026-12-02": "ok",
       "2026-12-03": "ok",

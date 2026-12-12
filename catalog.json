@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-12T04:17:52Z",
+  "generatedAt": "2026-12-12T22:42:28Z",
   "access": {
-    "asOf": "2026-12-12",
+    "asOf": "2026-12-13",
     "sns": {
       "free": []
     }
@@ -10,43 +10,43 @@
   "outages": [],
   "regions": {
     "tokyo-bay": {
-      "updatedAt": "2026-12-12T04:10:31Z",
+      "updatedAt": "2026-12-12T22:14:48Z",
       "detections": "tokyo-bay/detections.geojson",
       "contours": "tokyo-bay/depth_contours.geojson",
       "nightLights": "tokyo-bay/night_lights.geojson",
       "detail": {
         "path": "tokyo-bay/region.json",
-        "updatedAt": "2026-12-12T04:17:52Z"
+        "updatedAt": "2026-12-12T22:42:28Z"
       }
     },
     "sagami-bay": {
       "detections": "sagami-bay/detections.geojson",
       "contours": "sagami-bay/depth_contours.geojson",
       "nightLights": "sagami-bay/night_lights.geojson",
-      "updatedAt": "2026-12-12T04:16:57Z",
+      "updatedAt": "2026-12-12T22:31:12Z",
       "detail": {
         "path": "sagami-bay/region.json",
-        "updatedAt": "2026-12-12T04:17:52Z"
+        "updatedAt": "2026-12-12T22:42:28Z"
       }
     },
     "kashima": {
       "detections": "kashima/detections.geojson",
       "contours": "kashima/depth_contours.geojson",
       "nightLights": "kashima/night_lights.geojson",
-      "updatedAt": "2026-12-12T04:17:27Z",
+      "updatedAt": "2026-12-12T22:42:03Z",
       "detail": {
         "path": "kashima/region.json",
-        "updatedAt": "2026-12-12T04:17:52Z"
+        "updatedAt": "2026-12-12T22:42:28Z"
       }
     },
     "izu-islands": {
       "detections": "izu-islands/detections.geojson",
       "contours": "izu-islands/depth_contours.geojson",
       "nightLights": "izu-islands/night_lights.geojson",
-      "updatedAt": "2026-12-12T04:16:25Z",
+      "updatedAt": "2026-12-12T22:28:35Z",
       "detail": {
         "path": "izu-islands/region.json",
-        "updatedAt": "2026-12-12T04:17:52Z"
+        "updatedAt": "2026-12-12T22:42:28Z"
       }
     }
   }
