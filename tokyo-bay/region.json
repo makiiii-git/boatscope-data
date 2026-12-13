@@ -1,20 +1,12 @@
 {
   "version": 2,
   "region": "tokyo-bay",
-  "updatedAt": "2026-12-12T22:42:28Z",
+  "updatedAt": "2026-12-13T04:16:01Z",
   "sns": {
-    "updatedAt": "2026-12-11T16:05:37Z",
+    "updatedAt": "2026-12-13T04:16:01Z",
     "features": [],
     "bay": [],
     "teaser": [
-      {
-        "date": "2026-12-06",
-        "reports": 8,
-        "periods": {
-          "day": 1,
-          "unknown": 7
-        }
-      },
       {
         "date": "2026-12-07",
         "reports": 1,
@@ -50,6 +42,13 @@
         "periods": {
           "day": 2,
           "unknown": 5
+        }
+      },
+      {
+        "date": "2026-12-12",
+        "reports": 15,
+        "periods": {
+          "day": 15
         }
       }
     ],
@@ -258,7 +257,8 @@
       "2026-12-08": "ok",
       "2026-12-09": "ok",
       "2026-12-10": "ok",
-      "2026-12-11": "hazy"
+      "2026-12-11": "hazy",
+      "2026-12-12": "ok"
     }
   }
 }

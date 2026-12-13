@@ -1,46 +1,49 @@
 {
   "version": 2,
   "region": "sagami-bay",
-  "updatedAt": "2026-12-12T22:42:28Z",
+  "updatedAt": "2026-12-13T04:16:01Z",
   "sns": {
-    "updatedAt": "2026-12-11T22:57:38Z",
+    "updatedAt": "2026-12-13T04:16:01Z",
     "features": [],
     "bay": [],
     "teaser": [
       {
-        "date": "2026-12-06",
-        "reports": 5,
-        "periods": {
-          "unknown": 5
-        }
-      },
-      {
         "date": "2026-12-07",
         "reports": 3,
         "periods": {
-          "unknown": 3
+          "day": 2,
+          "unknown": 1
         }
       },
       {
         "date": "2026-12-09",
         "reports": 5,
         "periods": {
-          "unknown": 5
+          "day": 2,
+          "unknown": 3
         }
       },
       {
         "date": "2026-12-10",
         "reports": 4,
         "periods": {
-          "unknown": 4
+          "day": 1,
+          "unknown": 3
         }
       },
       {
         "date": "2026-12-11",
         "reports": 7,
         "periods": {
-          "day": 1,
-          "unknown": 6
+          "day": 2,
+          "unknown": 5
+        }
+      },
+      {
+        "date": "2026-12-12",
+        "reports": 6,
+        "periods": {
+          "day": 6
         }
       }
     ],
@@ -234,7 +237,8 @@
       "2026-12-08": "ok",
       "2026-12-09": "ok",
       "2026-12-10": "ok",
-      "2026-12-11": "ok"
+      "2026-12-11": "ok",
+      "2026-12-12": "ok"
     }
   }
 }
