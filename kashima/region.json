@@ -1,19 +1,12 @@
 {
   "version": 2,
   "region": "kashima",
-  "updatedAt": "2026-12-14T08:12:06Z",
+  "updatedAt": "2026-12-14T15:02:46Z",
   "sns": {
-    "updatedAt": "2026-12-13T04:16:01Z",
+    "updatedAt": "2026-12-14T15:02:46Z",
     "features": [],
     "bay": [],
     "teaser": [
-      {
-        "date": "2026-12-08",
-        "reports": 1,
-        "periods": {
-          "unknown": 1
-        }
-      },
       {
         "date": "2026-12-12",
         "reports": 1,
