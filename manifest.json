@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-14T08:20:04Z",
+  "generatedAt": "2026-12-14T09:32:19Z",
   "regions": {
     "tokyo-bay": {
       "updatedAt": "2026-12-14T04:12:11Z",
@@ -877,7 +877,7 @@
           "2026-12-13": "ok"
         }
       },
-      "updatedAt": "2026-12-14T08:12:06Z",
+      "updatedAt": "2026-12-14T09:31:04Z",
       "sns": {
         "updatedAt": "2026-12-14T08:12:06Z",
         "features": [],
