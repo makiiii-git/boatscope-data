@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-15T01:27:46Z",
+  "generatedAt": "2026-12-15T11:33:02Z",
   "regions": {
     "tokyo-bay": {
-      "updatedAt": "2026-12-15T01:11:53Z",
+      "updatedAt": "2026-12-15T11:33:02Z",
       "detections": "tokyo-bay/detections.geojson",
       "contours": "tokyo-bay/depth_contours.geojson",
       "nightLights": "tokyo-bay/night_lights.geojson",
@@ -114,7 +114,7 @@
         }
       ],
       "sns": {
-        "updatedAt": "2026-12-15T00:53:08Z",
+        "updatedAt": "2026-12-15T11:33:02Z",
         "features": [],
         "bay": [],
         "teaser": [
@@ -153,11 +153,18 @@
           },
           {
             "date": "2026-12-13",
-            "reports": 19,
+            "reports": 20,
             "periods": {
-              "day": 18,
-              "night": 1,
+              "day": 19,
+              "night": 2,
               "unknown": 1
+            }
+          },
+          {
+            "date": "2026-12-15",
+            "reports": 3,
+            "periods": {
+              "day": 3
             }
           }
         ],
@@ -425,9 +432,9 @@
           "night": "2026-12-14"
         }
       },
-      "updatedAt": "2026-12-15T01:12:52Z",
+      "updatedAt": "2026-12-15T11:33:02Z",
       "sns": {
-        "updatedAt": "2026-12-14T08:20:04Z",
+        "updatedAt": "2026-12-15T11:33:02Z",
         "features": [],
         "bay": [],
         "teaser": [
@@ -471,6 +478,13 @@
           },
           {
             "date": "2026-12-14",
+            "reports": 1,
+            "periods": {
+              "day": 1
+            }
+          },
+          {
+            "date": "2026-12-15",
             "reports": 1,
             "periods": {
               "day": 1
