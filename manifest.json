@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-14T15:02:46Z",
+  "generatedAt": "2026-12-15T00:53:08Z",
   "regions": {
     "tokyo-bay": {
-      "updatedAt": "2026-12-14T15:02:46Z",
+      "updatedAt": "2026-12-15T00:53:08Z",
       "detections": "tokyo-bay/detections.geojson",
       "contours": "tokyo-bay/depth_contours.geojson",
       "nightLights": "tokyo-bay/night_lights.geojson",
@@ -114,27 +114,12 @@
         }
       ],
       "sns": {
-        "updatedAt": "2026-12-14T15:02:46Z",
+        "updatedAt": "2026-12-15T00:53:08Z",
         "features": [],
         "bay": [],
         "teaser": [
           {
             "date": "2026-12-09",
-            "reports": 6,
-            "periods": {
-              "day": 1,
-              "unknown": 5
-            }
-          },
-          {
-            "date": "2026-12-10",
-            "reports": 2,
-            "periods": {
-              "unknown": 2
-            }
-          },
-          {
-            "date": "2026-12-11",
             "reports": 7,
             "periods": {
               "day": 2,
@@ -142,17 +127,36 @@
             }
           },
           {
-            "date": "2026-12-12",
-            "reports": 15,
+            "date": "2026-12-10",
+            "reports": 3,
             "periods": {
-              "day": 15
+              "day": 1,
+              "unknown": 2
+            }
+          },
+          {
+            "date": "2026-12-11",
+            "reports": 8,
+            "periods": {
+              "day": 3,
+              "night": 1,
+              "unknown": 5
+            }
+          },
+          {
+            "date": "2026-12-12",
+            "reports": 17,
+            "periods": {
+              "day": 17,
+              "night": 1
             }
           },
           {
             "date": "2026-12-13",
-            "reports": 15,
+            "reports": 19,
             "periods": {
-              "day": 14,
+              "day": 18,
+              "night": 1,
               "unknown": 1
             }
           }
@@ -229,6 +233,27 @@
             ]
           },
           {
+            "area": "館山沖",
+            "center": [
+              139.8,
+              35.0
+            ]
+          },
+          {
+            "area": "洲崎沖",
+            "center": [
+              139.72,
+              34.96
+            ]
+          },
+          {
+            "area": "布良沖",
+            "center": [
+              139.83,
+              34.87
+            ]
+          },
+          {
             "area": "湾奥",
             "center": [
               139.84,
@@ -248,13 +273,13 @@
         "night": {
           "2026-12-03": "ok",
           "2026-12-04": "ok",
-          "2026-12-05": "hazy",
+          "2026-12-05": "ok",
           "2026-12-06": "ok",
           "2026-12-07": "ok",
           "2026-12-08": "ok",
           "2026-12-09": "ok",
           "2026-12-10": "ok",
-          "2026-12-11": "hazy",
+          "2026-12-11": "ok",
           "2026-12-12": "ok",
           "2026-12-13": "ok"
         }
@@ -362,9 +387,9 @@
         {
           "month": "2026-12",
           "path": "sagami-bay/history/2026-12.geojson",
-          "updatedAt": "2026-12-12T22:31:12Z",
+          "updatedAt": "2026-12-15T00:36:06Z",
           "days": 2,
-          "count": 115,
+          "count": 125,
           "fleets": 1
         }
       ],
@@ -378,7 +403,6 @@
           "2026-12-12": "ok"
         },
         "night": {
-          "2026-12-02": "ok",
           "2026-12-03": "ok",
           "2026-12-04": "ok",
           "2026-12-05": "ok",
@@ -392,7 +416,7 @@
           "2026-12-13": "ok"
         }
       },
-      "updatedAt": "2026-12-14T08:20:04Z",
+      "updatedAt": "2026-12-15T00:36:06Z",
       "sns": {
         "updatedAt": "2026-12-14T08:20:04Z",
         "features": [],
@@ -613,9 +637,9 @@
         {
           "month": "2026-12",
           "path": "kashima/history/2026-12.geojson",
-          "updatedAt": "2026-12-12T22:42:03Z",
+          "updatedAt": "2026-12-15T00:48:16Z",
           "days": 3,
-          "count": 1042,
+          "count": 1047,
           "fleets": 6
         }
       ],
@@ -640,12 +664,13 @@
           "2026-12-10": "ok",
           "2026-12-11": "ok",
           "2026-12-12": "ok",
-          "2026-12-13": "ok"
+          "2026-12-13": "ok",
+          "2026-12-14": "ok"
         }
       },
-      "updatedAt": "2026-12-14T15:02:46Z",
+      "updatedAt": "2026-12-15T00:53:08Z",
       "sns": {
-        "updatedAt": "2026-12-14T15:02:46Z",
+        "updatedAt": "2026-12-15T00:53:08Z",
         "features": [],
         "bay": [],
         "teaser": [
@@ -726,6 +751,13 @@
             "center": [
               140.0,
               34.93
+            ]
+          },
+          {
+            "area": "白浜沖",
+            "center": [
+              140.05,
+              34.77
             ]
           }
         ]
@@ -863,7 +895,7 @@
           "2026-12-13": "ok"
         }
       },
-      "updatedAt": "2026-12-14T09:31:04Z",
+      "updatedAt": "2026-12-15T00:33:10Z",
       "sns": {
         "updatedAt": "2026-12-14T08:12:06Z",
         "features": [],
