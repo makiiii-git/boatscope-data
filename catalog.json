@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-16T14:34:24Z",
+  "generatedAt": "2026-12-16T15:49:17Z",
   "access": {
-    "asOf": "2026-12-16",
+    "asOf": "2026-12-17",
     "sns": {
       "free": []
     }
@@ -10,23 +10,23 @@
   "outages": [],
   "regions": {
     "tokyo-bay": {
-      "updatedAt": "2026-12-16T11:35:26Z",
+      "updatedAt": "2026-12-16T15:49:17Z",
       "detections": "tokyo-bay/detections.geojson",
       "contours": "tokyo-bay/depth_contours.geojson",
       "nightLights": "tokyo-bay/night_lights.geojson",
       "detail": {
         "path": "tokyo-bay/region.json",
-        "updatedAt": "2026-12-16T11:35:26Z"
+        "updatedAt": "2026-12-16T15:49:17Z"
       }
     },
     "sagami-bay": {
       "detections": "sagami-bay/detections.geojson",
       "contours": "sagami-bay/depth_contours.geojson",
       "nightLights": "sagami-bay/night_lights.geojson",
-      "updatedAt": "2026-12-16T13:13:44Z",
+      "updatedAt": "2026-12-16T15:49:17Z",
       "detail": {
         "path": "sagami-bay/region.json",
-        "updatedAt": "2026-12-16T13:13:44Z"
+        "updatedAt": "2026-12-16T15:49:17Z"
       }
     },
     "kashima": {
@@ -43,20 +43,20 @@
       "detections": "izu-islands/detections.geojson",
       "contours": "izu-islands/depth_contours.geojson",
       "nightLights": "izu-islands/night_lights.geojson",
-      "updatedAt": "2026-12-16T14:30:18Z",
+      "updatedAt": "2026-12-16T15:47:26Z",
       "detail": {
         "path": "izu-islands/region.json",
-        "updatedAt": "2026-12-16T14:34:24Z"
+        "updatedAt": "2026-12-16T15:49:17Z"
       }
     },
     "sotobo": {
       "detections": "sotobo/detections.geojson",
       "contours": "sotobo/depth_contours.geojson",
       "nightLights": "sotobo/night_lights.geojson",
-      "updatedAt": "2026-12-16T14:34:24Z",
+      "updatedAt": "2026-12-16T15:48:24Z",
       "detail": {
         "path": "sotobo/region.json",
-        "updatedAt": "2026-12-16T14:34:24Z"
+        "updatedAt": "2026-12-16T15:49:17Z"
       }
     }
   }
