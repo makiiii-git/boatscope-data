@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T03:01:37Z",
+  "generatedAt": "2026-12-16T09:04:25Z",
   "regions": {
     "tokyo-bay": {
-      "updatedAt": "2026-12-16T03:00:13Z",
+      "updatedAt": "2026-12-16T09:03:28Z",
       "detections": "tokyo-bay/detections.geojson",
       "contours": "tokyo-bay/depth_contours.geojson",
       "nightLights": "tokyo-bay/night_lights.geojson",
@@ -11,23 +11,23 @@
         {
           "month": "2025-12",
           "path": "tokyo-bay/history/2025-12.geojson",
-          "updatedAt": "2026-12-15T01:11:53Z",
+          "updatedAt": "2026-12-16T09:03:28Z",
           "days": 4,
-          "count": 671,
-          "fleets": 15
+          "count": 602,
+          "fleets": 10
         },
         {
           "month": "2026-01",
           "path": "tokyo-bay/history/2026-01.geojson",
-          "updatedAt": "2026-12-15T01:11:53Z",
+          "updatedAt": "2026-12-16T09:03:28Z",
           "days": 11,
-          "count": 1861,
-          "fleets": 46
+          "count": 1842,
+          "fleets": 44
         },
         {
           "month": "2026-02",
           "path": "tokyo-bay/history/2026-02.geojson",
-          "updatedAt": "2026-12-15T01:11:53Z",
+          "updatedAt": "2026-12-16T09:03:28Z",
           "days": 4,
           "count": 700,
           "fleets": 9
@@ -35,81 +35,81 @@
         {
           "month": "2026-03",
           "path": "tokyo-bay/history/2026-03.geojson",
-          "updatedAt": "2026-12-15T01:11:53Z",
+          "updatedAt": "2026-12-16T09:03:28Z",
           "days": 8,
-          "count": 1175,
+          "count": 1106,
           "fleets": 25
         },
         {
           "month": "2026-04",
           "path": "tokyo-bay/history/2026-04.geojson",
-          "updatedAt": "2026-12-15T01:11:53Z",
+          "updatedAt": "2026-12-16T09:03:28Z",
           "days": 6,
-          "count": 1543,
-          "fleets": 35
+          "count": 1180,
+          "fleets": 25
         },
         {
           "month": "2026-05",
           "path": "tokyo-bay/history/2026-05.geojson",
-          "updatedAt": "2026-12-15T01:11:53Z",
+          "updatedAt": "2026-12-16T09:03:28Z",
           "days": 6,
-          "count": 978,
-          "fleets": 2
+          "count": 427,
+          "fleets": 16
         },
         {
           "month": "2026-06",
           "path": "tokyo-bay/history/2026-06.geojson",
-          "updatedAt": "2026-12-15T01:11:53Z",
+          "updatedAt": "2026-12-16T09:03:28Z",
           "days": 2,
-          "count": 563,
-          "fleets": 0
+          "count": 281,
+          "fleets": 10
         },
         {
           "month": "2026-07",
           "path": "tokyo-bay/history/2026-07.geojson",
-          "updatedAt": "2026-12-15T01:11:53Z",
+          "updatedAt": "2026-12-16T09:03:28Z",
           "days": 7,
-          "count": 2285,
-          "fleets": 18
+          "count": 1323,
+          "fleets": 40
         },
         {
           "month": "2026-08",
           "path": "tokyo-bay/history/2026-08.geojson",
-          "updatedAt": "2026-12-15T01:11:53Z",
+          "updatedAt": "2026-12-16T09:03:28Z",
           "days": 9,
-          "count": 1253,
-          "fleets": 8
+          "count": 781,
+          "fleets": 10
         },
         {
           "month": "2026-09",
           "path": "tokyo-bay/history/2026-09.geojson",
-          "updatedAt": "2026-12-15T01:11:53Z",
+          "updatedAt": "2026-12-16T09:03:28Z",
           "days": 3,
-          "count": 399,
-          "fleets": 17
+          "count": 173,
+          "fleets": 1
         },
         {
           "month": "2026-10",
           "path": "tokyo-bay/history/2026-10.geojson",
-          "updatedAt": "2026-12-15T01:11:53Z",
+          "updatedAt": "2026-12-16T09:03:28Z",
           "days": 8,
-          "count": 1974,
-          "fleets": 41
+          "count": 1785,
+          "fleets": 32
         },
         {
           "month": "2026-11",
           "path": "tokyo-bay/history/2026-11.geojson",
-          "updatedAt": "2026-12-15T01:11:53Z",
+          "updatedAt": "2026-12-16T09:03:28Z",
           "days": 7,
-          "count": 4187,
-          "fleets": 39
+          "count": 2254,
+          "fleets": 41
         },
         {
           "month": "2026-12",
           "path": "tokyo-bay/history/2026-12.geojson",
-          "updatedAt": "2026-12-15T01:11:53Z",
+          "updatedAt": "2026-12-16T09:03:28Z",
           "days": 3,
-          "count": 215,
+          "count": 213,
           "fleets": 1
         }
       ],
@@ -271,14 +271,13 @@
       },
       "observations": {
         "day": {
-          "2026-12-04": "ok",
           "2026-12-07": "cloudy",
           "2026-12-09": "cloudy",
           "2026-12-12": "ok",
-          "2026-12-14": "cloudy"
+          "2026-12-14": "cloudy",
+          "2026-12-16": "cloudy"
         },
         "night": {
-          "2026-12-04": "ok",
           "2026-12-05": "ok",
           "2026-12-06": "ok",
           "2026-12-07": "ok",
@@ -292,7 +291,7 @@
           "2026-12-15": "ok"
         },
         "checked": {
-          "day": "2026-12-15",
+          "day": "2026-12-16",
           "night": "2026-12-15"
         }
       }
@@ -303,105 +302,105 @@
         {
           "month": "2025-12",
           "path": "sagami-bay/history/2025-12.geojson",
-          "updatedAt": "2026-12-15T01:12:52Z",
+          "updatedAt": "2026-12-16T09:04:00Z",
           "days": 2,
-          "count": 327,
-          "fleets": 3
+          "count": 253,
+          "fleets": 2
         },
         {
           "month": "2026-01",
           "path": "sagami-bay/history/2026-01.geojson",
-          "updatedAt": "2026-12-15T01:12:52Z",
+          "updatedAt": "2026-12-16T09:04:00Z",
           "days": 6,
-          "count": 712,
-          "fleets": 12
+          "count": 521,
+          "fleets": 9
         },
         {
           "month": "2026-02",
           "path": "sagami-bay/history/2026-02.geojson",
-          "updatedAt": "2026-12-15T01:12:52Z",
+          "updatedAt": "2026-12-16T09:04:00Z",
           "days": 3,
           "count": 220,
-          "fleets": 5
+          "fleets": 6
         },
         {
           "month": "2026-03",
           "path": "sagami-bay/history/2026-03.geojson",
-          "updatedAt": "2026-12-15T01:12:52Z",
+          "updatedAt": "2026-12-16T09:04:00Z",
           "days": 5,
-          "count": 254,
+          "count": 239,
           "fleets": 4
         },
         {
           "month": "2026-04",
           "path": "sagami-bay/history/2026-04.geojson",
-          "updatedAt": "2026-12-15T01:12:52Z",
+          "updatedAt": "2026-12-16T09:04:00Z",
           "days": 4,
-          "count": 361,
+          "count": 252,
           "fleets": 5
         },
         {
           "month": "2026-05",
           "path": "sagami-bay/history/2026-05.geojson",
-          "updatedAt": "2026-12-15T01:12:52Z",
+          "updatedAt": "2026-12-16T09:04:00Z",
           "days": 2,
-          "count": 766,
-          "fleets": 18
+          "count": 168,
+          "fleets": 6
         },
         {
           "month": "2026-06",
           "path": "sagami-bay/history/2026-06.geojson",
-          "updatedAt": "2026-12-15T01:12:52Z",
+          "updatedAt": "2026-12-16T09:04:00Z",
           "days": 1,
-          "count": 755,
-          "fleets": 0
+          "count": 202,
+          "fleets": 6
         },
         {
           "month": "2026-07",
           "path": "sagami-bay/history/2026-07.geojson",
-          "updatedAt": "2026-12-15T01:12:52Z",
+          "updatedAt": "2026-12-16T09:04:00Z",
           "days": 6,
-          "count": 951,
-          "fleets": 22
+          "count": 447,
+          "fleets": 2
         },
         {
           "month": "2026-08",
           "path": "sagami-bay/history/2026-08.geojson",
-          "updatedAt": "2026-12-15T01:12:52Z",
+          "updatedAt": "2026-12-16T09:04:00Z",
           "days": 4,
-          "count": 353,
-          "fleets": 12
+          "count": 218,
+          "fleets": 4
         },
         {
           "month": "2026-09",
           "path": "sagami-bay/history/2026-09.geojson",
-          "updatedAt": "2026-12-15T01:12:52Z",
+          "updatedAt": "2026-12-16T09:04:00Z",
           "days": 3,
-          "count": 435,
-          "fleets": 15
+          "count": 202,
+          "fleets": 0
         },
         {
           "month": "2026-10",
           "path": "sagami-bay/history/2026-10.geojson",
-          "updatedAt": "2026-12-15T01:12:52Z",
+          "updatedAt": "2026-12-16T09:04:00Z",
           "days": 6,
-          "count": 565,
+          "count": 556,
           "fleets": 11
         },
         {
           "month": "2026-11",
           "path": "sagami-bay/history/2026-11.geojson",
-          "updatedAt": "2026-12-15T01:12:52Z",
+          "updatedAt": "2026-12-16T09:04:00Z",
           "days": 5,
-          "count": 2691,
-          "fleets": 108
+          "count": 734,
+          "fleets": 12
         },
         {
           "month": "2026-12",
           "path": "sagami-bay/history/2026-12.geojson",
-          "updatedAt": "2026-12-15T01:12:52Z",
+          "updatedAt": "2026-12-16T09:04:00Z",
           "days": 2,
-          "count": 142,
+          "count": 141,
           "fleets": 2
         }
       ],
@@ -428,11 +427,11 @@
           "2026-12-15": "ok"
         },
         "checked": {
-          "day": "2026-12-15",
+          "day": "2026-12-16",
           "night": "2026-12-15"
         }
       },
-      "updatedAt": "2026-12-16T03:00:59Z",
+      "updatedAt": "2026-12-16T09:04:00Z",
       "sns": {
         "updatedAt": "2026-12-15T11:33:02Z",
         "features": [],
@@ -670,14 +669,13 @@
       "nightLights": "kashima/night_lights.geojson",
       "observations": {
         "day": {
-          "2026-12-04": "ok",
           "2026-12-07": "cloudy",
           "2026-12-09": "cloudy",
           "2026-12-12": "ok",
-          "2026-12-14": "cloudy"
+          "2026-12-14": "cloudy",
+          "2026-12-16": "cloudy"
         },
         "night": {
-          "2026-12-04": "ok",
           "2026-12-05": "ok",
           "2026-12-06": "ok",
           "2026-12-07": "ok",
@@ -691,7 +689,7 @@
           "2026-12-15": "ok"
         },
         "checked": {
-          "day": "2026-12-15",
+          "day": "2026-12-16",
           "night": "2026-12-15"
         }
       },
@@ -796,120 +794,119 @@
         {
           "month": "2025-12",
           "path": "izu-islands/history/2025-12.geojson",
-          "updatedAt": "2026-12-11T09:32:27Z",
-          "days": 3,
+          "updatedAt": "2026-12-16T09:03:44Z",
+          "days": 2,
           "count": 278,
           "fleets": 0
         },
         {
           "month": "2026-01",
           "path": "izu-islands/history/2026-01.geojson",
-          "updatedAt": "2026-12-14T08:10:55Z",
+          "updatedAt": "2026-12-16T09:03:44Z",
           "days": 8,
-          "count": 5332,
-          "fleets": 37
+          "count": 2937,
+          "fleets": 52
         },
         {
           "month": "2026-02",
           "path": "izu-islands/history/2026-02.geojson",
-          "updatedAt": "2026-12-14T08:10:55Z",
+          "updatedAt": "2026-12-16T09:03:44Z",
           "days": 6,
-          "count": 3449,
-          "fleets": 74
+          "count": 2814,
+          "fleets": 35
         },
         {
           "month": "2026-03",
           "path": "izu-islands/history/2026-03.geojson",
-          "updatedAt": "2026-12-14T08:10:55Z",
+          "updatedAt": "2026-12-16T09:03:44Z",
           "days": 12,
-          "count": 3143,
-          "fleets": 11
+          "count": 1494,
+          "fleets": 3
         },
         {
           "month": "2026-04",
           "path": "izu-islands/history/2026-04.geojson",
-          "updatedAt": "2026-12-14T08:10:55Z",
-          "days": 9,
-          "count": 1754,
-          "fleets": 9
+          "updatedAt": "2026-12-16T09:03:44Z",
+          "days": 10,
+          "count": 1024,
+          "fleets": 1
         },
         {
           "month": "2026-05",
           "path": "izu-islands/history/2026-05.geojson",
-          "updatedAt": "2026-12-14T08:10:55Z",
+          "updatedAt": "2026-12-16T09:03:44Z",
           "days": 8,
-          "count": 2013,
-          "fleets": 17
+          "count": 275,
+          "fleets": 2
         },
         {
           "month": "2026-06",
           "path": "izu-islands/history/2026-06.geojson",
-          "updatedAt": "2026-12-11T09:32:27Z",
-          "days": 2,
-          "count": 207,
-          "fleets": 4
+          "updatedAt": "2026-12-16T09:03:44Z",
+          "days": 3,
+          "count": 15,
+          "fleets": 0
         },
         {
           "month": "2026-07",
           "path": "izu-islands/history/2026-07.geojson",
-          "updatedAt": "2026-12-14T08:10:55Z",
+          "updatedAt": "2026-12-16T09:03:44Z",
           "days": 9,
-          "count": 3867,
-          "fleets": 140
+          "count": 740,
+          "fleets": 5
         },
         {
           "month": "2026-08",
           "path": "izu-islands/history/2026-08.geojson",
-          "updatedAt": "2026-12-14T08:10:55Z",
-          "days": 11,
-          "count": 1987,
-          "fleets": 6
+          "updatedAt": "2026-12-16T09:03:44Z",
+          "days": 13,
+          "count": 905,
+          "fleets": 7
         },
         {
           "month": "2026-09",
           "path": "izu-islands/history/2026-09.geojson",
-          "updatedAt": "2026-12-14T08:10:55Z",
+          "updatedAt": "2026-12-16T09:03:44Z",
           "days": 7,
-          "count": 2697,
-          "fleets": 49
+          "count": 462,
+          "fleets": 0
         },
         {
           "month": "2026-10",
           "path": "izu-islands/history/2026-10.geojson",
-          "updatedAt": "2026-12-14T08:10:55Z",
-          "days": 8,
-          "count": 2151,
-          "fleets": 32
+          "updatedAt": "2026-12-16T09:03:44Z",
+          "days": 10,
+          "count": 2611,
+          "fleets": 4
         },
         {
           "month": "2026-11",
           "path": "izu-islands/history/2026-11.geojson",
-          "updatedAt": "2026-12-14T08:10:55Z",
-          "days": 5,
-          "count": 340,
-          "fleets": 3
+          "updatedAt": "2026-12-16T09:03:44Z",
+          "days": 7,
+          "count": 2445,
+          "fleets": 37
         },
         {
           "month": "2026-12",
           "path": "izu-islands/history/2026-12.geojson",
-          "updatedAt": "2026-12-14T08:10:55Z",
-          "days": 4,
-          "count": 953,
-          "fleets": 10
+          "updatedAt": "2026-12-16T09:03:44Z",
+          "days": 5,
+          "count": 938,
+          "fleets": 8
         }
       ],
       "contours": "izu-islands/depth_contours.geojson",
       "nightLights": "izu-islands/night_lights.geojson",
       "observations": {
         "day": {
-          "2026-12-04": "ok",
           "2026-12-07": "ok",
           "2026-12-09": "cloudy",
           "2026-12-12": "ok",
-          "2026-12-14": "cloudy"
+          "2026-12-14": "cloudy",
+          "2026-12-16": "ok"
         },
         "night": {
-          "2026-12-04": "ok",
           "2026-12-05": "ok",
           "2026-12-06": "ok",
           "2026-12-07": "ok",
@@ -923,11 +920,11 @@
           "2026-12-15": "ok"
         },
         "checked": {
-          "day": "2026-12-15",
+          "day": "2026-12-16",
           "night": "2026-12-15"
         }
       },
-      "updatedAt": "2026-12-16T03:00:37Z",
+      "updatedAt": "2026-12-16T09:03:44Z",
       "sns": {
         "updatedAt": "2026-12-14T08:12:06Z",
         "features": [],
