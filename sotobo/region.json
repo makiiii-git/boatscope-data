@@ -1,0 +1,201 @@
+{
+  "version": 2,
+  "region": "sotobo",
+  "updatedAt": "2026-12-16T14:34:24Z",
+  "sns": {
+    "updatedAt": "2026-12-16T14:34:24Z",
+    "features": [],
+    "bay": [],
+    "teaser": [],
+    "areas": [
+      {
+        "area": "銚子沖",
+        "center": [
+          140.95,
+          35.7
+        ]
+      },
+      {
+        "area": "飯岡沖",
+        "center": [
+          140.72,
+          35.65
+        ]
+      },
+      {
+        "area": "九十九里沖",
+        "center": [
+          140.55,
+          35.47
+        ]
+      },
+      {
+        "area": "大原沖",
+        "center": [
+          140.45,
+          35.23
+        ]
+      },
+      {
+        "area": "勝浦沖",
+        "center": [
+          140.33,
+          35.1
+        ]
+      },
+      {
+        "area": "鴨川沖",
+        "center": [
+          140.12,
+          35.07
+        ]
+      },
+      {
+        "area": "千倉沖",
+        "center": [
+          140.0,
+          34.93
+        ]
+      },
+      {
+        "area": "白浜沖",
+        "center": [
+          140.05,
+          34.77
+        ]
+      }
+    ]
+  },
+  "history": [
+    {
+      "month": "2025-12",
+      "path": "sotobo/history/2025-12.geojson",
+      "updatedAt": "2026-12-16T14:31:31Z",
+      "days": 4,
+      "count": 840,
+      "fleets": 7
+    },
+    {
+      "month": "2026-01",
+      "path": "sotobo/history/2026-01.geojson",
+      "updatedAt": "2026-12-16T14:31:31Z",
+      "days": 6,
+      "count": 1239,
+      "fleets": 8
+    },
+    {
+      "month": "2026-02",
+      "path": "sotobo/history/2026-02.geojson",
+      "updatedAt": "2026-12-16T14:31:31Z",
+      "days": 9,
+      "count": 900,
+      "fleets": 7
+    },
+    {
+      "month": "2026-03",
+      "path": "sotobo/history/2026-03.geojson",
+      "updatedAt": "2026-12-16T14:31:31Z",
+      "days": 8,
+      "count": 1534,
+      "fleets": 9
+    },
+    {
+      "month": "2026-04",
+      "path": "sotobo/history/2026-04.geojson",
+      "updatedAt": "2026-12-16T14:31:31Z",
+      "days": 6,
+      "count": 596,
+      "fleets": 8
+    },
+    {
+      "month": "2026-05",
+      "path": "sotobo/history/2026-05.geojson",
+      "updatedAt": "2026-12-16T14:31:31Z",
+      "days": 5,
+      "count": 43,
+      "fleets": 0
+    },
+    {
+      "month": "2026-06",
+      "path": "sotobo/history/2026-06.geojson",
+      "updatedAt": "2026-12-16T14:31:31Z",
+      "days": 1,
+      "count": 0,
+      "fleets": 0
+    },
+    {
+      "month": "2026-07",
+      "path": "sotobo/history/2026-07.geojson",
+      "updatedAt": "2026-12-16T14:31:31Z",
+      "days": 6,
+      "count": 250,
+      "fleets": 7
+    },
+    {
+      "month": "2026-08",
+      "path": "sotobo/history/2026-08.geojson",
+      "updatedAt": "2026-12-16T14:31:31Z",
+      "days": 10,
+      "count": 883,
+      "fleets": 13
+    },
+    {
+      "month": "2026-09",
+      "path": "sotobo/history/2026-09.geojson",
+      "updatedAt": "2026-12-16T14:31:31Z",
+      "days": 5,
+      "count": 61,
+      "fleets": 0
+    },
+    {
+      "month": "2026-10",
+      "path": "sotobo/history/2026-10.geojson",
+      "updatedAt": "2026-12-16T14:31:31Z",
+      "days": 10,
+      "count": 1223,
+      "fleets": 9
+    },
+    {
+      "month": "2026-11",
+      "path": "sotobo/history/2026-11.geojson",
+      "updatedAt": "2026-12-16T14:31:31Z",
+      "days": 10,
+      "count": 1345,
+      "fleets": 8
+    },
+    {
+      "month": "2026-12",
+      "path": "sotobo/history/2026-12.geojson",
+      "updatedAt": "2026-12-16T14:31:31Z",
+      "days": 3,
+      "count": 1055,
+      "fleets": 6
+    }
+  ],
+  "observations": {
+    "day": {
+      "2026-12-07": "cloudy",
+      "2026-12-09": "cloudy",
+      "2026-12-12": "ok",
+      "2026-12-14": "cloudy",
+      "2026-12-16": "cloudy"
+    },
+    "night": {
+      "2026-12-05": "ok",
+      "2026-12-06": "ok",
+      "2026-12-07": "ok",
+      "2026-12-08": "ok",
+      "2026-12-09": "ok",
+      "2026-12-10": "ok",
+      "2026-12-11": "ok",
+      "2026-12-12": "ok",
+      "2026-12-13": "ok",
+      "2026-12-14": "ok",
+      "2026-12-15": "ok"
+    },
+    "checked": {
+      "day": "2026-12-16",
+      "night": "2026-12-15"
+    }
+  }
+}
