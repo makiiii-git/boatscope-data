@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T09:04:25Z",
+  "generatedAt": "2026-12-16T11:35:26Z",
   "regions": {
     "tokyo-bay": {
-      "updatedAt": "2026-12-16T09:03:28Z",
+      "updatedAt": "2026-12-16T11:35:26Z",
       "detections": "tokyo-bay/detections.geojson",
       "contours": "tokyo-bay/depth_contours.geojson",
       "nightLights": "tokyo-bay/night_lights.geojson",
@@ -114,18 +114,10 @@
         }
       ],
       "sns": {
-        "updatedAt": "2026-12-15T11:33:02Z",
+        "updatedAt": "2026-12-16T11:35:26Z",
         "features": [],
         "bay": [],
         "teaser": [
-          {
-            "date": "2026-12-09",
-            "reports": 7,
-            "periods": {
-              "day": 2,
-              "unknown": 5
-            }
-          },
           {
             "date": "2026-12-10",
             "reports": 3,
@@ -145,9 +137,9 @@
           },
           {
             "date": "2026-12-12",
-            "reports": 17,
+            "reports": 19,
             "periods": {
-              "day": 17,
+              "day": 19,
               "night": 1
             }
           },
@@ -156,15 +148,24 @@
             "reports": 20,
             "periods": {
               "day": 19,
-              "night": 2,
+              "night": 1,
               "unknown": 1
             }
           },
           {
             "date": "2026-12-15",
-            "reports": 3,
+            "reports": 4,
             "periods": {
-              "day": 3
+              "day": 4,
+              "night": 1
+            }
+          },
+          {
+            "date": "2026-12-16",
+            "reports": 10,
+            "periods": {
+              "day": 10,
+              "night": 1
             }
           }
         ],
@@ -431,20 +432,12 @@
           "night": "2026-12-15"
         }
       },
-      "updatedAt": "2026-12-16T09:04:00Z",
+      "updatedAt": "2026-12-16T11:35:26Z",
       "sns": {
-        "updatedAt": "2026-12-15T11:33:02Z",
+        "updatedAt": "2026-12-16T11:35:26Z",
         "features": [],
         "bay": [],
         "teaser": [
-          {
-            "date": "2026-12-09",
-            "reports": 5,
-            "periods": {
-              "day": 2,
-              "unknown": 3
-            }
-          },
           {
             "date": "2026-12-10",
             "reports": 4,
