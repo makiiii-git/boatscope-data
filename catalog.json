@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-16T12:07:23Z",
+  "generatedAt": "2026-12-16T13:13:44Z",
   "access": {
     "asOf": "2026-12-16",
     "sns": {
@@ -23,10 +23,10 @@
       "detections": "sagami-bay/detections.geojson",
       "contours": "sagami-bay/depth_contours.geojson",
       "nightLights": "sagami-bay/night_lights.geojson",
-      "updatedAt": "2026-12-16T12:07:23Z",
+      "updatedAt": "2026-12-16T13:13:44Z",
       "detail": {
         "path": "sagami-bay/region.json",
-        "updatedAt": "2026-12-16T12:07:23Z"
+        "updatedAt": "2026-12-16T13:13:44Z"
       }
     },
     "kashima": {
@@ -43,10 +43,10 @@
       "detections": "izu-islands/detections.geojson",
       "contours": "izu-islands/depth_contours.geojson",
       "nightLights": "izu-islands/night_lights.geojson",
-      "updatedAt": "2026-12-16T09:03:44Z",
+      "updatedAt": "2026-12-16T13:11:31Z",
       "detail": {
         "path": "izu-islands/region.json",
-        "updatedAt": "2026-12-16T09:04:25Z"
+        "updatedAt": "2026-12-16T13:13:44Z"
       }
     }
   }
