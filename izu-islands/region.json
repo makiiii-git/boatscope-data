@@ -1,7 +1,7 @@
 {
   "version": 2,
   "region": "izu-islands",
-  "updatedAt": "2026-12-16T16:29:53Z",
+  "updatedAt": "2026-12-16T16:36:37Z",
   "sns": {
     "updatedAt": "2026-12-14T08:12:06Z",
     "features": [],
@@ -113,42 +113,42 @@
     {
       "month": "2026-01",
       "path": "izu-islands/history/2026-01.geojson",
-      "updatedAt": "2026-12-16T16:28:04Z",
+      "updatedAt": "2026-12-16T16:33:46Z",
       "days": 4,
-      "count": 11,
-      "fleets": 2
+      "count": 0,
+      "fleets": 0
     },
     {
       "month": "2026-02",
       "path": "izu-islands/history/2026-02.geojson",
-      "updatedAt": "2026-12-16T16:28:04Z",
+      "updatedAt": "2026-12-16T16:33:46Z",
       "days": 4,
-      "count": 6,
-      "fleets": 1
+      "count": 0,
+      "fleets": 0
     },
     {
       "month": "2026-03",
       "path": "izu-islands/history/2026-03.geojson",
-      "updatedAt": "2026-12-16T16:28:04Z",
+      "updatedAt": "2026-12-16T16:33:46Z",
       "days": 8,
-      "count": 6,
-      "fleets": 1
+      "count": 0,
+      "fleets": 0
     },
     {
       "month": "2026-04",
       "path": "izu-islands/history/2026-04.geojson",
-      "updatedAt": "2026-12-16T16:28:04Z",
+      "updatedAt": "2026-12-16T16:33:46Z",
       "days": 7,
-      "count": 3,
-      "fleets": 1
+      "count": 0,
+      "fleets": 0
     },
     {
       "month": "2026-05",
       "path": "izu-islands/history/2026-05.geojson",
-      "updatedAt": "2026-12-16T16:28:04Z",
+      "updatedAt": "2026-12-16T16:33:46Z",
       "days": 7,
-      "count": 4,
-      "fleets": 1
+      "count": 0,
+      "fleets": 0
     },
     {
       "month": "2026-06",
@@ -161,10 +161,10 @@
     {
       "month": "2026-07",
       "path": "izu-islands/history/2026-07.geojson",
-      "updatedAt": "2026-12-16T16:28:04Z",
+      "updatedAt": "2026-12-16T16:33:46Z",
       "days": 7,
-      "count": 3,
-      "fleets": 1
+      "count": 0,
+      "fleets": 0
     },
     {
       "month": "2026-08",
