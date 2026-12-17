@@ -1,17 +1,45 @@
 {
   "version": 2,
   "region": "kashima",
-  "updatedAt": "2026-12-17T09:01:34Z",
+  "updatedAt": "2026-12-17T09:26:55Z",
   "sns": {
-    "updatedAt": "2026-12-16T14:34:24Z",
+    "updatedAt": "2026-12-17T09:26:55Z",
     "features": [],
     "bay": [],
     "teaser": [
       {
-        "date": "2026-12-12",
+        "date": "2026-12-11",
         "reports": 1,
         "periods": {
           "day": 1
+        }
+      },
+      {
+        "date": "2026-12-12",
+        "reports": 4,
+        "periods": {
+          "day": 4
+        }
+      },
+      {
+        "date": "2026-12-13",
+        "reports": 2,
+        "periods": {
+          "day": 2
+        }
+      },
+      {
+        "date": "2026-12-16",
+        "reports": 1,
+        "periods": {
+          "day": 1
+        }
+      },
+      {
+        "date": "2026-12-17",
+        "reports": 3,
+        "periods": {
+          "day": 3
         }
       }
     ],
@@ -173,10 +201,10 @@
     {
       "month": "2026-11",
       "path": "kashima/history/2026-11.geojson",
-      "updatedAt": "2026-12-16T16:28:46Z",
+      "updatedAt": "2026-12-17T09:16:34Z",
       "days": 11,
-      "count": 6,
-      "fleets": 2
+      "count": 9,
+      "fleets": 3
     },
     {
       "month": "2026-12",
