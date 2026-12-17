@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T15:18:01Z",
+  "generatedAt": "2026-12-17T22:18:48Z",
   "regions": {
     "tokyo-bay": {
-      "updatedAt": "2026-12-17T15:18:01Z",
+      "updatedAt": "2026-12-17T22:14:04Z",
       "detections": "tokyo-bay/detections.geojson",
       "contours": "tokyo-bay/depth_contours.geojson",
       "nightLights": "tokyo-bay/night_lights.geojson",
@@ -369,7 +369,8 @@
             }
           }
         }
-      }
+      },
+      "clouds": "tokyo-bay/clouds.geojson"
     },
     "sagami-bay": {
       "detections": "sagami-bay/detections.geojson",
@@ -580,7 +581,7 @@
           }
         }
       },
-      "updatedAt": "2026-12-17T15:18:01Z",
+      "updatedAt": "2026-12-17T22:14:54Z",
       "sns": {
         "updatedAt": "2026-12-17T15:18:01Z",
         "features": [],
@@ -694,7 +695,8 @@
             ]
           }
         ]
-      }
+      },
+      "clouds": "sagami-bay/clouds.geojson"
     },
     "kashima": {
       "detections": "kashima/detections.geojson",
@@ -915,7 +917,7 @@
           }
         }
       },
-      "updatedAt": "2026-12-17T15:18:01Z",
+      "updatedAt": "2026-12-17T22:15:10Z",
       "sns": {
         "updatedAt": "2026-12-17T15:18:01Z",
         "features": [],
@@ -1015,7 +1017,8 @@
             ]
           }
         ]
-      }
+      },
+      "clouds": "kashima/clouds.geojson"
     },
     "izu-islands": {
       "detections": "izu-islands/detections.geojson",
@@ -1228,7 +1231,7 @@
           }
         }
       },
-      "updatedAt": "2026-12-17T15:16:01Z",
+      "updatedAt": "2026-12-17T22:14:28Z",
       "sns": {
         "updatedAt": "2026-12-14T08:12:06Z",
         "features": [],
@@ -1327,7 +1330,8 @@
             ]
           }
         ]
-      }
+      },
+      "clouds": "izu-islands/clouds.geojson"
     },
     "sotobo": {
       "detections": "sotobo/detections.geojson",
@@ -1540,7 +1544,7 @@
           }
         }
       },
-      "updatedAt": "2026-12-17T15:18:01Z",
+      "updatedAt": "2026-12-17T22:15:33Z",
       "sns": {
         "updatedAt": "2026-12-17T15:18:01Z",
         "features": [],
@@ -1649,7 +1653,8 @@
             ]
           }
         ]
-      }
+      },
+      "clouds": "sotobo/clouds.geojson"
     }
   },
   "access": {
