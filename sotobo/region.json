@@ -1,46 +1,61 @@
 {
   "version": 2,
   "region": "sotobo",
-  "updatedAt": "2026-12-17T09:26:55Z",
+  "updatedAt": "2026-12-17T09:48:37Z",
   "sns": {
-    "updatedAt": "2026-12-17T09:26:55Z",
+    "updatedAt": "2026-12-17T09:48:37Z",
     "features": [],
     "bay": [],
     "teaser": [
       {
-        "date": "2026-12-12",
-        "reports": 4,
-        "periods": {
-          "day": 4
-        }
-      },
-      {
-        "date": "2026-12-13",
-        "reports": 5,
-        "periods": {
-          "day": 4,
-          "night": 1
-        }
-      },
-      {
-        "date": "2026-12-15",
+        "date": "2026-12-11",
         "reports": 1,
         "periods": {
           "day": 1
         }
       },
       {
-        "date": "2026-12-16",
-        "reports": 3,
+        "date": "2026-12-12",
+        "reports": 14,
         "periods": {
-          "day": 3
+          "day": 13,
+          "night": 1
+        }
+      },
+      {
+        "date": "2026-12-13",
+        "reports": 14,
+        "periods": {
+          "day": 13,
+          "night": 1
+        }
+      },
+      {
+        "date": "2026-12-14",
+        "reports": 1,
+        "periods": {
+          "day": 1
+        }
+      },
+      {
+        "date": "2026-12-15",
+        "reports": 2,
+        "periods": {
+          "day": 2
+        }
+      },
+      {
+        "date": "2026-12-16",
+        "reports": 8,
+        "periods": {
+          "day": 8
         }
       },
       {
         "date": "2026-12-17",
-        "reports": 2,
+        "reports": 5,
         "periods": {
-          "day": 2
+          "day": 5
         }
       }
     ],
