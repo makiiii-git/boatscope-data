@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T13:42:36Z",
+  "generatedAt": "2026-12-17T15:18:01Z",
   "regions": {
     "tokyo-bay": {
-      "updatedAt": "2026-12-17T13:39:21Z",
+      "updatedAt": "2026-12-17T15:18:01Z",
       "detections": "tokyo-bay/detections.geojson",
       "contours": "tokyo-bay/depth_contours.geojson",
       "nightLights": "tokyo-bay/night_lights.geojson",
@@ -107,26 +107,17 @@
         {
           "month": "2026-12",
           "path": "tokyo-bay/history/2026-12.geojson",
-          "updatedAt": "2026-12-16T16:27:41Z",
-          "days": 3,
+          "updatedAt": "2026-12-17T15:15:44Z",
+          "days": 1,
           "count": 0,
           "fleets": 0
         }
       ],
       "sns": {
-        "updatedAt": "2026-12-17T09:48:37Z",
+        "updatedAt": "2026-12-17T15:18:01Z",
         "features": [],
         "bay": [],
         "teaser": [
-          {
-            "date": "2026-12-11",
-            "reports": 13,
-            "periods": {
-              "day": 7,
-              "night": 3,
-              "unknown": 5
-            }
-          },
           {
             "date": "2026-12-12",
             "reports": 24,
@@ -274,7 +265,7 @@
         "day": {
           "2026-12-07": "cloudy",
           "2026-12-09": "cloudy",
-          "2026-12-12": "ok",
+          "2026-12-12": "cloudy",
           "2026-12-14": "cloudy",
           "2026-12-16": "cloudy",
           "2026-12-17": "cloudy"
@@ -482,8 +473,8 @@
         {
           "month": "2026-12",
           "path": "sagami-bay/history/2026-12.geojson",
-          "updatedAt": "2026-12-16T16:28:32Z",
-          "days": 2,
+          "updatedAt": "2026-12-17T15:16:26Z",
+          "days": 1,
           "count": 3,
           "fleets": 1
         }
@@ -494,7 +485,7 @@
         "day": {
           "2026-12-07": "cloudy",
           "2026-12-09": "cloudy",
-          "2026-12-12": "ok",
+          "2026-12-12": "cloudy",
           "2026-12-17": "cloudy"
         },
         "night": {
@@ -589,20 +580,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-17T13:40:11Z",
+      "updatedAt": "2026-12-17T15:18:01Z",
       "sns": {
-        "updatedAt": "2026-12-17T11:38:09Z",
+        "updatedAt": "2026-12-17T15:18:01Z",
         "features": [],
         "bay": [],
         "teaser": [
-          {
-            "date": "2026-12-11",
-            "reports": 7,
-            "periods": {
-              "day": 2,
-              "unknown": 5
-            }
-          },
           {
             "date": "2026-12-12",
             "reports": 6,
@@ -815,8 +798,8 @@
         {
           "month": "2026-12",
           "path": "kashima/history/2026-12.geojson",
-          "updatedAt": "2026-12-16T16:28:46Z",
-          "days": 3,
+          "updatedAt": "2026-12-17T15:16:37Z",
+          "days": 2,
           "count": 2,
           "fleets": 0
         }
@@ -827,7 +810,7 @@
         "day": {
           "2026-12-07": "cloudy",
           "2026-12-09": "cloudy",
-          "2026-12-12": "ok",
+          "2026-12-12": "cloudy",
           "2026-12-14": "cloudy",
           "2026-12-16": "cloudy",
           "2026-12-17": "cloudy"
@@ -932,19 +915,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-17T13:42:36Z",
+      "updatedAt": "2026-12-17T15:18:01Z",
       "sns": {
-        "updatedAt": "2026-12-17T13:42:36Z",
+        "updatedAt": "2026-12-17T15:18:01Z",
         "features": [],
         "bay": [],
         "teaser": [
-          {
-            "date": "2026-12-11",
-            "reports": 1,
-            "periods": {
-              "day": 1
-            }
-          },
           {
             "date": "2026-12-12",
             "reports": 5,
@@ -1063,17 +1039,17 @@
         {
           "month": "2026-02",
           "path": "izu-islands/history/2026-02.geojson",
-          "updatedAt": "2026-12-16T16:33:46Z",
+          "updatedAt": "2026-12-17T15:16:01Z",
           "days": 4,
-          "count": 0,
+          "count": 1,
           "fleets": 0
         },
         {
           "month": "2026-03",
           "path": "izu-islands/history/2026-03.geojson",
-          "updatedAt": "2026-12-16T16:33:46Z",
-          "days": 8,
-          "count": 0,
+          "updatedAt": "2026-12-17T15:16:01Z",
+          "days": 9,
+          "count": 1,
           "fleets": 0
         },
         {
@@ -1139,25 +1115,17 @@
           "days": 5,
           "count": 4,
           "fleets": 1
-        },
-        {
-          "month": "2026-12",
-          "path": "izu-islands/history/2026-12.geojson",
-          "updatedAt": "2026-12-16T16:28:04Z",
-          "days": 3,
-          "count": 0,
-          "fleets": 0
         }
       ],
       "contours": "izu-islands/depth_contours.geojson",
       "nightLights": "izu-islands/night_lights.geojson",
       "observations": {
         "day": {
-          "2026-12-07": "ok",
+          "2026-12-07": "cloudy",
           "2026-12-09": "cloudy",
-          "2026-12-12": "noisy",
+          "2026-12-12": "cloudy",
           "2026-12-14": "cloudy",
-          "2026-12-16": "ok",
+          "2026-12-16": "cloudy",
           "2026-12-17": "cloudy"
         },
         "night": {
@@ -1260,7 +1228,7 @@
           }
         }
       },
-      "updatedAt": "2026-12-17T13:39:40Z",
+      "updatedAt": "2026-12-17T15:16:01Z",
       "sns": {
         "updatedAt": "2026-12-14T08:12:06Z",
         "features": [],
@@ -1367,10 +1335,10 @@
         {
           "month": "2025-12",
           "path": "sotobo/history/2025-12.geojson",
-          "updatedAt": "2026-12-16T16:29:05Z",
-          "days": 2,
-          "count": 8,
-          "fleets": 2
+          "updatedAt": "2026-12-17T15:16:57Z",
+          "days": 3,
+          "count": 11,
+          "fleets": 3
         },
         {
           "month": "2026-01",
@@ -1459,14 +1427,6 @@
           "days": 9,
           "count": 18,
           "fleets": 4
-        },
-        {
-          "month": "2026-12",
-          "path": "sotobo/history/2026-12.geojson",
-          "updatedAt": "2026-12-16T16:29:05Z",
-          "days": 2,
-          "count": 4,
-          "fleets": 1
         }
       ],
       "contours": "sotobo/depth_contours.geojson",
@@ -1475,7 +1435,7 @@
         "day": {
           "2026-12-07": "cloudy",
           "2026-12-09": "cloudy",
-          "2026-12-12": "ok",
+          "2026-12-12": "cloudy",
           "2026-12-14": "cloudy",
           "2026-12-16": "cloudy",
           "2026-12-17": "cloudy"
@@ -1580,20 +1540,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-17T13:40:41Z",
+      "updatedAt": "2026-12-17T15:18:01Z",
       "sns": {
-        "updatedAt": "2026-12-17T11:38:09Z",
+        "updatedAt": "2026-12-17T15:18:01Z",
         "features": [],
         "bay": [],
         "teaser": [
-          {
-            "date": "2026-12-11",
-            "reports": 4,
-            "periods": {
-              "day": 3,
-              "night": 1
-            }
-          },
           {
             "date": "2026-12-12",
             "reports": 14,
@@ -1633,9 +1585,9 @@
           },
           {
             "date": "2026-12-17",
-            "reports": 5,
+            "reports": 6,
             "periods": {
-              "day": 5
+              "day": 6
             }
           }
         ],
@@ -1701,7 +1653,7 @@
     }
   },
   "access": {
-    "asOf": "2026-12-17",
+    "asOf": "2026-12-18",
     "sns": {
       "free": []
     }

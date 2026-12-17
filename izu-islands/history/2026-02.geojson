@@ -1,1 +1,1 @@
-{"type":"FeatureCollection","days":["2026-02-05","2026-02-15","2026-02-22","2026-02-27"],"fleetSkippedDays":[],"fleets":[],"features":[]}
+{"type":"FeatureCollection","days":["2026-02-05","2026-02-15","2026-02-22","2026-02-27"],"fleetSkippedDays":[],"fleets":[],"features":[{"type":"Feature","id":1,"geometry":{"type":"Point","coordinates":[139.03903,34.49856]},"properties":{"date":"2026-02-15","area":"利島周辺","pixels":3,"dist_land_m":18077,"recurrence":1,"fleet":1}}]}

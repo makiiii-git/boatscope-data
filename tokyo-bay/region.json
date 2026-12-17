@@ -1,21 +1,12 @@
 {
   "version": 2,
   "region": "tokyo-bay",
-  "updatedAt": "2026-12-17T13:42:36Z",
+  "updatedAt": "2026-12-17T15:18:01Z",
   "sns": {
-    "updatedAt": "2026-12-17T09:48:37Z",
+    "updatedAt": "2026-12-17T15:18:01Z",
     "features": [],
     "bay": [],
     "teaser": [
-      {
-        "date": "2026-12-11",
-        "reports": 13,
-        "periods": {
-          "day": 7,
-          "night": 3,
-          "unknown": 5
-        }
-      },
       {
         "date": "2026-12-12",
         "reports": 24,
@@ -259,8 +250,8 @@
     {
       "month": "2026-12",
       "path": "tokyo-bay/history/2026-12.geojson",
-      "updatedAt": "2026-12-16T16:27:41Z",
-      "days": 3,
+      "updatedAt": "2026-12-17T15:15:44Z",
+      "days": 1,
       "count": 0,
       "fleets": 0
     }
@@ -269,7 +260,7 @@
     "day": {
       "2026-12-07": "cloudy",
       "2026-12-09": "cloudy",
-      "2026-12-12": "ok",
+      "2026-12-12": "cloudy",
       "2026-12-14": "cloudy",
       "2026-12-16": "cloudy",
       "2026-12-17": "cloudy"

@@ -1,19 +1,12 @@
 {
   "version": 2,
   "region": "kashima",
-  "updatedAt": "2026-12-17T13:42:36Z",
+  "updatedAt": "2026-12-17T15:18:01Z",
   "sns": {
-    "updatedAt": "2026-12-17T13:42:36Z",
+    "updatedAt": "2026-12-17T15:18:01Z",
     "features": [],
     "bay": [],
     "teaser": [
-      {
-        "date": "2026-12-11",
-        "reports": 1,
-        "periods": {
-          "day": 1
-        }
-      },
       {
         "date": "2026-12-12",
         "reports": 5,
@@ -209,8 +202,8 @@
     {
       "month": "2026-12",
       "path": "kashima/history/2026-12.geojson",
-      "updatedAt": "2026-12-16T16:28:46Z",
-      "days": 3,
+      "updatedAt": "2026-12-17T15:16:37Z",
+      "days": 2,
       "count": 2,
       "fleets": 0
     }
@@ -219,7 +212,7 @@
     "day": {
       "2026-12-07": "cloudy",
       "2026-12-09": "cloudy",
-      "2026-12-12": "ok",
+      "2026-12-12": "cloudy",
       "2026-12-14": "cloudy",
       "2026-12-16": "cloudy",
       "2026-12-17": "cloudy"
