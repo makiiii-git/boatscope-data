@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-17T22:18:48Z",
+  "generatedAt": "2026-12-17T23:12:20Z",
   "access": {
     "asOf": "2026-12-18",
     "sns": {
@@ -35,11 +35,11 @@
       "detections": "kashima/detections.geojson",
       "contours": "kashima/depth_contours.geojson",
       "nightLights": "kashima/night_lights.geojson",
-      "updatedAt": "2026-12-17T22:15:10Z",
+      "updatedAt": "2026-12-17T23:11:34Z",
       "clouds": "kashima/clouds.geojson",
       "detail": {
         "path": "kashima/region.json",
-        "updatedAt": "2026-12-17T15:18:01Z"
+        "updatedAt": "2026-12-17T23:12:20Z"
       }
     },
     "izu-islands": {
@@ -57,11 +57,11 @@
       "detections": "sotobo/detections.geojson",
       "contours": "sotobo/depth_contours.geojson",
       "nightLights": "sotobo/night_lights.geojson",
-      "updatedAt": "2026-12-17T22:15:33Z",
+      "updatedAt": "2026-12-17T23:11:56Z",
       "clouds": "sotobo/clouds.geojson",
       "detail": {
         "path": "sotobo/region.json",
-        "updatedAt": "2026-12-17T15:18:01Z"
+        "updatedAt": "2026-12-17T23:12:20Z"
       }
     }
   }
