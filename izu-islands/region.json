@@ -1,7 +1,7 @@
 {
   "version": 2,
   "region": "izu-islands",
-  "updatedAt": "2026-12-18T03:01:52Z",
+  "updatedAt": "2026-12-18T09:01:02Z",
   "sns": {
     "updatedAt": "2026-12-14T08:12:06Z",
     "features": [],
@@ -223,7 +223,7 @@
       "2026-12-17": "ok"
     },
     "checked": {
-      "day": "2026-12-17",
+      "day": "2026-12-18",
       "night": "2026-12-17"
     },
     "scenes": {
