@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-18T11:38:25Z",
+  "generatedAt": "2026-12-18T15:04:10Z",
   "access": {
-    "asOf": "2026-12-18",
+    "asOf": "2026-12-19",
     "sns": {
       "free": []
     }
@@ -10,36 +10,36 @@
   "outages": [],
   "regions": {
     "tokyo-bay": {
-      "updatedAt": "2026-12-18T11:38:25Z",
+      "updatedAt": "2026-12-18T15:04:10Z",
       "detections": "tokyo-bay/detections.geojson",
       "contours": "tokyo-bay/depth_contours.geojson",
       "nightLights": "tokyo-bay/night_lights.geojson",
       "clouds": "tokyo-bay/clouds.geojson",
       "detail": {
         "path": "tokyo-bay/region.json",
-        "updatedAt": "2026-12-18T11:38:25Z"
+        "updatedAt": "2026-12-18T15:04:10Z"
       }
     },
     "sagami-bay": {
       "detections": "sagami-bay/detections.geojson",
       "contours": "sagami-bay/depth_contours.geojson",
       "nightLights": "sagami-bay/night_lights.geojson",
-      "updatedAt": "2026-12-18T11:38:25Z",
+      "updatedAt": "2026-12-18T15:04:10Z",
       "clouds": "sagami-bay/clouds.geojson",
       "detail": {
         "path": "sagami-bay/region.json",
-        "updatedAt": "2026-12-18T11:38:25Z"
+        "updatedAt": "2026-12-18T15:04:10Z"
       }
     },
     "kashima": {
       "detections": "kashima/detections.geojson",
       "contours": "kashima/depth_contours.geojson",
       "nightLights": "kashima/night_lights.geojson",
-      "updatedAt": "2026-12-18T11:38:25Z",
+      "updatedAt": "2026-12-18T15:04:10Z",
       "clouds": "kashima/clouds.geojson",
       "detail": {
         "path": "kashima/region.json",
-        "updatedAt": "2026-12-18T11:38:25Z"
+        "updatedAt": "2026-12-18T15:04:10Z"
       }
     },
     "izu-islands": {
@@ -57,11 +57,11 @@
       "detections": "sotobo/detections.geojson",
       "contours": "sotobo/depth_contours.geojson",
       "nightLights": "sotobo/night_lights.geojson",
-      "updatedAt": "2026-12-18T11:38:25Z",
+      "updatedAt": "2026-12-18T15:04:10Z",
       "clouds": "sotobo/clouds.geojson",
       "detail": {
         "path": "sotobo/region.json",
-        "updatedAt": "2026-12-18T11:38:25Z"
+        "updatedAt": "2026-12-18T15:04:10Z"
       }
     }
   }
