@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-18T22:17:51Z",
+  "generatedAt": "2026-12-18T23:09:28Z",
   "access": {
     "asOf": "2026-12-19",
     "sns": {
@@ -24,11 +24,11 @@
       "detections": "sagami-bay/detections.geojson",
       "contours": "sagami-bay/depth_contours.geojson",
       "nightLights": "sagami-bay/night_lights.geojson",
-      "updatedAt": "2026-12-18T15:04:10Z",
+      "updatedAt": "2026-12-18T23:08:18Z",
       "clouds": "sagami-bay/clouds.geojson",
       "detail": {
         "path": "sagami-bay/region.json",
-        "updatedAt": "2026-12-18T15:04:10Z"
+        "updatedAt": "2026-12-18T23:09:29Z"
       }
     },
     "kashima": {
