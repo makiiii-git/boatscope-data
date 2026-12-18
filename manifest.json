@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T15:12:06Z",
+  "generatedAt": "2026-12-18T15:34:06Z",
   "regions": {
     "tokyo-bay": {
-      "updatedAt": "2026-12-18T15:12:06Z",
+      "updatedAt": "2026-12-18T15:32:24Z",
       "detections": "tokyo-bay/detections.geojson",
       "contours": "tokyo-bay/depth_contours.geojson",
       "nightLights": "tokyo-bay/night_lights.geojson",
@@ -99,10 +99,10 @@
         {
           "month": "2026-11",
           "path": "tokyo-bay/history/2026-11.geojson",
-          "updatedAt": "2026-12-18T15:22:30Z",
+          "updatedAt": "2026-12-18T15:32:24Z",
           "days": 7,
           "count": 270,
-          "fleets": 18
+          "fleets": 27
         },
         {
           "month": "2026-12",
