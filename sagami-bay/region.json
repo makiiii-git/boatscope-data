@@ -1,7 +1,7 @@
 {
   "version": 2,
   "region": "sagami-bay",
-  "updatedAt": "2026-12-19T08:48:17Z",
+  "updatedAt": "2026-12-19T09:09:30Z",
   "sns": {
     "updatedAt": "2026-12-19T08:48:17Z",
     "features": [],
@@ -223,9 +223,9 @@
     {
       "month": "2026-12",
       "path": "sagami-bay/history/2026-12.geojson",
-      "updatedAt": "2026-12-19T08:15:20Z",
+      "updatedAt": "2026-12-19T09:08:25Z",
       "days": 1,
-      "count": 12,
+      "count": 10,
       "fleets": 1
     }
   ],

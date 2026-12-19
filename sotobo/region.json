@@ -1,7 +1,7 @@
 {
   "version": 2,
   "region": "sotobo",
-  "updatedAt": "2026-12-19T08:48:17Z",
+  "updatedAt": "2026-12-19T09:09:30Z",
   "sns": {
     "updatedAt": "2026-12-19T08:48:17Z",
     "features": [],
@@ -211,10 +211,10 @@
     {
       "month": "2026-11",
       "path": "sotobo/history/2026-11.geojson",
-      "updatedAt": "2026-12-19T08:16:01Z",
+      "updatedAt": "2026-12-19T09:09:06Z",
       "days": 9,
-      "count": 88,
-      "fleets": 5
+      "count": 18,
+      "fleets": 4
     }
   ],
   "observations": {
