@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T09:09:30Z",
+  "generatedAt": "2026-12-19T11:50:03Z",
   "regions": {
     "tokyo-bay": {
-      "updatedAt": "2026-12-19T09:07:35Z",
+      "updatedAt": "2026-12-19T11:50:03Z",
       "detections": "tokyo-bay/detections.geojson",
       "contours": "tokyo-bay/depth_contours.geojson",
       "nightLights": "tokyo-bay/night_lights.geojson",
@@ -114,7 +114,7 @@
         }
       ],
       "sns": {
-        "updatedAt": "2026-12-19T08:48:17Z",
+        "updatedAt": "2026-12-19T11:50:03Z",
         "features": [],
         "bay": [],
         "teaser": [
@@ -161,9 +161,9 @@
           },
           {
             "date": "2026-12-19",
-            "reports": 14,
+            "reports": 17,
             "periods": {
-              "day": 12,
+              "day": 15,
               "night": 2,
               "unknown": 1
             }
@@ -594,9 +594,9 @@
           }
         }
       },
-      "updatedAt": "2026-12-19T09:08:25Z",
+      "updatedAt": "2026-12-19T11:50:03Z",
       "sns": {
-        "updatedAt": "2026-12-19T08:48:17Z",
+        "updatedAt": "2026-12-19T11:50:03Z",
         "features": [],
         "bay": [],
         "teaser": [
@@ -644,9 +644,9 @@
           },
           {
             "date": "2026-12-19",
-            "reports": 2,
+            "reports": 4,
             "periods": {
-              "day": 2
+              "day": 4
             }
           }
         ],
@@ -937,9 +937,9 @@
           }
         }
       },
-      "updatedAt": "2026-12-19T09:08:43Z",
+      "updatedAt": "2026-12-19T11:50:03Z",
       "sns": {
-        "updatedAt": "2026-12-19T08:48:17Z",
+        "updatedAt": "2026-12-19T11:50:03Z",
         "features": [],
         "bay": [],
         "teaser": [
@@ -973,9 +973,9 @@
           },
           {
             "date": "2026-12-19",
-            "reports": 3,
+            "reports": 4,
             "periods": {
-              "day": 3
+              "day": 4
             }
           }
         ],
@@ -1571,9 +1571,9 @@
           }
         }
       },
-      "updatedAt": "2026-12-19T09:09:06Z",
+      "updatedAt": "2026-12-19T11:50:03Z",
       "sns": {
-        "updatedAt": "2026-12-19T08:48:17Z",
+        "updatedAt": "2026-12-19T11:50:03Z",
         "features": [],
         "bay": [],
         "teaser": [
@@ -1623,9 +1623,9 @@
           },
           {
             "date": "2026-12-19",
-            "reports": 7,
+            "reports": 9,
             "periods": {
-              "day": 6,
+              "day": 8,
               "night": 1
             }
           }
