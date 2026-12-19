@@ -1,9 +1,9 @@
 {
   "version": 2,
   "region": "tokyo-bay",
-  "updatedAt": "2026-12-19T05:15:34Z",
+  "updatedAt": "2026-12-19T08:48:17Z",
   "sns": {
-    "updatedAt": "2026-12-18T15:12:06Z",
+    "updatedAt": "2026-12-19T08:48:17Z",
     "features": [],
     "bay": [],
     "teaser": [
@@ -46,6 +46,15 @@
         "periods": {
           "day": 15,
           "night": 2
+        }
+      },
+      {
+        "date": "2026-12-19",
+        "reports": 14,
+        "periods": {
+          "day": 12,
+          "night": 2,
+          "unknown": 1
         }
       }
     ],
@@ -279,7 +288,7 @@
       "2026-12-18": "ok"
     },
     "checked": {
-      "day": "2026-12-18",
+      "day": "2026-12-19",
       "night": "2026-12-18"
     },
     "scenes": {

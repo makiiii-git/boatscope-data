@@ -1,9 +1,9 @@
 {
   "version": 2,
   "region": "sotobo",
-  "updatedAt": "2026-12-19T05:15:34Z",
+  "updatedAt": "2026-12-19T08:48:17Z",
   "sns": {
-    "updatedAt": "2026-12-18T15:04:10Z",
+    "updatedAt": "2026-12-19T08:48:17Z",
     "features": [],
     "bay": [],
     "teaser": [
@@ -48,6 +48,14 @@
         "reports": 11,
         "periods": {
           "day": 10,
+          "night": 1
+        }
+      },
+      {
+        "date": "2026-12-19",
+        "reports": 7,
+        "periods": {
+          "day": 6,
           "night": 1
         }
       }
@@ -203,10 +211,10 @@
     {
       "month": "2026-11",
       "path": "sotobo/history/2026-11.geojson",
-      "updatedAt": "2026-12-17T09:16:58Z",
+      "updatedAt": "2026-12-19T08:16:01Z",
       "days": 9,
-      "count": 18,
-      "fleets": 4
+      "count": 88,
+      "fleets": 5
     }
   ],
   "observations": {
@@ -232,7 +240,7 @@
       "2026-12-18": "ok"
     },
     "checked": {
-      "day": "2026-12-18",
+      "day": "2026-12-19",
       "night": "2026-12-18"
     },
     "scenes": {
