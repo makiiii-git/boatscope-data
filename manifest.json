@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-19T14:11:24Z",
+  "generatedAt": "2026-12-19T18:01:00Z",
   "regions": {
     "tokyo-bay": {
       "updatedAt": "2026-12-19T14:05:59Z",
@@ -1693,7 +1693,7 @@
     }
   },
   "access": {
-    "asOf": "2026-12-19",
+    "asOf": "2026-12-20",
     "sns": {
       "free": []
     }
