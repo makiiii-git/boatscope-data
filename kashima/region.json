@@ -1,7 +1,7 @@
 {
   "version": 2,
   "region": "kashima",
-  "updatedAt": "2026-12-18T15:04:10Z",
+  "updatedAt": "2026-12-19T01:41:25Z",
   "sns": {
     "updatedAt": "2026-12-18T15:04:10Z",
     "features": [],
@@ -106,49 +106,49 @@
     {
       "month": "2025-12",
       "path": "kashima/history/2025-12.geojson",
-      "updatedAt": "2026-12-16T16:28:46Z",
+      "updatedAt": "2026-12-19T01:28:14Z",
       "days": 4,
-      "count": 19,
+      "count": 73,
       "fleets": 4
     },
     {
       "month": "2026-01",
       "path": "kashima/history/2026-01.geojson",
-      "updatedAt": "2026-12-16T16:28:46Z",
+      "updatedAt": "2026-12-19T01:28:14Z",
       "days": 9,
-      "count": 53,
-      "fleets": 12
+      "count": 219,
+      "fleets": 17
     },
     {
       "month": "2026-02",
       "path": "kashima/history/2026-02.geojson",
-      "updatedAt": "2026-12-16T16:28:46Z",
+      "updatedAt": "2026-12-19T01:28:14Z",
       "days": 9,
-      "count": 23,
+      "count": 169,
       "fleets": 4
     },
     {
       "month": "2026-03",
       "path": "kashima/history/2026-03.geojson",
-      "updatedAt": "2026-12-16T16:28:46Z",
+      "updatedAt": "2026-12-19T01:28:14Z",
       "days": 9,
-      "count": 26,
-      "fleets": 7
+      "count": 182,
+      "fleets": 11
     },
     {
       "month": "2026-04",
       "path": "kashima/history/2026-04.geojson",
-      "updatedAt": "2026-12-16T16:28:46Z",
+      "updatedAt": "2026-12-19T01:28:14Z",
       "days": 6,
-      "count": 14,
-      "fleets": 2
+      "count": 121,
+      "fleets": 3
     },
     {
       "month": "2026-05",
       "path": "kashima/history/2026-05.geojson",
-      "updatedAt": "2026-12-16T16:28:46Z",
+      "updatedAt": "2026-12-19T01:28:14Z",
       "days": 5,
-      "count": 9,
+      "count": 37,
       "fleets": 2
     },
     {
@@ -162,50 +162,50 @@
     {
       "month": "2026-07",
       "path": "kashima/history/2026-07.geojson",
-      "updatedAt": "2026-12-16T16:28:46Z",
+      "updatedAt": "2026-12-19T01:28:14Z",
       "days": 6,
-      "count": 27,
+      "count": 29,
       "fleets": 7
     },
     {
       "month": "2026-08",
       "path": "kashima/history/2026-08.geojson",
-      "updatedAt": "2026-12-16T16:28:46Z",
+      "updatedAt": "2026-12-19T01:28:14Z",
       "days": 10,
-      "count": 6,
+      "count": 38,
       "fleets": 1
     },
     {
       "month": "2026-09",
       "path": "kashima/history/2026-09.geojson",
-      "updatedAt": "2026-12-16T16:28:46Z",
+      "updatedAt": "2026-12-19T01:28:14Z",
       "days": 5,
-      "count": 0,
+      "count": 11,
       "fleets": 0
     },
     {
       "month": "2026-10",
       "path": "kashima/history/2026-10.geojson",
-      "updatedAt": "2026-12-16T16:28:46Z",
+      "updatedAt": "2026-12-19T01:28:14Z",
       "days": 9,
-      "count": 18,
-      "fleets": 5
+      "count": 88,
+      "fleets": 7
     },
     {
       "month": "2026-11",
       "path": "kashima/history/2026-11.geojson",
-      "updatedAt": "2026-12-17T09:16:34Z",
+      "updatedAt": "2026-12-19T01:28:14Z",
       "days": 11,
-      "count": 9,
-      "fleets": 3
+      "count": 239,
+      "fleets": 14
     },
     {
       "month": "2026-12",
       "path": "kashima/history/2026-12.geojson",
-      "updatedAt": "2026-12-17T15:16:37Z",
+      "updatedAt": "2026-12-19T01:28:14Z",
       "days": 2,
-      "count": 2,
-      "fleets": 0
+      "count": 65,
+      "fleets": 2
     }
   ],
   "observations": {
@@ -218,7 +218,6 @@
       "2026-12-17": "cloudy"
     },
     "night": {
-      "2026-12-06": "cloudy",
       "2026-12-07": "cloudy",
       "2026-12-08": "cloudy",
       "2026-12-09": "cloudy",
@@ -229,11 +228,12 @@
       "2026-12-14": "cloudy",
       "2026-12-15": "cloudy",
       "2026-12-16": "ok",
-      "2026-12-17": "ok"
+      "2026-12-17": "ok",
+      "2026-12-18": "ok"
     },
     "checked": {
       "day": "2026-12-18",
-      "night": "2026-12-17"
+      "night": "2026-12-18"
     },
     "scenes": {
       "day": {
@@ -263,11 +263,6 @@
         }
       },
       "night": {
-        "2026-12-06": {
-          "sat": "VIIRS",
-          "time": "2026-12-06T15:35:25Z",
-          "end": "2026-12-06T17:14:24Z"
-        },
         "2026-12-07": {
           "sat": "VIIRS",
           "time": "2026-12-07T16:55:41Z"
@@ -319,6 +314,10 @@
           "sat": "VIIRS",
           "time": "2026-12-17T15:29:22Z",
           "end": "2026-12-17T17:08:06Z"
+        },
+        "2026-12-18": {
+          "sat": "VIIRS",
+          "time": "2026-12-18T16:49:22Z"
         }
       }
     }
