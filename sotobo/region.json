@@ -1,9 +1,9 @@
 {
   "version": 2,
   "region": "sotobo",
-  "updatedAt": "2026-12-20T01:49:38Z",
+  "updatedAt": "2026-12-20T06:37:31Z",
   "sns": {
-    "updatedAt": "2026-12-20T01:49:38Z",
+    "updatedAt": "2026-12-20T06:37:31Z",
     "features": [],
     "bay": [],
     "teaser": [
@@ -49,6 +49,13 @@
         "periods": {
           "day": 9,
           "night": 1
+        }
+      },
+      {
+        "date": "2026-12-20",
+        "reports": 1,
+        "periods": {
+          "day": 1
         }
       }
     ],
