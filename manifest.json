@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T09:01:03Z",
+  "generatedAt": "2026-12-20T11:46:42Z",
   "regions": {
     "tokyo-bay": {
-      "updatedAt": "2026-12-20T06:37:31Z",
+      "updatedAt": "2026-12-20T11:46:42Z",
       "detections": "tokyo-bay/detections.geojson",
       "contours": "tokyo-bay/depth_contours.geojson",
       "nightLights": "tokyo-bay/night_lights.geojson",
@@ -114,7 +114,7 @@
         }
       ],
       "sns": {
-        "updatedAt": "2026-12-20T06:37:31Z",
+        "updatedAt": "2026-12-20T11:46:42Z",
         "features": [],
         "bay": [],
         "teaser": [
@@ -161,9 +161,9 @@
           },
           {
             "date": "2026-12-20",
-            "reports": 4,
+            "reports": 6,
             "periods": {
-              "day": 4
+              "day": 6
             }
           }
         ],
@@ -587,9 +587,9 @@
           }
         }
       },
-      "updatedAt": "2026-12-20T01:49:38Z",
+      "updatedAt": "2026-12-20T11:46:42Z",
       "sns": {
-        "updatedAt": "2026-12-20T01:49:38Z",
+        "updatedAt": "2026-12-20T11:46:42Z",
         "features": [],
         "bay": [],
         "teaser": [
@@ -633,6 +633,13 @@
             "reports": 5,
             "periods": {
               "day": 5
+            }
+          },
+          {
+            "date": "2026-12-20",
+            "reports": 4,
+            "periods": {
+              "day": 4
             }
           }
         ],
@@ -1550,9 +1557,9 @@
           }
         }
       },
-      "updatedAt": "2026-12-20T06:37:31Z",
+      "updatedAt": "2026-12-20T11:46:42Z",
       "sns": {
-        "updatedAt": "2026-12-20T06:37:31Z",
+        "updatedAt": "2026-12-20T11:46:42Z",
         "features": [],
         "bay": [],
         "teaser": [
@@ -1586,9 +1593,9 @@
           },
           {
             "date": "2026-12-18",
-            "reports": 11,
+            "reports": 12,
             "periods": {
-              "day": 10,
+              "day": 11,
               "night": 1
             }
           },
@@ -1602,9 +1609,9 @@
           },
           {
             "date": "2026-12-20",
-            "reports": 1,
+            "reports": 2,
             "periods": {
-              "day": 1
+              "day": 2
             }
           }
         ],
