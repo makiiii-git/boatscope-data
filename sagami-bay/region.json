@@ -1,19 +1,12 @@
 {
   "version": 2,
   "region": "sagami-bay",
-  "updatedAt": "2026-12-21T09:01:12Z",
+  "updatedAt": "2026-12-21T11:36:58Z",
   "sns": {
-    "updatedAt": "2026-12-20T11:46:42Z",
+    "updatedAt": "2026-12-21T11:36:58Z",
     "features": [],
     "bay": [],
     "teaser": [
-      {
-        "date": "2026-12-14",
-        "reports": 1,
-        "periods": {
-          "day": 1
-        }
-      },
       {
         "date": "2026-12-15",
         "reports": 1,
