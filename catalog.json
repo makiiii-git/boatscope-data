@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-20T11:46:42Z",
+  "generatedAt": "2026-12-21T03:02:28Z",
   "access": {
-    "asOf": "2026-12-20",
+    "asOf": "2026-12-21",
     "sns": {
       "free": []
     }
@@ -10,58 +10,58 @@
   "outages": [],
   "regions": {
     "tokyo-bay": {
-      "updatedAt": "2026-12-20T11:46:42Z",
+      "updatedAt": "2026-12-21T03:00:12Z",
       "detections": "tokyo-bay/detections.geojson",
       "contours": "tokyo-bay/depth_contours.geojson",
       "nightLights": "tokyo-bay/night_lights.geojson",
       "clouds": "tokyo-bay/clouds.geojson",
       "detail": {
         "path": "tokyo-bay/region.json",
-        "updatedAt": "2026-12-20T11:46:42Z"
+        "updatedAt": "2026-12-21T03:02:28Z"
       }
     },
     "sagami-bay": {
       "detections": "sagami-bay/detections.geojson",
       "contours": "sagami-bay/depth_contours.geojson",
       "nightLights": "sagami-bay/night_lights.geojson",
-      "updatedAt": "2026-12-20T11:46:42Z",
+      "updatedAt": "2026-12-21T03:01:20Z",
       "clouds": "sagami-bay/clouds.geojson",
       "detail": {
         "path": "sagami-bay/region.json",
-        "updatedAt": "2026-12-20T11:46:42Z"
+        "updatedAt": "2026-12-21T03:02:28Z"
       }
     },
     "kashima": {
       "detections": "kashima/detections.geojson",
       "contours": "kashima/depth_contours.geojson",
       "nightLights": "kashima/night_lights.geojson",
-      "updatedAt": "2026-12-20T01:49:38Z",
+      "updatedAt": "2026-12-21T03:01:34Z",
       "clouds": "kashima/clouds.geojson",
       "detail": {
         "path": "kashima/region.json",
-        "updatedAt": "2026-12-20T09:01:03Z"
+        "updatedAt": "2026-12-21T03:02:28Z"
       }
     },
     "izu-islands": {
       "detections": "izu-islands/detections.geojson",
       "contours": "izu-islands/depth_contours.geojson",
       "nightLights": "izu-islands/night_lights.geojson",
-      "updatedAt": "2026-12-20T01:31:02Z",
+      "updatedAt": "2026-12-21T03:00:41Z",
       "clouds": "izu-islands/clouds.geojson",
       "detail": {
         "path": "izu-islands/region.json",
-        "updatedAt": "2026-12-20T09:01:03Z"
+        "updatedAt": "2026-12-21T03:02:28Z"
       }
     },
     "sotobo": {
       "detections": "sotobo/detections.geojson",
       "contours": "sotobo/depth_contours.geojson",
       "nightLights": "sotobo/night_lights.geojson",
-      "updatedAt": "2026-12-20T11:46:42Z",
+      "updatedAt": "2026-12-21T03:01:58Z",
       "clouds": "sotobo/clouds.geojson",
       "detail": {
         "path": "sotobo/region.json",
-        "updatedAt": "2026-12-20T11:46:42Z"
+        "updatedAt": "2026-12-21T03:02:28Z"
       }
     }
   }
