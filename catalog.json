@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-21T11:36:58Z",
+  "generatedAt": "2026-12-21T14:13:37Z",
   "access": {
     "asOf": "2026-12-21",
     "sns": {
@@ -57,11 +57,11 @@
       "detections": "sotobo/detections.geojson",
       "contours": "sotobo/depth_contours.geojson",
       "nightLights": "sotobo/night_lights.geojson",
-      "updatedAt": "2026-12-21T11:36:58Z",
+      "updatedAt": "2026-12-21T14:13:37Z",
       "clouds": "sotobo/clouds.geojson",
       "detail": {
         "path": "sotobo/region.json",
-        "updatedAt": "2026-12-21T11:36:58Z"
+        "updatedAt": "2026-12-21T14:13:37Z"
       }
     }
   }
