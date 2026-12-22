@@ -1,7 +1,7 @@
 {
   "version": 2,
   "region": "kashima",
-  "updatedAt": "2026-12-22T03:02:48Z",
+  "updatedAt": "2026-12-22T09:23:03Z",
   "sns": {
     "updatedAt": "2026-12-21T11:36:58Z",
     "features": [],
@@ -106,15 +106,15 @@
     {
       "month": "2025-12",
       "path": "kashima/history/2025-12.geojson",
-      "updatedAt": "2026-12-19T14:07:02Z",
-      "days": 4,
-      "count": 72,
-      "fleets": 4
+      "updatedAt": "2026-12-22T09:22:49Z",
+      "days": 2,
+      "count": 13,
+      "fleets": 0
     },
     {
       "month": "2026-01",
       "path": "kashima/history/2026-01.geojson",
-      "updatedAt": "2026-12-19T14:07:02Z",
+      "updatedAt": "2026-12-22T09:22:49Z",
       "days": 9,
       "count": 180,
       "fleets": 13
@@ -122,7 +122,7 @@
     {
       "month": "2026-02",
       "path": "kashima/history/2026-02.geojson",
-      "updatedAt": "2026-12-19T14:07:02Z",
+      "updatedAt": "2026-12-22T09:22:49Z",
       "days": 9,
       "count": 147,
       "fleets": 4
@@ -138,7 +138,7 @@
     {
       "month": "2026-04",
       "path": "kashima/history/2026-04.geojson",
-      "updatedAt": "2026-12-19T14:07:02Z",
+      "updatedAt": "2026-12-22T09:22:49Z",
       "days": 6,
       "count": 93,
       "fleets": 3
@@ -194,7 +194,7 @@
     {
       "month": "2026-11",
       "path": "kashima/history/2026-11.geojson",
-      "updatedAt": "2026-12-19T14:07:02Z",
+      "updatedAt": "2026-12-22T09:22:49Z",
       "days": 11,
       "count": 210,
       "fleets": 11
@@ -202,23 +202,22 @@
     {
       "month": "2026-12",
       "path": "kashima/history/2026-12.geojson",
-      "updatedAt": "2026-12-19T09:08:43Z",
-      "days": 2,
-      "count": 33,
+      "updatedAt": "2026-12-22T09:22:49Z",
+      "days": 3,
+      "count": 45,
       "fleets": 2
     }
   ],
   "observations": {
     "day": {
-      "2026-12-09": "cloudy",
       "2026-12-12": "cloudy",
       "2026-12-14": "cloudy",
       "2026-12-16": "cloudy",
       "2026-12-17": "cloudy",
-      "2026-12-19": "cloudy"
+      "2026-12-19": "cloudy",
+      "2026-12-22": "ok"
     },
     "night": {
-      "2026-12-10": "cloudy",
       "2026-12-11": "cloudy",
       "2026-12-12": "ok",
       "2026-12-13": "cloudy",
@@ -231,15 +230,11 @@
       "2026-12-20": "hazy"
     },
     "checked": {
-      "day": "2026-12-21",
+      "day": "2026-12-22",
       "night": "2026-12-20"
     },
     "scenes": {
       "day": {
-        "2026-12-09": {
-          "sat": "Sentinel-2",
-          "time": "2026-12-09T01:27:06Z"
-        },
         "2026-12-12": {
           "sat": "Sentinel-2",
           "time": "2026-12-12T01:37:01Z"
@@ -259,14 +254,13 @@
         "2026-12-19": {
           "sat": "Sentinel-2",
           "time": "2026-12-19T01:27:05Z"
+        },
+        "2026-12-22": {
+          "sat": "Sentinel-2",
+          "time": "2026-12-22T01:37:00Z"
         }
       },
       "night": {
-        "2026-12-10": {
-          "sat": "VIIRS",
-          "time": "2026-12-10T15:59:37Z",
-          "end": "2026-12-10T17:39:17Z"
-        },
         "2026-12-11": {
           "sat": "VIIRS",
           "time": "2026-12-11T15:41:28Z",
