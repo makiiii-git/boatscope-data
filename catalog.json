@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-23T03:03:22Z",
+  "generatedAt": "2026-12-23T09:01:09Z",
   "access": {
     "asOf": "2026-12-23",
     "sns": {
@@ -17,7 +17,7 @@
       "clouds": "tokyo-bay/clouds.geojson",
       "detail": {
         "path": "tokyo-bay/region.json",
-        "updatedAt": "2026-12-23T03:03:22Z"
+        "updatedAt": "2026-12-23T09:01:09Z"
       }
     },
     "sagami-bay": {
@@ -28,7 +28,7 @@
       "clouds": "sagami-bay/clouds.geojson",
       "detail": {
         "path": "sagami-bay/region.json",
-        "updatedAt": "2026-12-23T03:03:22Z"
+        "updatedAt": "2026-12-23T09:01:09Z"
       }
     },
     "kashima": {
@@ -39,7 +39,7 @@
       "clouds": "kashima/clouds.geojson",
       "detail": {
         "path": "kashima/region.json",
-        "updatedAt": "2026-12-23T03:03:22Z"
+        "updatedAt": "2026-12-23T09:01:09Z"
       }
     },
     "izu-islands": {
@@ -50,7 +50,7 @@
       "clouds": "izu-islands/clouds.geojson",
       "detail": {
         "path": "izu-islands/region.json",
-        "updatedAt": "2026-12-23T03:03:22Z"
+        "updatedAt": "2026-12-23T09:01:09Z"
       }
     },
     "sotobo": {
@@ -61,7 +61,7 @@
       "clouds": "sotobo/clouds.geojson",
       "detail": {
         "path": "sotobo/region.json",
-        "updatedAt": "2026-12-23T03:03:22Z"
+        "updatedAt": "2026-12-23T09:01:09Z"
       }
     }
   }
