@@ -1,19 +1,12 @@
 {
   "version": 2,
   "region": "kashima",
-  "updatedAt": "2026-12-24T09:12:00Z",
+  "updatedAt": "2026-12-24T11:38:11Z",
   "sns": {
-    "updatedAt": "2026-12-23T11:50:41Z",
+    "updatedAt": "2026-12-24T11:38:11Z",
     "features": [],
     "bay": [],
     "teaser": [
-      {
-        "date": "2026-12-17",
-        "reports": 4,
-        "periods": {
-          "day": 4
-        }
-      },
       {
         "date": "2026-12-18",
         "reports": 2,
@@ -40,6 +33,13 @@
         "reports": 4,
         "periods": {
           "day": 4
+        }
+      },
+      {
+        "date": "2026-12-24",
+        "reports": 1,
+        "periods": {
+          "day": 1
         }
       }
     ],

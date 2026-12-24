@@ -1,19 +1,12 @@
 {
   "version": 2,
   "region": "sotobo",
-  "updatedAt": "2026-12-24T09:12:00Z",
+  "updatedAt": "2026-12-24T11:38:11Z",
   "sns": {
-    "updatedAt": "2026-12-23T11:50:41Z",
+    "updatedAt": "2026-12-24T11:38:11Z",
     "features": [],
     "bay": [],
     "teaser": [
-      {
-        "date": "2026-12-17",
-        "reports": 7,
-        "periods": {
-          "day": 7
-        }
-      },
       {
         "date": "2026-12-18",
         "reports": 13,
@@ -46,9 +39,16 @@
       },
       {
         "date": "2026-12-23",
-        "reports": 11,
+        "reports": 13,
         "periods": {
-          "day": 11
+          "day": 13
+        }
+      },
+      {
+        "date": "2026-12-24",
+        "reports": 5,
+        "periods": {
+          "day": 5
         }
       }
     ],

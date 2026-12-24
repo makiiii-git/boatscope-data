@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T09:12:00Z",
+  "generatedAt": "2026-12-24T11:38:11Z",
   "regions": {
     "tokyo-bay": {
-      "updatedAt": "2026-12-24T09:11:45Z",
+      "updatedAt": "2026-12-24T11:38:11Z",
       "detections": "tokyo-bay/detections.geojson",
       "contours": "tokyo-bay/depth_contours.geojson",
       "nightLights": "tokyo-bay/night_lights.geojson",
@@ -114,7 +114,7 @@
         }
       ],
       "sns": {
-        "updatedAt": "2026-12-23T15:01:06Z",
+        "updatedAt": "2026-12-24T11:38:11Z",
         "features": [],
         "bay": [],
         "teaser": [
@@ -159,10 +159,18 @@
           },
           {
             "date": "2026-12-23",
-            "reports": 12,
+            "reports": 14,
             "periods": {
-              "day": 12,
+              "day": 14,
               "night": 1
+            }
+          },
+          {
+            "date": "2026-12-24",
+            "reports": 9,
+            "periods": {
+              "day": 9,
+              "night": 2
             }
           }
         ],
@@ -578,19 +586,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-24T03:01:42Z",
+      "updatedAt": "2026-12-24T11:38:11Z",
       "sns": {
-        "updatedAt": "2026-12-23T12:52:01Z",
+        "updatedAt": "2026-12-24T11:38:11Z",
         "features": [],
         "bay": [],
         "teaser": [
-          {
-            "date": "2026-12-17",
-            "reports": 4,
-            "periods": {
-              "day": 4
-            }
-          },
           {
             "date": "2026-12-18",
             "reports": 5,
@@ -624,6 +625,13 @@
             "reports": 5,
             "periods": {
               "day": 5
+            }
+          },
+          {
+            "date": "2026-12-24",
+            "reports": 3,
+            "periods": {
+              "day": 3
             }
           }
         ],
@@ -914,19 +922,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-24T09:11:55Z",
+      "updatedAt": "2026-12-24T11:38:11Z",
       "sns": {
-        "updatedAt": "2026-12-23T11:50:41Z",
+        "updatedAt": "2026-12-24T11:38:11Z",
         "features": [],
         "bay": [],
         "teaser": [
-          {
-            "date": "2026-12-17",
-            "reports": 4,
-            "periods": {
-              "day": 4
-            }
-          },
           {
             "date": "2026-12-18",
             "reports": 2,
@@ -953,6 +954,13 @@
             "reports": 4,
             "periods": {
               "day": 4
+            }
+          },
+          {
+            "date": "2026-12-24",
+            "reports": 1,
+            "periods": {
+              "day": 1
             }
           }
         ],
@@ -1548,19 +1556,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-24T09:11:59Z",
+      "updatedAt": "2026-12-24T11:38:11Z",
       "sns": {
-        "updatedAt": "2026-12-23T11:50:41Z",
+        "updatedAt": "2026-12-24T11:38:11Z",
         "features": [],
         "bay": [],
         "teaser": [
-          {
-            "date": "2026-12-17",
-            "reports": 7,
-            "periods": {
-              "day": 7
-            }
-          },
           {
             "date": "2026-12-18",
             "reports": 13,
@@ -1593,9 +1594,16 @@
           },
           {
             "date": "2026-12-23",
-            "reports": 11,
+            "reports": 13,
             "periods": {
-              "day": 11
+              "day": 13
+            }
+          },
+          {
+            "date": "2026-12-24",
+            "reports": 5,
+            "periods": {
+              "day": 5
             }
           }
         ],

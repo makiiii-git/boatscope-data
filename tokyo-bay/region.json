@@ -1,9 +1,9 @@
 {
   "version": 2,
   "region": "tokyo-bay",
-  "updatedAt": "2026-12-24T09:12:00Z",
+  "updatedAt": "2026-12-24T11:38:11Z",
   "sns": {
-    "updatedAt": "2026-12-23T15:01:06Z",
+    "updatedAt": "2026-12-24T11:38:11Z",
     "features": [],
     "bay": [],
     "teaser": [
@@ -48,10 +48,18 @@
       },
       {
         "date": "2026-12-23",
-        "reports": 12,
+        "reports": 14,
         "periods": {
-          "day": 12,
+          "day": 14,
           "night": 1
+        }
+      },
+      {
+        "date": "2026-12-24",
+        "reports": 9,
+        "periods": {
+          "day": 9,
+          "night": 2
         }
       }
     ],
