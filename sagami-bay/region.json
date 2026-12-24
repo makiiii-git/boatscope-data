@@ -1,7 +1,7 @@
 {
   "version": 2,
   "region": "sagami-bay",
-  "updatedAt": "2026-12-24T03:03:19Z",
+  "updatedAt": "2026-12-24T09:12:00Z",
   "sns": {
     "updatedAt": "2026-12-23T12:52:01Z",
     "features": [],
@@ -235,7 +235,7 @@
       "2026-12-23": "hazy"
     },
     "checked": {
-      "day": "2026-12-23",
+      "day": "2026-12-24",
       "night": "2026-12-23"
     },
     "scenes": {

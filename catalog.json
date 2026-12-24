@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-24T03:03:19Z",
+  "generatedAt": "2026-12-24T09:12:00Z",
   "access": {
     "asOf": "2026-12-24",
     "sns": {
@@ -10,14 +10,14 @@
   "outages": [],
   "regions": {
     "tokyo-bay": {
-      "updatedAt": "2026-12-24T03:00:05Z",
+      "updatedAt": "2026-12-24T09:11:45Z",
       "detections": "tokyo-bay/detections.geojson",
       "contours": "tokyo-bay/depth_contours.geojson",
       "nightLights": "tokyo-bay/night_lights.geojson",
       "clouds": "tokyo-bay/clouds.geojson",
       "detail": {
         "path": "tokyo-bay/region.json",
-        "updatedAt": "2026-12-24T03:03:19Z"
+        "updatedAt": "2026-12-24T09:12:00Z"
       }
     },
     "sagami-bay": {
@@ -28,40 +28,40 @@
       "clouds": "sagami-bay/clouds.geojson",
       "detail": {
         "path": "sagami-bay/region.json",
-        "updatedAt": "2026-12-24T03:03:19Z"
+        "updatedAt": "2026-12-24T09:12:00Z"
       }
     },
     "kashima": {
       "detections": "kashima/detections.geojson",
       "contours": "kashima/depth_contours.geojson",
       "nightLights": "kashima/night_lights.geojson",
-      "updatedAt": "2026-12-24T03:02:01Z",
+      "updatedAt": "2026-12-24T09:11:55Z",
       "clouds": "kashima/clouds.geojson",
       "detail": {
         "path": "kashima/region.json",
-        "updatedAt": "2026-12-24T03:03:19Z"
+        "updatedAt": "2026-12-24T09:12:00Z"
       }
     },
     "izu-islands": {
       "detections": "izu-islands/detections.geojson",
       "contours": "izu-islands/depth_contours.geojson",
       "nightLights": "izu-islands/night_lights.geojson",
-      "updatedAt": "2026-12-24T03:00:41Z",
+      "updatedAt": "2026-12-24T09:11:49Z",
       "clouds": "izu-islands/clouds.geojson",
       "detail": {
         "path": "izu-islands/region.json",
-        "updatedAt": "2026-12-24T03:03:19Z"
+        "updatedAt": "2026-12-24T09:12:00Z"
       }
     },
     "sotobo": {
       "detections": "sotobo/detections.geojson",
       "contours": "sotobo/depth_contours.geojson",
       "nightLights": "sotobo/night_lights.geojson",
-      "updatedAt": "2026-12-24T03:02:33Z",
+      "updatedAt": "2026-12-24T09:11:59Z",
       "clouds": "sotobo/clouds.geojson",
       "detail": {
         "path": "sotobo/region.json",
-        "updatedAt": "2026-12-24T03:03:19Z"
+        "updatedAt": "2026-12-24T09:12:00Z"
       }
     }
   }
