@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T09:00:44Z",
+  "generatedAt": "2026-12-25T11:39:03Z",
   "regions": {
     "tokyo-bay": {
-      "updatedAt": "2026-12-25T09:00:25Z",
+      "updatedAt": "2026-12-25T11:39:03Z",
       "detections": "tokyo-bay/detections.geojson",
       "contours": "tokyo-bay/depth_contours.geojson",
       "nightLights": "tokyo-bay/night_lights.geojson",
@@ -114,18 +114,10 @@
         }
       ],
       "sns": {
-        "updatedAt": "2026-12-24T11:38:11Z",
+        "updatedAt": "2026-12-25T11:39:03Z",
         "features": [],
         "bay": [],
         "teaser": [
-          {
-            "date": "2026-12-18",
-            "reports": 17,
-            "periods": {
-              "day": 15,
-              "night": 2
-            }
-          },
           {
             "date": "2026-12-19",
             "reports": 19,
@@ -167,9 +159,17 @@
           },
           {
             "date": "2026-12-24",
-            "reports": 9,
+            "reports": 11,
             "periods": {
-              "day": 9,
+              "day": 11,
+              "night": 2
+            }
+          },
+          {
+            "date": "2026-12-25",
+            "reports": 8,
+            "periods": {
+              "day": 8,
               "night": 2
             }
           }
@@ -588,19 +588,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-25T03:01:41Z",
+      "updatedAt": "2026-12-25T11:39:03Z",
       "sns": {
-        "updatedAt": "2026-12-24T11:38:11Z",
+        "updatedAt": "2026-12-25T11:39:03Z",
         "features": [],
         "bay": [],
         "teaser": [
-          {
-            "date": "2026-12-18",
-            "reports": 5,
-            "periods": {
-              "day": 5
-            }
-          },
           {
             "date": "2026-12-19",
             "reports": 5,
@@ -631,9 +624,16 @@
           },
           {
             "date": "2026-12-24",
-            "reports": 3,
+            "reports": 4,
             "periods": {
-              "day": 3
+              "day": 4
+            }
+          },
+          {
+            "date": "2026-12-25",
+            "reports": 4,
+            "periods": {
+              "day": 4
             }
           }
         ],
@@ -930,19 +930,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-25T03:01:56Z",
+      "updatedAt": "2026-12-25T11:39:03Z",
       "sns": {
-        "updatedAt": "2026-12-24T11:38:11Z",
+        "updatedAt": "2026-12-25T11:39:03Z",
         "features": [],
         "bay": [],
         "teaser": [
-          {
-            "date": "2026-12-18",
-            "reports": 2,
-            "periods": {
-              "day": 2
-            }
-          },
           {
             "date": "2026-12-19",
             "reports": 6,
@@ -966,6 +959,13 @@
           },
           {
             "date": "2026-12-24",
+            "reports": 1,
+            "periods": {
+              "day": 1
+            }
+          },
+          {
+            "date": "2026-12-25",
             "reports": 1,
             "periods": {
               "day": 1
@@ -1576,20 +1576,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-25T03:02:26Z",
+      "updatedAt": "2026-12-25T11:39:03Z",
       "sns": {
-        "updatedAt": "2026-12-24T11:38:11Z",
+        "updatedAt": "2026-12-25T11:39:03Z",
         "features": [],
         "bay": [],
         "teaser": [
-          {
-            "date": "2026-12-18",
-            "reports": 13,
-            "periods": {
-              "day": 12,
-              "night": 1
-            }
-          },
           {
             "date": "2026-12-19",
             "reports": 12,
@@ -1614,16 +1606,24 @@
           },
           {
             "date": "2026-12-23",
-            "reports": 13,
+            "reports": 14,
             "periods": {
-              "day": 13
+              "day": 14
             }
           },
           {
             "date": "2026-12-24",
-            "reports": 5,
+            "reports": 7,
             "periods": {
-              "day": 5
+              "day": 6,
+              "night": 1
+            }
+          },
+          {
+            "date": "2026-12-25",
+            "reports": 6,
+            "periods": {
+              "day": 6
             }
           }
         ],
