@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T12:29:00Z",
+  "generatedAt": "2026-12-26T13:06:57Z",
   "regions": {
     "tokyo-bay": {
-      "updatedAt": "2026-12-26T12:03:29Z",
+      "updatedAt": "2026-12-26T13:06:57Z",
       "detections": "tokyo-bay/detections.geojson",
       "contours": "tokyo-bay/depth_contours.geojson",
       "nightLights": "tokyo-bay/night_lights.geojson",
@@ -114,7 +114,7 @@
         }
       ],
       "sns": {
-        "updatedAt": "2026-12-26T12:03:29Z",
+        "updatedAt": "2026-12-26T13:06:57Z",
         "features": [],
         "bay": [],
         "teaser": [
@@ -158,10 +158,18 @@
           },
           {
             "date": "2026-12-25",
-            "reports": 8,
+            "reports": 11,
             "periods": {
-              "day": 8,
+              "day": 11,
               "night": 2
+            }
+          },
+          {
+            "date": "2026-12-26",
+            "reports": 11,
+            "periods": {
+              "day": 10,
+              "unknown": 1
             }
           }
         ],
@@ -1252,7 +1260,7 @@
           }
         }
       },
-      "updatedAt": "2026-12-26T12:26:36Z",
+      "updatedAt": "2026-12-26T12:35:01Z",
       "sns": {
         "updatedAt": "2026-12-14T08:12:06Z",
         "features": [],
@@ -1572,9 +1580,9 @@
           }
         }
       },
-      "updatedAt": "2026-12-26T12:03:29Z",
+      "updatedAt": "2026-12-26T13:06:57Z",
       "sns": {
-        "updatedAt": "2026-12-26T12:03:29Z",
+        "updatedAt": "2026-12-26T13:06:57Z",
         "features": [],
         "bay": [],
         "teaser": [
@@ -1609,16 +1617,16 @@
           },
           {
             "date": "2026-12-25",
-            "reports": 6,
+            "reports": 7,
             "periods": {
-              "day": 6
+              "day": 7
             }
           },
           {
             "date": "2026-12-26",
-            "reports": 11,
+            "reports": 12,
             "periods": {
-              "day": 11
+              "day": 12
             }
           }
         ],
