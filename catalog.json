@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-26T12:03:29Z",
+  "generatedAt": "2026-12-26T12:29:00Z",
   "access": {
     "asOf": "2026-12-26",
     "sns": {
@@ -46,7 +46,7 @@
       "detections": "izu-islands/detections.geojson",
       "contours": "izu-islands/depth_contours.geojson",
       "nightLights": "izu-islands/night_lights.geojson",
-      "updatedAt": "2026-12-26T03:00:52Z",
+      "updatedAt": "2026-12-26T12:26:36Z",
       "clouds": "izu-islands/clouds.geojson",
       "detail": {
         "path": "izu-islands/region.json",
