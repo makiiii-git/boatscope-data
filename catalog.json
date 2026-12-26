@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-26T18:00:59Z",
+  "generatedAt": "2026-12-26T23:38:22Z",
   "access": {
     "asOf": "2026-12-27",
     "sns": {
@@ -10,25 +10,25 @@
   "outages": [],
   "regions": {
     "tokyo-bay": {
-      "updatedAt": "2026-12-26T13:06:57Z",
+      "updatedAt": "2026-12-26T23:38:22Z",
       "detections": "tokyo-bay/detections.geojson",
       "contours": "tokyo-bay/depth_contours.geojson",
       "nightLights": "tokyo-bay/night_lights.geojson",
       "clouds": "tokyo-bay/clouds.geojson",
       "detail": {
         "path": "tokyo-bay/region.json",
-        "updatedAt": "2026-12-26T13:06:57Z"
+        "updatedAt": "2026-12-26T23:38:22Z"
       }
     },
     "sagami-bay": {
       "detections": "sagami-bay/detections.geojson",
       "contours": "sagami-bay/depth_contours.geojson",
       "nightLights": "sagami-bay/night_lights.geojson",
-      "updatedAt": "2026-12-26T12:03:29Z",
+      "updatedAt": "2026-12-26T23:38:22Z",
       "clouds": "sagami-bay/clouds.geojson",
       "detail": {
         "path": "sagami-bay/region.json",
-        "updatedAt": "2026-12-26T12:03:29Z"
+        "updatedAt": "2026-12-26T23:38:22Z"
       }
     },
     "kashima": {
@@ -57,11 +57,11 @@
       "detections": "sotobo/detections.geojson",
       "contours": "sotobo/depth_contours.geojson",
       "nightLights": "sotobo/night_lights.geojson",
-      "updatedAt": "2026-12-26T13:06:57Z",
+      "updatedAt": "2026-12-26T23:38:22Z",
       "clouds": "sotobo/clouds.geojson",
       "detail": {
         "path": "sotobo/region.json",
-        "updatedAt": "2026-12-26T13:06:57Z"
+        "updatedAt": "2026-12-26T23:38:22Z"
       }
     }
   }
