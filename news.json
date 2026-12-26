@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "2026-12-sea-weather",
+      "date": "2026-12-26",
+      "kind": "feature",
+      "title": "海の天気",
+      "body": "「潮汐・天気」ボタンの「海の天気」で、風・波・天気の予報と海上の警報を見られます。気象庁の発表です。",
+      "minVersion": "1.0.19",
+      "premium": true
+    },
+    {
+      "id": "2026-12-latlng-dm",
+      "date": "2026-12-26",
+      "kind": "feature",
+      "title": "緯度・経度を度分で表示",
+      "body": "現在地とポイントの緯度・経度を、魚探に入れやすい度分（35°16.105'N）で表示します。",
+      "minVersion": "1.0.19"
+    },
+    {
+      "id": "2026-12-google-maps",
+      "date": "2026-12-26",
+      "kind": "feature",
+      "title": "Google マップで開く",
+      "body": "現在地とポイントの詳細から、その場所を Google マップで開けます。",
+      "minVersion": "1.0.19"
+    }
+  ]
+}
