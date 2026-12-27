@@ -1,7 +1,7 @@
 {
   "version": 2,
   "region": "kashima",
-  "updatedAt": "2026-12-26T12:03:29Z",
+  "updatedAt": "2026-12-27T00:09:24Z",
   "sns": {
     "updatedAt": "2026-12-26T12:03:29Z",
     "features": [],
@@ -239,7 +239,7 @@
       "2026-12-25": "hazy"
     },
     "checked": {
-      "day": "2026-12-25",
+      "day": "2026-12-26",
       "night": "2026-12-25"
     },
     "scenes": {
