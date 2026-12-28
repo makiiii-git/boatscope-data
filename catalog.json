@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-28T03:55:46Z",
+  "generatedAt": "2026-12-28T05:38:18Z",
   "access": {
     "asOf": "2026-12-28",
     "sns": {
@@ -69,10 +69,10 @@
       "contours": "toyama-noto/depth_contours.geojson",
       "nightLights": "toyama-noto/night_lights.geojson",
       "clouds": "toyama-noto/clouds.geojson",
-      "updatedAt": "2026-12-28T03:55:46Z",
+      "updatedAt": "2026-12-28T05:38:16Z",
       "detail": {
         "path": "toyama-noto/region.json",
-        "updatedAt": "2026-12-28T03:55:46Z"
+        "updatedAt": "2026-12-28T05:38:18Z"
       }
     }
   }
