@@ -1,7 +1,7 @@
 {
   "version": 2,
   "region": "kashima",
-  "updatedAt": "2026-12-28T11:40:46Z",
+  "updatedAt": "2026-12-28T12:17:47Z",
   "sns": {
     "updatedAt": "2026-12-28T11:40:46Z",
     "features": [],
@@ -135,10 +135,10 @@
     {
       "month": "2026-01",
       "path": "kashima/history/2026-01.geojson",
-      "updatedAt": "2026-12-22T09:22:49Z",
+      "updatedAt": "2026-12-28T12:15:27Z",
       "days": 9,
-      "count": 180,
-      "fleets": 13
+      "count": 168,
+      "fleets": 11
     },
     {
       "month": "2026-02",
@@ -151,26 +151,26 @@
     {
       "month": "2026-03",
       "path": "kashima/history/2026-03.geojson",
-      "updatedAt": "2026-12-19T14:07:02Z",
+      "updatedAt": "2026-12-28T12:15:27Z",
       "days": 9,
-      "count": 117,
-      "fleets": 8
+      "count": 101,
+      "fleets": 3
     },
     {
       "month": "2026-04",
       "path": "kashima/history/2026-04.geojson",
-      "updatedAt": "2026-12-22T09:22:49Z",
+      "updatedAt": "2026-12-28T12:15:27Z",
       "days": 6,
-      "count": 93,
+      "count": 89,
       "fleets": 3
     },
     {
       "month": "2026-05",
       "path": "kashima/history/2026-05.geojson",
-      "updatedAt": "2026-12-19T14:07:02Z",
+      "updatedAt": "2026-12-28T12:15:27Z",
       "days": 5,
-      "count": 27,
-      "fleets": 2
+      "count": 20,
+      "fleets": 0
     },
     {
       "month": "2026-06",
@@ -183,18 +183,18 @@
     {
       "month": "2026-07",
       "path": "kashima/history/2026-07.geojson",
-      "updatedAt": "2026-12-19T14:07:02Z",
+      "updatedAt": "2026-12-28T12:15:27Z",
       "days": 6,
-      "count": 28,
-      "fleets": 7
+      "count": 16,
+      "fleets": 4
     },
     {
       "month": "2026-08",
       "path": "kashima/history/2026-08.geojson",
-      "updatedAt": "2026-12-27T09:27:07Z",
+      "updatedAt": "2026-12-28T12:15:27Z",
       "days": 10,
-      "count": 23,
-      "fleets": 1
+      "count": 19,
+      "fleets": 0
     },
     {
       "month": "2026-09",
@@ -207,23 +207,23 @@
     {
       "month": "2026-10",
       "path": "kashima/history/2026-10.geojson",
-      "updatedAt": "2026-12-19T14:07:02Z",
+      "updatedAt": "2026-12-28T12:15:27Z",
       "days": 9,
-      "count": 71,
-      "fleets": 5
+      "count": 68,
+      "fleets": 4
     },
     {
       "month": "2026-11",
       "path": "kashima/history/2026-11.geojson",
-      "updatedAt": "2026-12-28T03:27:16Z",
+      "updatedAt": "2026-12-28T12:15:27Z",
       "days": 11,
-      "count": 213,
-      "fleets": 12
+      "count": 208,
+      "fleets": 10
     },
     {
       "month": "2026-12",
       "path": "kashima/history/2026-12.geojson",
-      "updatedAt": "2026-12-27T09:27:07Z",
+      "updatedAt": "2026-12-28T12:15:27Z",
       "days": 5,
       "count": 95,
       "fleets": 5

@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-28T11:40:46Z",
+  "generatedAt": "2026-12-28T12:17:47Z",
   "access": {
     "asOf": "2026-12-28",
     "sns": {
@@ -10,36 +10,36 @@
   "outages": [],
   "regions": {
     "tokyo-bay": {
-      "updatedAt": "2026-12-28T11:40:46Z",
+      "updatedAt": "2026-12-28T12:13:44Z",
       "detections": "tokyo-bay/detections.geojson",
       "contours": "tokyo-bay/depth_contours.geojson",
       "nightLights": "tokyo-bay/night_lights.geojson",
       "clouds": "tokyo-bay/clouds.geojson",
       "detail": {
         "path": "tokyo-bay/region.json",
-        "updatedAt": "2026-12-28T11:40:46Z"
+        "updatedAt": "2026-12-28T12:17:47Z"
       }
     },
     "sagami-bay": {
       "detections": "sagami-bay/detections.geojson",
       "contours": "sagami-bay/depth_contours.geojson",
       "nightLights": "sagami-bay/night_lights.geojson",
-      "updatedAt": "2026-12-28T11:40:46Z",
+      "updatedAt": "2026-12-28T12:15:09Z",
       "clouds": "sagami-bay/clouds.geojson",
       "detail": {
         "path": "sagami-bay/region.json",
-        "updatedAt": "2026-12-28T11:40:46Z"
+        "updatedAt": "2026-12-28T12:17:47Z"
       }
     },
     "kashima": {
       "detections": "kashima/detections.geojson",
       "contours": "kashima/depth_contours.geojson",
       "nightLights": "kashima/night_lights.geojson",
-      "updatedAt": "2026-12-28T11:40:46Z",
+      "updatedAt": "2026-12-28T12:15:27Z",
       "clouds": "kashima/clouds.geojson",
       "detail": {
         "path": "kashima/region.json",
-        "updatedAt": "2026-12-28T11:40:46Z"
+        "updatedAt": "2026-12-28T12:17:47Z"
       }
     },
     "izu-islands": {
@@ -57,11 +57,11 @@
       "detections": "sotobo/detections.geojson",
       "contours": "sotobo/depth_contours.geojson",
       "nightLights": "sotobo/night_lights.geojson",
-      "updatedAt": "2026-12-28T11:40:46Z",
+      "updatedAt": "2026-12-28T12:15:55Z",
       "clouds": "sotobo/clouds.geojson",
       "detail": {
         "path": "sotobo/region.json",
-        "updatedAt": "2026-12-28T11:40:46Z"
+        "updatedAt": "2026-12-28T12:17:47Z"
       }
     },
     "toyama-noto": {
