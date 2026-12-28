@@ -1,9 +1,9 @@
 {
   "version": 2,
   "region": "sotobo",
-  "updatedAt": "2026-12-28T03:06:21Z",
+  "updatedAt": "2026-12-28T03:55:46Z",
   "sns": {
-    "updatedAt": "2026-12-27T12:02:02Z",
+    "updatedAt": "2026-12-28T03:55:46Z",
     "features": [],
     "bay": [],
     "teaser": [
@@ -38,18 +38,25 @@
       },
       {
         "date": "2026-12-26",
-        "reports": 13,
+        "reports": 14,
         "periods": {
-          "day": 12,
+          "day": 13,
           "night": 1
         }
       },
       {
         "date": "2026-12-27",
-        "reports": 12,
+        "reports": 13,
         "periods": {
-          "day": 10,
+          "day": 11,
           "night": 2
+        }
+      },
+      {
+        "date": "2026-12-28",
+        "reports": 2,
+        "periods": {
+          "day": 2
         }
       }
     ],
@@ -113,14 +120,6 @@
     ]
   },
   "history": [
-    {
-      "month": "2025-12",
-      "path": "sotobo/history/2025-12.geojson",
-      "updatedAt": "2026-12-27T09:27:14Z",
-      "days": 1,
-      "count": 3,
-      "fleets": 1
-    },
     {
       "month": "2026-01",
       "path": "sotobo/history/2026-01.geojson",

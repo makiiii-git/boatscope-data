@@ -1,7 +1,7 @@
 {
   "version": 2,
   "region": "kashima",
-  "updatedAt": "2026-12-28T03:06:21Z",
+  "updatedAt": "2026-12-28T03:55:46Z",
   "sns": {
     "updatedAt": "2026-12-27T12:02:02Z",
     "features": [],
@@ -208,10 +208,10 @@
     {
       "month": "2026-11",
       "path": "kashima/history/2026-11.geojson",
-      "updatedAt": "2026-12-27T09:27:07Z",
+      "updatedAt": "2026-12-28T03:27:16Z",
       "days": 11,
-      "count": 210,
-      "fleets": 11
+      "count": 213,
+      "fleets": 12
     },
     {
       "month": "2026-12",

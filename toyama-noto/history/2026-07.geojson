@@ -1,0 +1,1 @@
+{"type":"FeatureCollection","days":["2026-07-03"],"fleetSkippedDays":[],"fleets":[],"features":[{"type":"Feature","id":1,"geometry":{"type":"Point","coordinates":[137.25144,36.86054]},"properties":{"date":"2026-07-03","area":"魚津・滑川沖","pixels":4,"dist_land_m":9226,"recurrence":1,"fleet":1}}]}
