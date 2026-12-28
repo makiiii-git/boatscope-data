@@ -2,6 +2,14 @@
   "version": 1,
   "items": [
     {
+      "id": "2026-12-region-toyama-noto",
+      "date": "2026-12-28",
+      "kind": "region",
+      "title": "富山湾・能登・加賀",
+      "body": "この海域の船影と等深線を見られるようになりました。過去 1 年分の月別の船影は、12/28 の夜から見られます。",
+      "region": "toyama-noto"
+    },
+    {
       "id": "2026-12-sea-weather",
       "date": "2026-12-26",
       "kind": "feature",
