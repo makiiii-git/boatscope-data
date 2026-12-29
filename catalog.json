@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-29T03:31:29Z",
+  "generatedAt": "2026-12-29T04:04:05Z",
   "access": {
     "asOf": "2026-12-29",
     "sns": {
@@ -17,7 +17,7 @@
       "clouds": "tokyo-bay/clouds.geojson",
       "detail": {
         "path": "tokyo-bay/region.json",
-        "updatedAt": "2026-12-29T03:31:29Z"
+        "updatedAt": "2026-12-29T04:04:05Z"
       }
     },
     "sagami-bay": {
@@ -46,11 +46,11 @@
       "detections": "izu-islands/detections.geojson",
       "contours": "izu-islands/depth_contours.geojson",
       "nightLights": "izu-islands/night_lights.geojson",
-      "updatedAt": "2026-12-29T03:14:28Z",
+      "updatedAt": "2026-12-29T04:03:53Z",
       "clouds": "izu-islands/clouds.geojson",
       "detail": {
         "path": "izu-islands/region.json",
-        "updatedAt": "2026-12-29T03:31:29Z"
+        "updatedAt": "2026-12-29T04:04:05Z"
       }
     },
     "sotobo": {
@@ -61,7 +61,7 @@
       "clouds": "sotobo/clouds.geojson",
       "detail": {
         "path": "sotobo/region.json",
-        "updatedAt": "2026-12-29T03:31:29Z"
+        "updatedAt": "2026-12-29T04:04:05Z"
       }
     },
     "toyama-noto": {
