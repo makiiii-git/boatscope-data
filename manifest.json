@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T03:07:06Z",
+  "generatedAt": "2026-12-29T03:31:29Z",
   "regions": {
     "tokyo-bay": {
-      "updatedAt": "2026-12-29T03:00:08Z",
+      "updatedAt": "2026-12-29T03:31:29Z",
       "detections": "tokyo-bay/detections.geojson",
       "contours": "tokyo-bay/depth_contours.geojson",
       "nightLights": "tokyo-bay/night_lights.geojson",
@@ -114,18 +114,10 @@
         }
       ],
       "sns": {
-        "updatedAt": "2026-12-28T11:40:46Z",
+        "updatedAt": "2026-12-29T03:31:29Z",
         "features": [],
         "bay": [],
         "teaser": [
-          {
-            "date": "2026-12-22",
-            "reports": 11,
-            "periods": {
-              "day": 10,
-              "night": 3
-            }
-          },
           {
             "date": "2026-12-23",
             "reports": 14,
@@ -173,6 +165,13 @@
             "periods": {
               "day": 14,
               "night": 1
+            }
+          },
+          {
+            "date": "2026-12-29",
+            "reports": 2,
+            "periods": {
+              "day": 2
             }
           }
         ],
@@ -288,13 +287,13 @@
         "night": {
           "2026-12-17": "ok",
           "2026-12-18": "ok",
-          "2026-12-19": "ok",
-          "2026-12-20": "hazy",
+          "2026-12-19": "cloudy",
+          "2026-12-20": "cloudy",
           "2026-12-21": "hazy",
-          "2026-12-22": "hazy",
-          "2026-12-23": "hazy",
+          "2026-12-22": "cloudy",
+          "2026-12-23": "cloudy",
           "2026-12-24": "hazy",
-          "2026-12-25": "hazy",
+          "2026-12-25": "cloudy",
           "2026-12-26": "hazy",
           "2026-12-27": "hazy",
           "2026-12-28": "ok"
@@ -501,11 +500,11 @@
           "2026-12-17": "ok",
           "2026-12-18": "ok",
           "2026-12-19": "cloudy",
-          "2026-12-20": "hazy",
+          "2026-12-20": "cloudy",
           "2026-12-21": "hazy",
           "2026-12-22": "hazy",
-          "2026-12-23": "hazy",
-          "2026-12-24": "hazy",
+          "2026-12-23": "cloudy",
+          "2026-12-24": "cloudy",
           "2026-12-25": "hazy",
           "2026-12-26": "hazy",
           "2026-12-27": "ok",
@@ -590,19 +589,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-29T03:01:36Z",
+      "updatedAt": "2026-12-29T03:31:29Z",
       "sns": {
-        "updatedAt": "2026-12-28T11:40:46Z",
+        "updatedAt": "2026-12-29T03:31:29Z",
         "features": [],
         "bay": [],
         "teaser": [
-          {
-            "date": "2026-12-22",
-            "reports": 1,
-            "periods": {
-              "day": 1
-            }
-          },
           {
             "date": "2026-12-23",
             "reports": 5,
@@ -836,12 +828,12 @@
           "2026-12-17": "ok",
           "2026-12-18": "ok",
           "2026-12-19": "cloudy",
-          "2026-12-20": "hazy",
+          "2026-12-20": "cloudy",
           "2026-12-21": "hazy",
           "2026-12-22": "hazy",
-          "2026-12-23": "hazy",
+          "2026-12-23": "cloudy",
           "2026-12-24": "hazy",
-          "2026-12-25": "hazy",
+          "2026-12-25": "cloudy",
           "2026-12-26": "hazy",
           "2026-12-27": "ok",
           "2026-12-28": "ok"
@@ -934,19 +926,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-29T03:01:50Z",
+      "updatedAt": "2026-12-29T03:31:29Z",
       "sns": {
-        "updatedAt": "2026-12-28T11:40:46Z",
+        "updatedAt": "2026-12-29T03:31:29Z",
         "features": [],
         "bay": [],
         "teaser": [
-          {
-            "date": "2026-12-22",
-            "reports": 3,
-            "periods": {
-              "day": 3
-            }
-          },
           {
             "date": "2026-12-23",
             "reports": 4,
@@ -977,9 +962,9 @@
           },
           {
             "date": "2026-12-27",
-            "reports": 4,
+            "reports": 5,
             "periods": {
-              "day": 4
+              "day": 5
             }
           },
           {
@@ -1171,8 +1156,8 @@
         "night": {
           "2026-12-17": "ok",
           "2026-12-18": "ok",
-          "2026-12-19": "ok",
-          "2026-12-20": "hazy",
+          "2026-12-19": "cloudy",
+          "2026-12-20": "cloudy",
           "2026-12-21": "hazy",
           "2026-12-22": "hazy",
           "2026-12-23": "hazy",
@@ -1270,7 +1255,7 @@
           }
         }
       },
-      "updatedAt": "2026-12-29T03:00:41Z",
+      "updatedAt": "2026-12-29T03:14:28Z",
       "sns": {
         "updatedAt": "2026-12-14T08:12:06Z",
         "features": [],
@@ -1477,13 +1462,13 @@
         "night": {
           "2026-12-17": "ok",
           "2026-12-18": "ok",
-          "2026-12-19": "ok",
-          "2026-12-20": "hazy",
+          "2026-12-19": "cloudy",
+          "2026-12-20": "cloudy",
           "2026-12-21": "hazy",
           "2026-12-22": "hazy",
-          "2026-12-23": "hazy",
+          "2026-12-23": "cloudy",
           "2026-12-24": "hazy",
-          "2026-12-25": "hazy",
+          "2026-12-25": "cloudy",
           "2026-12-26": "hazy",
           "2026-12-27": "hazy",
           "2026-12-28": "hazy"
@@ -1576,19 +1561,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-29T03:02:22Z",
+      "updatedAt": "2026-12-29T03:31:29Z",
       "sns": {
-        "updatedAt": "2026-12-28T11:40:46Z",
+        "updatedAt": "2026-12-29T03:31:29Z",
         "features": [],
         "bay": [],
         "teaser": [
-          {
-            "date": "2026-12-22",
-            "reports": 11,
-            "periods": {
-              "day": 11
-            }
-          },
           {
             "date": "2026-12-23",
             "reports": 14,
@@ -1621,17 +1599,24 @@
           },
           {
             "date": "2026-12-27",
-            "reports": 14,
+            "reports": 16,
             "periods": {
-              "day": 12,
+              "day": 14,
               "night": 2
             }
           },
           {
             "date": "2026-12-28",
-            "reports": 7,
+            "reports": 8,
             "periods": {
-              "day": 7
+              "day": 8
+            }
+          },
+          {
+            "date": "2026-12-29",
+            "reports": 3,
+            "periods": {
+              "day": 3
             }
           }
         ],
@@ -1712,16 +1697,16 @@
         "night": {
           "2026-12-17": "ok",
           "2026-12-18": "ok",
-          "2026-12-19": "ok",
-          "2026-12-20": "hazy",
+          "2026-12-19": "cloudy",
+          "2026-12-20": "cloudy",
           "2026-12-21": "hazy",
           "2026-12-22": "hazy",
           "2026-12-23": "hazy",
-          "2026-12-24": "hazy",
-          "2026-12-25": "hazy",
-          "2026-12-26": "hazy",
+          "2026-12-24": "cloudy",
+          "2026-12-25": "cloudy",
+          "2026-12-26": "cloudy",
           "2026-12-27": "hazy",
-          "2026-12-28": "hazy"
+          "2026-12-28": "cloudy"
         },
         "checked": {
           "day": "2026-12-28",
@@ -1816,7 +1801,7 @@
         }
       },
       "clouds": "toyama-noto/clouds.geojson",
-      "updatedAt": "2026-12-29T03:02:57Z",
+      "updatedAt": "2026-12-29T03:31:29Z",
       "history": [
         {
           "month": "2026-02",
@@ -1908,18 +1893,10 @@
         }
       ],
       "sns": {
-        "updatedAt": "2026-12-28T03:55:46Z",
+        "updatedAt": "2026-12-29T03:31:29Z",
         "features": [],
         "bay": [],
         "teaser": [
-          {
-            "date": "2026-12-22",
-            "reports": 4,
-            "periods": {
-              "day": 3,
-              "night": 1
-            }
-          },
           {
             "date": "2026-12-23",
             "reports": 8,
@@ -2075,23 +2052,25 @@
           "2026-12-17": "cloudy",
           "2026-12-20": "cloudy",
           "2026-12-22": "cloudy",
-          "2026-12-25": "cloudy"
+          "2026-12-25": "cloudy",
+          "2026-12-27": "cloudy"
         },
         "night": {
           "2026-12-17": "cloudy",
           "2026-12-18": "cloudy",
-          "2026-12-19": "hazy",
-          "2026-12-20": "hazy",
+          "2026-12-19": "cloudy",
+          "2026-12-20": "cloudy",
           "2026-12-21": "hazy",
           "2026-12-22": "hazy",
-          "2026-12-23": "hazy",
+          "2026-12-23": "cloudy",
           "2026-12-24": "hazy",
-          "2026-12-25": "hazy",
-          "2026-12-26": "hazy",
-          "2026-12-27": "hazy",
+          "2026-12-25": "cloudy",
+          "2026-12-26": "cloudy",
+          "2026-12-27": "cloudy",
           "2026-12-28": "hazy"
         },
         "checked": {
+          "day": "2026-12-28",
           "night": "2026-12-28"
         },
         "scenes": {
@@ -2111,6 +2090,10 @@
             "2026-12-25": {
               "sat": "Sentinel-2",
               "time": "2026-12-25T01:44:33Z"
+            },
+            "2026-12-27": {
+              "sat": "Sentinel-2",
+              "time": "2026-12-27T01:34:37Z"
             }
           },
           "night": {
@@ -2178,7 +2161,160 @@
         }
       },
       "clouds": "hokkaido-north/clouds.geojson",
-      "updatedAt": "2026-12-29T03:04:18Z"
+      "updatedAt": "2026-12-29T03:31:29Z",
+      "history": [
+        {
+          "month": "2026-02",
+          "path": "hokkaido-north/history/2026-02.geojson",
+          "updatedAt": "2026-12-29T03:17:30Z",
+          "days": 3,
+          "count": 61,
+          "fleets": 1
+        },
+        {
+          "month": "2026-03",
+          "path": "hokkaido-north/history/2026-03.geojson",
+          "updatedAt": "2026-12-29T03:17:30Z",
+          "days": 4,
+          "count": 16,
+          "fleets": 0
+        },
+        {
+          "month": "2026-04",
+          "path": "hokkaido-north/history/2026-04.geojson",
+          "updatedAt": "2026-12-29T03:17:30Z",
+          "days": 4,
+          "count": 130,
+          "fleets": 2
+        },
+        {
+          "month": "2026-05",
+          "path": "hokkaido-north/history/2026-05.geojson",
+          "updatedAt": "2026-12-29T03:17:30Z",
+          "days": 4,
+          "count": 4,
+          "fleets": 0
+        },
+        {
+          "month": "2026-06",
+          "path": "hokkaido-north/history/2026-06.geojson",
+          "updatedAt": "2026-12-29T03:17:30Z",
+          "days": 6,
+          "count": 14,
+          "fleets": 0
+        },
+        {
+          "month": "2026-07",
+          "path": "hokkaido-north/history/2026-07.geojson",
+          "updatedAt": "2026-12-29T03:17:30Z",
+          "days": 3,
+          "count": 23,
+          "fleets": 1
+        },
+        {
+          "month": "2026-08",
+          "path": "hokkaido-north/history/2026-08.geojson",
+          "updatedAt": "2026-12-29T03:17:30Z",
+          "days": 6,
+          "count": 34,
+          "fleets": 0
+        },
+        {
+          "month": "2026-09",
+          "path": "hokkaido-north/history/2026-09.geojson",
+          "updatedAt": "2026-12-29T03:17:30Z",
+          "days": 2,
+          "count": 83,
+          "fleets": 0
+        },
+        {
+          "month": "2026-10",
+          "path": "hokkaido-north/history/2026-10.geojson",
+          "updatedAt": "2026-12-29T03:17:30Z",
+          "days": 2,
+          "count": 19,
+          "fleets": 0
+        },
+        {
+          "month": "2026-11",
+          "path": "hokkaido-north/history/2026-11.geojson",
+          "updatedAt": "2026-12-29T03:17:30Z",
+          "days": 1,
+          "count": 6,
+          "fleets": 0
+        }
+      ],
+      "sns": {
+        "updatedAt": "2026-12-29T03:31:29Z",
+        "features": [],
+        "bay": [],
+        "teaser": [],
+        "areas": [
+          {
+            "area": "増毛・雄冬沖",
+            "center": [
+              141.38,
+              43.86
+            ]
+          },
+          {
+            "area": "留萌沖",
+            "center": [
+              141.52,
+              43.98
+            ]
+          },
+          {
+            "area": "羽幌・苫前沖",
+            "center": [
+              141.58,
+              44.34
+            ]
+          },
+          {
+            "area": "天売・焼尻周辺",
+            "center": [
+              141.36,
+              44.47
+            ]
+          },
+          {
+            "area": "遠別・天塩沖",
+            "center": [
+              141.62,
+              44.8
+            ]
+          },
+          {
+            "area": "利尻島周辺",
+            "center": [
+              141.4,
+              45.1
+            ]
+          },
+          {
+            "area": "礼文島周辺",
+            "center": [
+              140.9,
+              45.35
+            ]
+          },
+          {
+            "area": "稚内沖",
+            "center": [
+              141.55,
+              45.4
+            ]
+          },
+          {
+            "area": "宗谷岬沖",
+            "center": [
+              141.95,
+              45.58
+            ]
+          }
+        ]
+      }
     }
   },
   "access": {
