@@ -1,7 +1,7 @@
 {
   "version": 2,
   "region": "toyama-noto",
-  "updatedAt": "2026-12-29T03:31:29Z",
+  "updatedAt": "2026-12-29T09:38:08Z",
   "sns": {
     "updatedAt": "2026-12-29T03:31:29Z",
     "features": [],
@@ -266,7 +266,7 @@
       "2026-12-28": "cloudy"
     },
     "checked": {
-      "day": "2026-12-28",
+      "day": "2026-12-29",
       "night": "2026-12-28"
     },
     "scenes": {

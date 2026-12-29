@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-29T05:12:13Z",
+  "generatedAt": "2026-12-29T09:38:08Z",
   "access": {
     "asOf": "2026-12-29",
     "sns": {
@@ -10,25 +10,25 @@
   "outages": [],
   "regions": {
     "tokyo-bay": {
-      "updatedAt": "2026-12-29T03:31:29Z",
+      "updatedAt": "2026-12-29T09:37:46Z",
       "detections": "tokyo-bay/detections.geojson",
       "contours": "tokyo-bay/depth_contours.geojson",
       "nightLights": "tokyo-bay/night_lights.geojson",
       "clouds": "tokyo-bay/clouds.geojson",
       "detail": {
         "path": "tokyo-bay/region.json",
-        "updatedAt": "2026-12-29T04:04:05Z"
+        "updatedAt": "2026-12-29T09:38:08Z"
       }
     },
     "sagami-bay": {
       "detections": "sagami-bay/detections.geojson",
       "contours": "sagami-bay/depth_contours.geojson",
       "nightLights": "sagami-bay/night_lights.geojson",
-      "updatedAt": "2026-12-29T03:31:29Z",
+      "updatedAt": "2026-12-29T09:37:52Z",
       "clouds": "sagami-bay/clouds.geojson",
       "detail": {
         "path": "sagami-bay/region.json",
-        "updatedAt": "2026-12-29T03:31:29Z"
+        "updatedAt": "2026-12-29T09:38:08Z"
       }
     },
     "kashima": {
@@ -39,7 +39,7 @@
       "clouds": "kashima/clouds.geojson",
       "detail": {
         "path": "kashima/region.json",
-        "updatedAt": "2026-12-29T05:12:13Z"
+        "updatedAt": "2026-12-29T09:38:08Z"
       }
     },
     "izu-islands": {
@@ -50,7 +50,7 @@
       "clouds": "izu-islands/clouds.geojson",
       "detail": {
         "path": "izu-islands/region.json",
-        "updatedAt": "2026-12-29T04:04:05Z"
+        "updatedAt": "2026-12-29T09:38:08Z"
       }
     },
     "sotobo": {
@@ -61,7 +61,7 @@
       "clouds": "sotobo/clouds.geojson",
       "detail": {
         "path": "sotobo/region.json",
-        "updatedAt": "2026-12-29T04:04:05Z"
+        "updatedAt": "2026-12-29T09:38:08Z"
       }
     },
     "toyama-noto": {
@@ -72,7 +72,7 @@
       "updatedAt": "2026-12-29T03:31:29Z",
       "detail": {
         "path": "toyama-noto/region.json",
-        "updatedAt": "2026-12-29T03:31:29Z"
+        "updatedAt": "2026-12-29T09:38:08Z"
       }
     },
     "hokkaido-north": {
@@ -83,7 +83,7 @@
       "updatedAt": "2026-12-29T03:31:29Z",
       "detail": {
         "path": "hokkaido-north/region.json",
-        "updatedAt": "2026-12-29T03:31:29Z"
+        "updatedAt": "2026-12-29T09:38:08Z"
       }
     }
   }
