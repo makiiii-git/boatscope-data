@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-30T03:05:39Z",
+  "generatedAt": "2026-12-30T09:59:07Z",
   "access": {
     "asOf": "2026-12-30",
     "sns": {
@@ -17,7 +17,7 @@
       "clouds": "tokyo-bay/clouds.geojson",
       "detail": {
         "path": "tokyo-bay/region.json",
-        "updatedAt": "2026-12-30T03:05:39Z"
+        "updatedAt": "2026-12-30T09:59:07Z"
       }
     },
     "sagami-bay": {
@@ -28,7 +28,7 @@
       "clouds": "sagami-bay/clouds.geojson",
       "detail": {
         "path": "sagami-bay/region.json",
-        "updatedAt": "2026-12-30T03:05:39Z"
+        "updatedAt": "2026-12-30T09:59:07Z"
       }
     },
     "kashima": {
@@ -39,7 +39,7 @@
       "clouds": "kashima/clouds.geojson",
       "detail": {
         "path": "kashima/region.json",
-        "updatedAt": "2026-12-30T03:05:39Z"
+        "updatedAt": "2026-12-30T09:59:07Z"
       }
     },
     "izu-islands": {
@@ -50,7 +50,7 @@
       "clouds": "izu-islands/clouds.geojson",
       "detail": {
         "path": "izu-islands/region.json",
-        "updatedAt": "2026-12-30T03:05:39Z"
+        "updatedAt": "2026-12-30T09:59:07Z"
       }
     },
     "sotobo": {
@@ -61,7 +61,7 @@
       "clouds": "sotobo/clouds.geojson",
       "detail": {
         "path": "sotobo/region.json",
-        "updatedAt": "2026-12-30T03:05:39Z"
+        "updatedAt": "2026-12-30T09:59:07Z"
       }
     },
     "toyama-noto": {
@@ -69,10 +69,10 @@
       "contours": "toyama-noto/depth_contours.geojson",
       "nightLights": "toyama-noto/night_lights.geojson",
       "clouds": "toyama-noto/clouds.geojson",
-      "updatedAt": "2026-12-30T03:03:08Z",
+      "updatedAt": "2026-12-30T09:59:02Z",
       "detail": {
         "path": "toyama-noto/region.json",
-        "updatedAt": "2026-12-30T03:05:39Z"
+        "updatedAt": "2026-12-30T09:59:07Z"
       }
     },
     "hokkaido-north": {
@@ -83,7 +83,7 @@
       "updatedAt": "2026-12-30T03:04:31Z",
       "detail": {
         "path": "hokkaido-north/region.json",
-        "updatedAt": "2026-12-30T03:05:39Z"
+        "updatedAt": "2026-12-30T09:59:07Z"
       }
     }
   }
