@@ -1,0 +1,1 @@
+{"type":"FeatureCollection","days":["2026-01-11"],"fleetSkippedDays":[],"fleets":[],"features":[{"type":"Feature","id":1,"geometry":{"type":"Point","coordinates":[142.79604,45.04483]},"properties":{"date":"2026-01-11","area":"枝幸沖","pixels":4,"dist_land_m":1940,"recurrence":1,"fleet":1}}]}

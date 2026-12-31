@@ -1,19 +1,12 @@
 {
   "version": 2,
   "region": "kashima",
-  "updatedAt": "2026-12-31T03:08:32Z",
+  "updatedAt": "2026-12-31T04:14:27Z",
   "sns": {
-    "updatedAt": "2026-12-30T11:45:03Z",
+    "updatedAt": "2026-12-31T04:14:27Z",
     "features": [],
     "bay": [],
     "teaser": [
-      {
-        "date": "2026-12-24",
-        "reports": 1,
-        "periods": {
-          "day": 1
-        }
-      },
       {
         "date": "2026-12-25",
         "reports": 1,
@@ -30,23 +23,23 @@
       },
       {
         "date": "2026-12-27",
-        "reports": 5,
+        "reports": 6,
         "periods": {
-          "day": 5
+          "day": 6
         }
       },
       {
         "date": "2026-12-28",
-        "reports": 5,
+        "reports": 6,
         "periods": {
-          "day": 5
+          "day": 6
         }
       },
       {
         "date": "2026-12-29",
-        "reports": 6,
+        "reports": 7,
         "periods": {
-          "day": 6
+          "day": 7
         }
       },
       {
@@ -54,6 +47,13 @@
         "reports": 4,
         "periods": {
           "day": 4
+        }
+      },
+      {
+        "date": "2026-12-31",
+        "reports": 1,
+        "periods": {
+          "day": 1
         }
       }
     ],

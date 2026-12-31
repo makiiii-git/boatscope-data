@@ -1,7 +1,167 @@
 {
   "version": 2,
   "region": "okhotsk",
-  "updatedAt": "2026-12-31T03:08:32Z",
+  "updatedAt": "2026-12-31T04:14:27Z",
+  "sns": {
+    "updatedAt": "2026-12-31T04:14:27Z",
+    "features": [],
+    "bay": [],
+    "teaser": [],
+    "areas": [
+      {
+        "area": "猿払・浜頓別沖",
+        "center": [
+          142.4,
+          45.28
+        ]
+      },
+      {
+        "area": "枝幸沖",
+        "center": [
+          142.7,
+          44.98
+        ]
+      },
+      {
+        "area": "雄武・興部沖",
+        "center": [
+          143.08,
+          44.65
+        ]
+      },
+      {
+        "area": "紋別沖",
+        "center": [
+          143.48,
+          44.42
+        ]
+      },
+      {
+        "area": "湧別沖",
+        "center": [
+          143.72,
+          44.3
+        ]
+      },
+      {
+        "area": "サロマ・常呂沖",
+        "center": [
+          144.02,
+          44.2
+        ]
+      },
+      {
+        "area": "網走沖",
+        "center": [
+          144.35,
+          44.08
+        ]
+      },
+      {
+        "area": "斜里沖",
+        "center": [
+          144.65,
+          43.98
+        ]
+      },
+      {
+        "area": "ウトロ沖",
+        "center": [
+          144.93,
+          44.12
+        ]
+      },
+      {
+        "area": "知床岬沖",
+        "center": [
+          145.24,
+          44.36
+        ]
+      }
+    ]
+  },
+  "history": [
+    {
+      "month": "2026-01",
+      "path": "okhotsk/history/2026-01.geojson",
+      "updatedAt": "2026-12-31T04:01:30Z",
+      "days": 1,
+      "count": 1,
+      "fleets": 0
+    },
+    {
+      "month": "2026-04",
+      "path": "okhotsk/history/2026-04.geojson",
+      "updatedAt": "2026-12-31T04:01:30Z",
+      "days": 2,
+      "count": 28,
+      "fleets": 0
+    },
+    {
+      "month": "2026-05",
+      "path": "okhotsk/history/2026-05.geojson",
+      "updatedAt": "2026-12-31T04:01:30Z",
+      "days": 4,
+      "count": 32,
+      "fleets": 2
+    },
+    {
+      "month": "2026-06",
+      "path": "okhotsk/history/2026-06.geojson",
+      "updatedAt": "2026-12-31T04:01:30Z",
+      "days": 1,
+      "count": 0,
+      "fleets": 0
+    },
+    {
+      "month": "2026-07",
+      "path": "okhotsk/history/2026-07.geojson",
+      "updatedAt": "2026-12-31T04:01:30Z",
+      "days": 4,
+      "count": 15,
+      "fleets": 0
+    },
+    {
+      "month": "2026-08",
+      "path": "okhotsk/history/2026-08.geojson",
+      "updatedAt": "2026-12-31T04:01:30Z",
+      "days": 6,
+      "count": 58,
+      "fleets": 0
+    },
+    {
+      "month": "2026-09",
+      "path": "okhotsk/history/2026-09.geojson",
+      "updatedAt": "2026-12-31T04:01:30Z",
+      "days": 6,
+      "count": 112,
+      "fleets": 4
+    },
+    {
+      "month": "2026-10",
+      "path": "okhotsk/history/2026-10.geojson",
+      "updatedAt": "2026-12-31T04:01:30Z",
+      "days": 5,
+      "count": 114,
+      "fleets": 10
+    },
+    {
+      "month": "2026-11",
+      "path": "okhotsk/history/2026-11.geojson",
+      "updatedAt": "2026-12-31T04:01:30Z",
+      "days": 2,
+      "count": 12,
+      "fleets": 0
+    },
+    {
+      "month": "2026-12",
+      "path": "okhotsk/history/2026-12.geojson",
+      "updatedAt": "2026-12-31T04:01:30Z",
+      "days": 1,
+      "count": 16,
+      "fleets": 0
+    }
+  ],
   "observations": {
     "day": {
       "2026-12-19": "noisy",
@@ -11,7 +171,10 @@
       "2026-12-23": "cloudy",
       "2026-12-24": "cloudy",
       "2026-12-25": "cloudy",
-      "2026-12-26": "cloudy"
+      "2026-12-26": "cloudy",
+      "2026-12-27": "cloudy",
+      "2026-12-29": "cloudy",
+      "2026-12-30": "cloudy"
     },
     "night": {
       "2026-12-19": "hazy",
@@ -28,6 +191,7 @@
       "2026-12-30": "ok"
     },
     "checked": {
+      "day": "2026-12-30",
       "night": "2026-12-30"
     },
     "scenes": {
@@ -63,6 +227,18 @@
         "2026-12-26": {
           "sat": "Sentinel-2",
           "time": "2026-12-26T01:14:48Z"
+        },
+        "2026-12-27": {
+          "sat": "Sentinel-2",
+          "time": "2026-12-27T01:34:24Z"
+        },
+        "2026-12-29": {
+          "sat": "Sentinel-2",
+          "time": "2026-12-29T01:34:20Z"
+        },
+        "2026-12-30": {
+          "sat": "Sentinel-2",
+          "time": "2026-12-30T01:44:33Z"
         }
       },
       "night": {
