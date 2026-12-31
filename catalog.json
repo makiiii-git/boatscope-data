@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-31T04:14:27Z",
+  "generatedAt": "2026-12-31T04:48:28Z",
   "access": {
     "asOf": "2026-12-31",
     "sns": {
@@ -94,7 +94,7 @@
       "updatedAt": "2026-12-31T04:14:27Z",
       "detail": {
         "path": "okhotsk/region.json",
-        "updatedAt": "2026-12-31T04:14:27Z"
+        "updatedAt": "2026-12-31T04:48:28Z"
       }
     }
   }
