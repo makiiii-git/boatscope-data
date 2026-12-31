@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T09:00:41Z",
+  "generatedAt": "2026-12-31T11:42:28Z",
   "regions": {
     "tokyo-bay": {
-      "updatedAt": "2026-12-31T04:14:27Z",
+      "updatedAt": "2026-12-31T11:42:28Z",
       "detections": "tokyo-bay/detections.geojson",
       "contours": "tokyo-bay/depth_contours.geojson",
       "nightLights": "tokyo-bay/night_lights.geojson",
@@ -106,7 +106,7 @@
         }
       ],
       "sns": {
-        "updatedAt": "2026-12-31T04:14:27Z",
+        "updatedAt": "2026-12-31T11:42:28Z",
         "features": [],
         "bay": [],
         "teaser": [
@@ -153,9 +153,17 @@
           },
           {
             "date": "2026-12-30",
-            "reports": 20,
+            "reports": 21,
             "periods": {
               "day": 20,
+              "night": 3
+            }
+          },
+          {
+            "date": "2026-12-31",
+            "reports": 3,
+            "periods": {
+              "day": 3,
               "night": 1
             }
           }
@@ -904,9 +912,9 @@
           }
         }
       },
-      "updatedAt": "2026-12-31T04:14:27Z",
+      "updatedAt": "2026-12-31T11:42:28Z",
       "sns": {
-        "updatedAt": "2026-12-31T04:14:27Z",
+        "updatedAt": "2026-12-31T11:42:28Z",
         "features": [],
         "bay": [],
         "teaser": [
@@ -954,9 +962,9 @@
           },
           {
             "date": "2026-12-31",
-            "reports": 1,
+            "reports": 4,
             "periods": {
-              "day": 1
+              "day": 4
             }
           }
         ],
@@ -1554,9 +1562,9 @@
           }
         }
       },
-      "updatedAt": "2026-12-31T04:14:27Z",
+      "updatedAt": "2026-12-31T11:42:28Z",
       "sns": {
-        "updatedAt": "2026-12-31T04:14:27Z",
+        "updatedAt": "2026-12-31T11:42:28Z",
         "features": [],
         "bay": [],
         "teaser": [
@@ -1592,24 +1600,24 @@
           },
           {
             "date": "2026-12-29",
-            "reports": 11,
+            "reports": 12,
             "periods": {
-              "day": 10,
+              "day": 11,
               "unknown": 1
             }
           },
           {
             "date": "2026-12-30",
-            "reports": 12,
+            "reports": 14,
             "periods": {
-              "day": 12
+              "day": 14
             }
           },
           {
             "date": "2026-12-31",
-            "reports": 2,
+            "reports": 9,
             "periods": {
-              "day": 2
+              "day": 9
             }
           }
         ],
@@ -1795,7 +1803,7 @@
         }
       },
       "clouds": "toyama-noto/clouds.geojson",
-      "updatedAt": "2026-12-31T04:14:27Z",
+      "updatedAt": "2026-12-31T11:42:28Z",
       "history": [
         {
           "month": "2026-02",
@@ -1887,7 +1895,7 @@
         }
       ],
       "sns": {
-        "updatedAt": "2026-12-31T04:14:27Z",
+        "updatedAt": "2026-12-31T11:42:28Z",
         "features": [],
         "bay": [],
         "teaser": [
@@ -1915,9 +1923,17 @@
           },
           {
             "date": "2026-12-30",
+            "reports": 3,
+            "periods": {
+              "day": 3
+            }
+          },
+          {
+            "date": "2026-12-31",
             "reports": 2,
             "periods": {
-              "day": 2
+              "day": 1,
+              "night": 1
             }
           }
         ],

@@ -1,9 +1,9 @@
 {
   "version": 2,
   "region": "toyama-noto",
-  "updatedAt": "2026-12-31T09:00:41Z",
+  "updatedAt": "2026-12-31T11:42:28Z",
   "sns": {
-    "updatedAt": "2026-12-31T04:14:27Z",
+    "updatedAt": "2026-12-31T11:42:28Z",
     "features": [],
     "bay": [],
     "teaser": [
@@ -31,9 +31,17 @@
       },
       {
         "date": "2026-12-30",
+        "reports": 3,
+        "periods": {
+          "day": 3
+        }
+      },
+      {
+        "date": "2026-12-31",
         "reports": 2,
         "periods": {
-          "day": 2
+          "day": 1,
+          "night": 1
         }
       }
     ],

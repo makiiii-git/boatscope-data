@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-31T09:00:41Z",
+  "generatedAt": "2026-12-31T11:42:28Z",
   "access": {
     "asOf": "2026-12-31",
     "sns": {
@@ -10,14 +10,14 @@
   "outages": [],
   "regions": {
     "tokyo-bay": {
-      "updatedAt": "2026-12-31T04:14:27Z",
+      "updatedAt": "2026-12-31T11:42:28Z",
       "detections": "tokyo-bay/detections.geojson",
       "contours": "tokyo-bay/depth_contours.geojson",
       "nightLights": "tokyo-bay/night_lights.geojson",
       "clouds": "tokyo-bay/clouds.geojson",
       "detail": {
         "path": "tokyo-bay/region.json",
-        "updatedAt": "2026-12-31T09:00:41Z"
+        "updatedAt": "2026-12-31T11:42:28Z"
       }
     },
     "sagami-bay": {
@@ -35,11 +35,11 @@
       "detections": "kashima/detections.geojson",
       "contours": "kashima/depth_contours.geojson",
       "nightLights": "kashima/night_lights.geojson",
-      "updatedAt": "2026-12-31T04:14:27Z",
+      "updatedAt": "2026-12-31T11:42:28Z",
       "clouds": "kashima/clouds.geojson",
       "detail": {
         "path": "kashima/region.json",
-        "updatedAt": "2026-12-31T09:00:41Z"
+        "updatedAt": "2026-12-31T11:42:28Z"
       }
     },
     "izu-islands": {
@@ -57,11 +57,11 @@
       "detections": "sotobo/detections.geojson",
       "contours": "sotobo/depth_contours.geojson",
       "nightLights": "sotobo/night_lights.geojson",
-      "updatedAt": "2026-12-31T04:14:27Z",
+      "updatedAt": "2026-12-31T11:42:28Z",
       "clouds": "sotobo/clouds.geojson",
       "detail": {
         "path": "sotobo/region.json",
-        "updatedAt": "2026-12-31T09:00:41Z"
+        "updatedAt": "2026-12-31T11:42:28Z"
       }
     },
     "toyama-noto": {
@@ -69,10 +69,10 @@
       "contours": "toyama-noto/depth_contours.geojson",
       "nightLights": "toyama-noto/night_lights.geojson",
       "clouds": "toyama-noto/clouds.geojson",
-      "updatedAt": "2026-12-31T04:14:27Z",
+      "updatedAt": "2026-12-31T11:42:28Z",
       "detail": {
         "path": "toyama-noto/region.json",
-        "updatedAt": "2026-12-31T09:00:41Z"
+        "updatedAt": "2026-12-31T11:42:28Z"
       }
     },
     "hokkaido-north": {
