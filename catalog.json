@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2026-12-31T04:48:28Z",
+  "generatedAt": "2026-12-31T09:00:41Z",
   "access": {
     "asOf": "2026-12-31",
     "sns": {
@@ -17,7 +17,7 @@
       "clouds": "tokyo-bay/clouds.geojson",
       "detail": {
         "path": "tokyo-bay/region.json",
-        "updatedAt": "2026-12-31T04:14:27Z"
+        "updatedAt": "2026-12-31T09:00:41Z"
       }
     },
     "sagami-bay": {
@@ -28,7 +28,7 @@
       "clouds": "sagami-bay/clouds.geojson",
       "detail": {
         "path": "sagami-bay/region.json",
-        "updatedAt": "2026-12-31T04:14:27Z"
+        "updatedAt": "2026-12-31T09:00:41Z"
       }
     },
     "kashima": {
@@ -39,7 +39,7 @@
       "clouds": "kashima/clouds.geojson",
       "detail": {
         "path": "kashima/region.json",
-        "updatedAt": "2026-12-31T04:14:27Z"
+        "updatedAt": "2026-12-31T09:00:41Z"
       }
     },
     "izu-islands": {
@@ -50,7 +50,7 @@
       "clouds": "izu-islands/clouds.geojson",
       "detail": {
         "path": "izu-islands/region.json",
-        "updatedAt": "2026-12-31T04:14:27Z"
+        "updatedAt": "2026-12-31T09:00:41Z"
       }
     },
     "sotobo": {
@@ -61,7 +61,7 @@
       "clouds": "sotobo/clouds.geojson",
       "detail": {
         "path": "sotobo/region.json",
-        "updatedAt": "2026-12-31T04:14:27Z"
+        "updatedAt": "2026-12-31T09:00:41Z"
       }
     },
     "toyama-noto": {
@@ -72,7 +72,7 @@
       "updatedAt": "2026-12-31T04:14:27Z",
       "detail": {
         "path": "toyama-noto/region.json",
-        "updatedAt": "2026-12-31T04:14:27Z"
+        "updatedAt": "2026-12-31T09:00:41Z"
       }
     },
     "hokkaido-north": {
@@ -83,7 +83,7 @@
       "updatedAt": "2026-12-31T03:04:07Z",
       "detail": {
         "path": "hokkaido-north/region.json",
-        "updatedAt": "2026-12-31T03:08:32Z"
+        "updatedAt": "2026-12-31T09:00:41Z"
       }
     },
     "okhotsk": {
@@ -94,7 +94,7 @@
       "updatedAt": "2026-12-31T04:14:27Z",
       "detail": {
         "path": "okhotsk/region.json",
-        "updatedAt": "2026-12-31T04:48:28Z"
+        "updatedAt": "2026-12-31T09:00:41Z"
       }
     }
   }
