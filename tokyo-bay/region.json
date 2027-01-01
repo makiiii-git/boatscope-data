@@ -1,7 +1,7 @@
 {
   "version": 2,
   "region": "tokyo-bay",
-  "updatedAt": "2027-01-01T02:12:48Z",
+  "updatedAt": "2027-01-01T05:16:42Z",
   "sns": {
     "updatedAt": "2027-01-01T02:12:48Z",
     "features": [],
@@ -160,25 +160,25 @@
     {
       "month": "2026-01",
       "path": "tokyo-bay/history/2026-01.geojson",
-      "updatedAt": "2026-12-29T09:37:46Z",
-      "days": 11,
+      "updatedAt": "2027-01-01T05:06:56Z",
+      "days": 10,
       "count": 194,
-      "fleets": 22
+      "fleets": 23
     },
     {
       "month": "2026-02",
       "path": "tokyo-bay/history/2026-02.geojson",
-      "updatedAt": "2026-12-29T09:37:46Z",
+      "updatedAt": "2027-01-01T05:06:56Z",
       "days": 4,
-      "count": 126,
-      "fleets": 7
+      "count": 129,
+      "fleets": 8
     },
     {
       "month": "2026-03",
       "path": "tokyo-bay/history/2026-03.geojson",
-      "updatedAt": "2026-12-29T09:37:46Z",
+      "updatedAt": "2027-01-01T05:06:56Z",
       "days": 8,
-      "count": 127,
+      "count": 126,
       "fleets": 12
     },
     {
@@ -240,10 +240,10 @@
     {
       "month": "2026-11",
       "path": "tokyo-bay/history/2026-11.geojson",
-      "updatedAt": "2026-12-29T09:37:46Z",
+      "updatedAt": "2027-01-01T05:06:56Z",
       "days": 7,
-      "count": 344,
-      "fleets": 39
+      "count": 343,
+      "fleets": 38
     },
     {
       "month": "2026-12",
@@ -252,18 +252,25 @@
       "days": 4,
       "count": 224,
       "fleets": 27
+    },
+    {
+      "month": "2027-01",
+      "path": "tokyo-bay/history/2027-01.geojson",
+      "updatedAt": "2027-01-01T05:06:56Z",
+      "days": 1,
+      "count": 5,
+      "fleets": 0
     }
   ],
   "observations": {
     "day": {
-      "2026-12-19": "cloudy",
       "2026-12-22": "ok",
       "2026-12-24": "cloudy",
       "2026-12-27": "ok",
-      "2026-12-29": "ok"
+      "2026-12-29": "ok",
+      "2027-01-01": "ok"
     },
     "night": {
-      "2026-12-20": "cloudy",
       "2026-12-21": "hazy",
       "2026-12-22": "cloudy",
       "2026-12-23": "cloudy",
@@ -276,15 +283,11 @@
       "2026-12-30": "cloudy"
     },
     "checked": {
-      "day": "2026-12-31",
+      "day": "2027-01-01",
       "night": "2026-12-30"
     },
     "scenes": {
       "day": {
-        "2026-12-19": {
-          "sat": "Sentinel-2",
-          "time": "2026-12-19T01:27:23Z"
-        },
         "2026-12-22": {
           "sat": "Sentinel-2",
           "time": "2026-12-22T01:37:19Z"
@@ -300,14 +303,13 @@
         "2026-12-29": {
           "sat": "Sentinel-2",
           "time": "2026-12-29T01:27:45Z"
+        },
+        "2027-01-01": {
+          "sat": "Sentinel-2",
+          "time": "2027-01-01T01:37:20Z"
         }
       },
       "night": {
-        "2026-12-20": {
-          "sat": "VIIRS",
-          "time": "2026-12-20T16:12:08Z",
-          "end": "2026-12-20T17:51:58Z"
-        },
         "2026-12-21": {
           "sat": "VIIRS",
           "time": "2026-12-21T15:53:32Z",
