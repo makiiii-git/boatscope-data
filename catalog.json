@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2027-01-01T00:28:46Z",
+  "generatedAt": "2027-01-01T02:12:48Z",
   "access": {
     "asOf": "2027-01-01",
     "sns": {
@@ -10,7 +10,7 @@
   "outages": [],
   "regions": {
     "tokyo-bay": {
-      "updatedAt": "2027-01-01T00:28:46Z",
+      "updatedAt": "2027-01-01T02:12:48Z",
       "detections": "tokyo-bay/detections.geojson",
       "contours": "tokyo-bay/depth_contours.geojson",
       "nightLights": "tokyo-bay/night_lights.geojson",
@@ -23,7 +23,7 @@
       },
       "detail": {
         "path": "tokyo-bay/region.json",
-        "updatedAt": "2027-01-01T00:28:46Z"
+        "updatedAt": "2027-01-01T02:12:48Z"
       }
     },
     "sagami-bay": {
@@ -81,7 +81,7 @@
       "detections": "sotobo/detections.geojson",
       "contours": "sotobo/depth_contours.geojson",
       "nightLights": "sotobo/night_lights.geojson",
-      "updatedAt": "2027-01-01T00:28:46Z",
+      "updatedAt": "2027-01-01T02:12:48Z",
       "clouds": "sotobo/clouds.geojson",
       "digests": {
         "detections": "33a70db184f8",
@@ -91,7 +91,7 @@
       },
       "detail": {
         "path": "sotobo/region.json",
-        "updatedAt": "2027-01-01T00:28:46Z"
+        "updatedAt": "2027-01-01T02:12:48Z"
       }
     },
     "toyama-noto": {
