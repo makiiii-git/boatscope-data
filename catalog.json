@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2027-01-01T02:12:48Z",
+  "generatedAt": "2027-01-01T05:05:23Z",
   "access": {
     "asOf": "2027-01-01",
     "sns": {
@@ -40,7 +40,7 @@
       },
       "detail": {
         "path": "sagami-bay/region.json",
-        "updatedAt": "2027-01-01T00:28:46Z"
+        "updatedAt": "2027-01-01T05:05:24Z"
       }
     },
     "kashima": {
