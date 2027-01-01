@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2027-01-01T05:16:42Z",
+  "generatedAt": "2027-01-01T06:33:53Z",
   "access": {
     "asOf": "2027-01-01",
     "sns": {
@@ -108,7 +108,7 @@
       },
       "detail": {
         "path": "toyama-noto/region.json",
-        "updatedAt": "2027-01-01T00:28:46Z"
+        "updatedAt": "2027-01-01T06:33:53Z"
       }
     },
     "hokkaido-north": {
