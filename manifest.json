@@ -1,9 +1,9 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T11:42:28Z",
+  "generatedAt": "2027-01-01T00:28:46Z",
   "regions": {
     "tokyo-bay": {
-      "updatedAt": "2026-12-31T11:42:28Z",
+      "updatedAt": "2027-01-01T00:28:46Z",
       "detections": "tokyo-bay/detections.geojson",
       "contours": "tokyo-bay/depth_contours.geojson",
       "nightLights": "tokyo-bay/night_lights.geojson",
@@ -106,18 +106,10 @@
         }
       ],
       "sns": {
-        "updatedAt": "2026-12-31T11:42:28Z",
+        "updatedAt": "2027-01-01T00:28:46Z",
         "features": [],
         "bay": [],
         "teaser": [
-          {
-            "date": "2026-12-25",
-            "reports": 11,
-            "periods": {
-              "day": 11,
-              "night": 2
-            }
-          },
           {
             "date": "2026-12-26",
             "reports": 15,
@@ -278,7 +270,6 @@
           "2026-12-29": "ok"
         },
         "night": {
-          "2026-12-19": "cloudy",
           "2026-12-20": "cloudy",
           "2026-12-21": "hazy",
           "2026-12-22": "cloudy",
@@ -319,11 +310,6 @@
             }
           },
           "night": {
-            "2026-12-19": {
-              "sat": "VIIRS",
-              "time": "2026-12-19T16:30:56Z",
-              "end": "2026-12-19T18:10:34Z"
-            },
             "2026-12-20": {
               "sat": "VIIRS",
               "time": "2026-12-20T16:12:08Z",
@@ -379,7 +365,13 @@
           }
         }
       },
-      "clouds": "tokyo-bay/clouds.geojson"
+      "clouds": "tokyo-bay/clouds.geojson",
+      "digests": {
+        "detections": "add6863a4b1f",
+        "contours": "9792270aad64",
+        "nightLights": "f765bcbb7d04",
+        "clouds": "aa7b9473e763"
+      }
     },
     "sagami-bay": {
       "detections": "sagami-bay/detections.geojson",
@@ -490,7 +482,6 @@
           "2026-12-29": "noisy"
         },
         "night": {
-          "2026-12-19": "cloudy",
           "2026-12-20": "cloudy",
           "2026-12-21": "hazy",
           "2026-12-22": "hazy",
@@ -523,11 +514,6 @@
             }
           },
           "night": {
-            "2026-12-19": {
-              "sat": "VIIRS",
-              "time": "2026-12-19T16:31:01Z",
-              "end": "2026-12-19T18:10:39Z"
-            },
             "2026-12-20": {
               "sat": "VIIRS",
               "time": "2026-12-20T16:12:14Z",
@@ -583,19 +569,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-31T04:14:27Z",
+      "updatedAt": "2027-01-01T00:28:46Z",
       "sns": {
-        "updatedAt": "2026-12-31T04:14:27Z",
+        "updatedAt": "2027-01-01T00:28:46Z",
         "features": [],
         "bay": [],
         "teaser": [
-          {
-            "date": "2026-12-25",
-            "reports": 4,
-            "periods": {
-              "day": 4
-            }
-          },
           {
             "date": "2026-12-26",
             "reports": 5,
@@ -698,7 +677,13 @@
           }
         ]
       },
-      "clouds": "sagami-bay/clouds.geojson"
+      "clouds": "sagami-bay/clouds.geojson",
+      "digests": {
+        "detections": "1eee66f315b0",
+        "contours": "ef975ec7df54",
+        "nightLights": "6107aa9c0ce7",
+        "clouds": "a1239679f285"
+      }
     },
     "kashima": {
       "detections": "kashima/detections.geojson",
@@ -811,7 +796,6 @@
           "2026-12-29": "noisy"
         },
         "night": {
-          "2026-12-19": "cloudy",
           "2026-12-20": "cloudy",
           "2026-12-21": "hazy",
           "2026-12-22": "hazy",
@@ -852,11 +836,6 @@
             }
           },
           "night": {
-            "2026-12-19": {
-              "sat": "VIIRS",
-              "time": "2026-12-19T16:30:36Z",
-              "end": "2026-12-19T18:10:14Z"
-            },
             "2026-12-20": {
               "sat": "VIIRS",
               "time": "2026-12-20T16:12:00Z",
@@ -912,19 +891,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-31T11:42:28Z",
+      "updatedAt": "2027-01-01T00:28:46Z",
       "sns": {
-        "updatedAt": "2026-12-31T11:42:28Z",
+        "updatedAt": "2027-01-01T00:28:46Z",
         "features": [],
         "bay": [],
         "teaser": [
-          {
-            "date": "2026-12-25",
-            "reports": 1,
-            "periods": {
-              "day": 1
-            }
-          },
           {
             "date": "2026-12-26",
             "reports": 2,
@@ -1034,7 +1006,13 @@
           }
         ]
       },
-      "clouds": "kashima/clouds.geojson"
+      "clouds": "kashima/clouds.geojson",
+      "digests": {
+        "detections": "643a743de35b",
+        "contours": "507ce20558e3",
+        "nightLights": "191f65370420",
+        "clouds": "7e47a255f98f"
+      }
     },
     "izu-islands": {
       "detections": "izu-islands/detections.geojson",
@@ -1147,7 +1125,6 @@
           "2026-12-29": "noisy"
         },
         "night": {
-          "2026-12-19": "cloudy",
           "2026-12-20": "cloudy",
           "2026-12-21": "hazy",
           "2026-12-22": "hazy",
@@ -1188,11 +1165,6 @@
             }
           },
           "night": {
-            "2026-12-19": {
-              "sat": "VIIRS",
-              "time": "2026-12-19T16:31:22Z",
-              "end": "2026-12-19T18:10:57Z"
-            },
             "2026-12-20": {
               "sat": "VIIRS",
               "time": "2026-12-20T16:12:35Z",
@@ -1248,7 +1220,7 @@
           }
         }
       },
-      "updatedAt": "2026-12-31T04:14:27Z",
+      "updatedAt": "2027-01-01T00:19:07Z",
       "sns": {
         "updatedAt": "2026-12-31T04:14:27Z",
         "features": [],
@@ -1356,7 +1328,13 @@
           }
         ]
       },
-      "clouds": "izu-islands/clouds.geojson"
+      "clouds": "izu-islands/clouds.geojson",
+      "digests": {
+        "detections": "9fa22cb54522",
+        "contours": "ea4f82b5f37e",
+        "nightLights": "c923da754deb",
+        "clouds": "7d09e532fc38"
+      }
     },
     "sotobo": {
       "detections": "sotobo/detections.geojson",
@@ -1461,7 +1439,6 @@
           "2026-12-29": "noisy"
         },
         "night": {
-          "2026-12-19": "cloudy",
           "2026-12-20": "cloudy",
           "2026-12-21": "hazy",
           "2026-12-22": "hazy",
@@ -1502,11 +1479,6 @@
             }
           },
           "night": {
-            "2026-12-19": {
-              "sat": "VIIRS",
-              "time": "2026-12-19T16:30:56Z",
-              "end": "2026-12-19T18:10:32Z"
-            },
             "2026-12-20": {
               "sat": "VIIRS",
               "time": "2026-12-20T16:12:08Z",
@@ -1562,19 +1534,12 @@
           }
         }
       },
-      "updatedAt": "2026-12-31T11:42:28Z",
+      "updatedAt": "2027-01-01T00:28:46Z",
       "sns": {
-        "updatedAt": "2026-12-31T11:42:28Z",
+        "updatedAt": "2027-01-01T00:28:46Z",
         "features": [],
         "bay": [],
         "teaser": [
-          {
-            "date": "2026-12-25",
-            "reports": 7,
-            "periods": {
-              "day": 7
-            }
-          },
           {
             "date": "2026-12-26",
             "reports": 14,
@@ -1680,7 +1645,13 @@
           }
         ]
       },
-      "clouds": "sotobo/clouds.geojson"
+      "clouds": "sotobo/clouds.geojson",
+      "digests": {
+        "detections": "33a70db184f8",
+        "contours": "328098f7aca4",
+        "nightLights": "9c1a1a55dc9b",
+        "clouds": "e0763e1ff570"
+      }
     },
     "toyama-noto": {
       "detections": "toyama-noto/detections.geojson",
@@ -1696,7 +1667,6 @@
           "2026-12-30": "noisy"
         },
         "night": {
-          "2026-12-19": "cloudy",
           "2026-12-20": "cloudy",
           "2026-12-21": "hazy",
           "2026-12-22": "hazy",
@@ -1741,11 +1711,6 @@
             }
           },
           "night": {
-            "2026-12-19": {
-              "sat": "VIIRS",
-              "time": "2026-12-19T16:30:36Z",
-              "end": "2026-12-19T18:10:23Z"
-            },
             "2026-12-20": {
               "sat": "VIIRS",
               "time": "2026-12-20T16:11:33Z",
@@ -1803,7 +1768,7 @@
         }
       },
       "clouds": "toyama-noto/clouds.geojson",
-      "updatedAt": "2026-12-31T11:42:28Z",
+      "updatedAt": "2027-01-01T00:28:46Z",
       "history": [
         {
           "month": "2026-02",
@@ -1895,18 +1860,10 @@
         }
       ],
       "sns": {
-        "updatedAt": "2026-12-31T11:42:28Z",
+        "updatedAt": "2027-01-01T00:28:46Z",
         "features": [],
         "bay": [],
         "teaser": [
-          {
-            "date": "2026-12-25",
-            "reports": 2,
-            "periods": {
-              "day": 1,
-              "night": 1
-            }
-          },
           {
             "date": "2026-12-27",
             "reports": 2,
@@ -2051,6 +2008,12 @@
             ]
           }
         ]
+      },
+      "digests": {
+        "detections": "ccdec05bbb35",
+        "contours": "65b2e987d09f",
+        "nightLights": "af9e32f5ca6b",
+        "clouds": "98a67d72d861"
       }
     },
     "hokkaido-north": {
@@ -2067,7 +2030,6 @@
           "2026-12-30": "cloudy"
         },
         "night": {
-          "2026-12-19": "cloudy",
           "2026-12-20": "cloudy",
           "2026-12-21": "hazy",
           "2026-12-22": "hazy",
@@ -2112,11 +2074,6 @@
             }
           },
           "night": {
-            "2026-12-19": {
-              "sat": "VIIRS",
-              "time": "2026-12-19T16:29:49Z",
-              "end": "2026-12-19T18:08:04Z"
-            },
             "2026-12-20": {
               "sat": "VIIRS",
               "time": "2026-12-20T16:11:40Z",
@@ -2176,7 +2133,7 @@
         }
       },
       "clouds": "hokkaido-north/clouds.geojson",
-      "updatedAt": "2026-12-31T03:04:07Z",
+      "updatedAt": "2027-01-01T00:21:30Z",
       "history": [
         {
           "month": "2026-02",
@@ -2329,6 +2286,12 @@
             ]
           }
         ]
+      },
+      "digests": {
+        "detections": "26b44ac6193b",
+        "contours": "7c5d209d309a",
+        "nightLights": "ae95364f894e",
+        "clouds": "4db20f5a8a24"
       }
     },
     "okhotsk": {
@@ -2473,7 +2436,7 @@
         }
       },
       "clouds": "okhotsk/clouds.geojson",
-      "updatedAt": "2026-12-31T04:14:27Z",
+      "updatedAt": "2027-01-01T00:22:53Z",
       "history": [
         {
           "month": "2026-01",
@@ -2633,11 +2596,17 @@
             ]
           }
         ]
+      },
+      "digests": {
+        "detections": "d408e62b2557",
+        "contours": "b3cd721cc72e",
+        "nightLights": "b65698ecdc37",
+        "clouds": "b930947d9a1a"
       }
     }
   },
   "access": {
-    "asOf": "2026-12-31",
+    "asOf": "2027-01-01",
     "sns": {
       "free": []
     }
