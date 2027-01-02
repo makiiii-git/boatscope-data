@@ -1,7 +1,7 @@
 {
   "version": 2,
   "region": "sotobo",
-  "updatedAt": "2027-01-02T03:06:44Z",
+  "updatedAt": "2027-01-02T09:00:41Z",
   "sns": {
     "updatedAt": "2027-01-01T02:12:48Z",
     "features": [],
@@ -225,7 +225,7 @@
       "2027-01-01": "ok"
     },
     "checked": {
-      "day": "2027-01-01",
+      "day": "2027-01-02",
       "night": "2027-01-01"
     },
     "scenes": {
