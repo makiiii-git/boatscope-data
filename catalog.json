@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generatedAt": "2027-01-02T09:00:40Z",
+  "generatedAt": "2027-01-02T09:49:00Z",
   "access": {
     "asOf": "2027-01-02",
     "sns": {
@@ -10,7 +10,7 @@
   "outages": [],
   "regions": {
     "tokyo-bay": {
-      "updatedAt": "2027-01-02T03:00:07Z",
+      "updatedAt": "2027-01-02T09:49:00Z",
       "detections": "tokyo-bay/detections.geojson",
       "contours": "tokyo-bay/depth_contours.geojson",
       "nightLights": "tokyo-bay/night_lights.geojson",
@@ -18,58 +18,58 @@
       "digests": {
         "detections": "448a0168cfdc",
         "contours": "9792270aad64",
-        "nightLights": "2546593a1e5d",
+        "nightLights": "dcef66af95f6",
         "clouds": "a9cc831a99d9"
       },
       "detail": {
         "path": "tokyo-bay/region.json",
-        "updatedAt": "2027-01-02T09:00:41Z"
+        "updatedAt": "2027-01-02T09:49:00Z"
       }
     },
     "sagami-bay": {
       "detections": "sagami-bay/detections.geojson",
       "contours": "sagami-bay/depth_contours.geojson",
       "nightLights": "sagami-bay/night_lights.geojson",
-      "updatedAt": "2027-01-02T03:01:32Z",
+      "updatedAt": "2027-01-02T09:49:00Z",
       "clouds": "sagami-bay/clouds.geojson",
       "digests": {
         "detections": "1eee66f315b0",
         "contours": "ef975ec7df54",
-        "nightLights": "0225b855cc8a",
+        "nightLights": "b465626fa11c",
         "clouds": "28a168c3b202"
       },
       "detail": {
         "path": "sagami-bay/region.json",
-        "updatedAt": "2027-01-02T09:00:41Z"
+        "updatedAt": "2027-01-02T09:49:00Z"
       }
     },
     "kashima": {
       "detections": "kashima/detections.geojson",
       "contours": "kashima/depth_contours.geojson",
       "nightLights": "kashima/night_lights.geojson",
-      "updatedAt": "2027-01-02T03:01:47Z",
+      "updatedAt": "2027-01-02T09:49:00Z",
       "clouds": "kashima/clouds.geojson",
       "digests": {
         "detections": "643a743de35b",
         "contours": "507ce20558e3",
-        "nightLights": "cb0a90d2f237",
+        "nightLights": "946245772bc7",
         "clouds": "9869be918354"
       },
       "detail": {
         "path": "kashima/region.json",
-        "updatedAt": "2027-01-02T09:00:41Z"
+        "updatedAt": "2027-01-02T09:49:00Z"
       }
     },
     "izu-islands": {
       "detections": "izu-islands/detections.geojson",
       "contours": "izu-islands/depth_contours.geojson",
       "nightLights": "izu-islands/night_lights.geojson",
-      "updatedAt": "2027-01-02T03:00:39Z",
+      "updatedAt": "2027-01-02T09:41:06Z",
       "clouds": "izu-islands/clouds.geojson",
       "digests": {
         "detections": "9fa22cb54522",
         "contours": "ea4f82b5f37e",
-        "nightLights": "f91ce5fcfa4e",
+        "nightLights": "8444c26446ad",
         "clouds": "4e208c822dfc"
       },
       "detail": {
@@ -81,17 +81,17 @@
       "detections": "sotobo/detections.geojson",
       "contours": "sotobo/depth_contours.geojson",
       "nightLights": "sotobo/night_lights.geojson",
-      "updatedAt": "2027-01-02T03:02:19Z",
+      "updatedAt": "2027-01-02T09:49:00Z",
       "clouds": "sotobo/clouds.geojson",
       "digests": {
         "detections": "33a70db184f8",
         "contours": "328098f7aca4",
-        "nightLights": "7eb6a92733e5",
+        "nightLights": "a07cba989719",
         "clouds": "e2fd178a4d4a"
       },
       "detail": {
         "path": "sotobo/region.json",
-        "updatedAt": "2027-01-02T09:00:41Z"
+        "updatedAt": "2027-01-02T09:49:00Z"
       }
     },
     "toyama-noto": {
@@ -99,16 +99,16 @@
       "contours": "toyama-noto/depth_contours.geojson",
       "nightLights": "toyama-noto/night_lights.geojson",
       "clouds": "toyama-noto/clouds.geojson",
-      "updatedAt": "2027-01-02T03:02:53Z",
+      "updatedAt": "2027-01-02T09:49:00Z",
       "digests": {
         "detections": "ccdec05bbb35",
         "contours": "65b2e987d09f",
-        "nightLights": "0a27394db7bf",
+        "nightLights": "23e9596d4fc5",
         "clouds": "a2436428f907"
       },
       "detail": {
         "path": "toyama-noto/region.json",
-        "updatedAt": "2027-01-02T06:38:06Z"
+        "updatedAt": "2027-01-02T09:49:00Z"
       }
     },
     "hokkaido-north": {
@@ -116,11 +116,11 @@
       "contours": "hokkaido-north/depth_contours.geojson",
       "nightLights": "hokkaido-north/night_lights.geojson",
       "clouds": "hokkaido-north/clouds.geojson",
-      "updatedAt": "2027-01-02T03:04:10Z",
+      "updatedAt": "2027-01-02T09:40:12Z",
       "digests": {
         "detections": "26b44ac6193b",
         "contours": "7c5d209d309a",
-        "nightLights": "9947eb6bdf4c",
+        "nightLights": "2152c1580548",
         "clouds": "69dae5bdc62d"
       },
       "detail": {
